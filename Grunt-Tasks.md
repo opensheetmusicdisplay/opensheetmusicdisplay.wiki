@@ -10,7 +10,7 @@ These are the most useful tasks:
 * **clean** erases all the Javascript files generated at build time.
 * **lint** checks the quality of the source code. It runs _tslint_ on the Typescript code, and _jshint_ on the Javascript configuration files. The configuration for _tslint_ is in `tslint.json`.
 * **test** runs the linters, creates a bundle with _browserify_, and runs the test code in the _PhantomJS_ browser.
-* by **default**, grunt generates the debug, the release, and the minified versions of the OSMD build, after running the tests and the linters.
+* by **default**, grunt generates the debug, the release, and the minified versions of the OSMD build.
 
 Other custom tasks are useful during development. We use:
 * **fast-test** to quickly execute the tests, with no code quality checking.
