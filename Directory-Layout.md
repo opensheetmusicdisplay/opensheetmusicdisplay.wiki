@@ -13,3 +13,16 @@ After building OSMD, the following folders will appear:
 * **typings** contains the type definitions for some dependencies.
 
 ## Structure of the source code
+* **Common**
+    * **DataObjects**
+    * **Enums**
+    * **FileIO**
+    * **Logging.ts**
+* **MusicalScore**
+    * ...
+* **OSMD**
+    * **OSMD.ts** contains the API for OSMD
+    * **Cursor.ts** implements the cursor iterating the music sheet
+    * **AJAX.ts** provides support for loading sheet music by URL
+    * **ResizeHandler.ts** implements the automatic resizing when window size changes
+* **Util** contains methods to operate on arrays, or wrappers to basic Maths functions.
