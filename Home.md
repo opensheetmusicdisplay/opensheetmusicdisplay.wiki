@@ -1,6 +1,8 @@
 ## The OSMD Wiki
 
-### Docs
+[[Basic usage]]
+
+### Dev Docs
 * [[Directory Layout]]
 * [[Grunt Tasks]]
 * Sheet music structure
