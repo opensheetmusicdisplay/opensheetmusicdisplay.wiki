@@ -29,3 +29,10 @@ After setting the width of the music sheet container, just call the `render` met
 container.style.width = "720px";
 osmd.render();
 ```
+
+## Automatic resize
+OSMD supports automatically adapting the music sheet to the full page, when the browser is resized. Just pass a second option `true` to the constructor:
+```javascript
+var osmd = new OSMD(container, true);
+```
+This code attaches a handler to the `window.onresize` event, calling `osmd.render` whenever the size of the window changes.
