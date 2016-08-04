@@ -10,11 +10,16 @@ These are the most useful tasks:
 * **clean** erases all the Javascript files generated at build time.
 * **lint** checks the quality of the source code. It runs _tslint_ on the Typescript code, and _jshint_ on the Javascript configuration files. The configuration for _tslint_ is in `tslint.json`.
 * **test** runs the linters, creates a bundle with _browserify_, and runs the test code in the _PhantomJS_ browser.
-* **demo** bundles the code and launches a web browser with a sample sheet music library.
 * by **default**, grunt generates the debug, the release, and the minified versions of the OSMD build, after running the tests and the linters.
 
 Other custom tasks are useful during development. We use:
 * **fast-test** to quickly execute the tests, with no code quality checking.
+
+### Debugging
+
+To debug the rendering of the sample MusicXML files, one can run the tasks **debug-build** and **debug-browser**. Build OSMD first with `grunt debug-build`, and after any change in the code. Then start OSMD by `grunt debug-browser`, use the browser Javascript Developer Tools, and just reload the page when necessary.
+
+In addition, if the tests are failing, one can debug the test code by using the tasks **karma:debugWithFirefox** and **karma:debugWithChrome**. Those will run the tests in the selected browser.
 
 <!--
     // Register tasks
