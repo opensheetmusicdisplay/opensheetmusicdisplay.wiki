@@ -1,4 +1,4 @@
-OSMD uses Grunt - the Javascript Task Runner. Its configuration is stored in the `Gruntfile.js` file.
+OSMD uses [Grunt](http://gruntjs.com/) - the Javascript Task Runner. Its configuration is stored in the `Gruntfile.js` file.
 
 One can run tasks with the command:
 ```bash
@@ -6,19 +6,24 @@ grunt <task name>
 ```
 
 These are the most useful tasks:
-
+* **start** retrieves the TypeScript type definitions for the dependencies (see [Typings](https://github.com/typings/typings))
+* **clean** erases all the Javascript files generated at build time.
 * **lint** checks the quality of the source code. It runs _tslint_ on the Typescript code, and _jshint_ on the Javascript configuration files. The configuration for _tslint_ is in `tslint.json`.
 * **test** runs the linters, creates a bundle with _browserify_, and runs the test code in the _PhantomJS_ browser.
-* **publish** ...
+* **demo** bundles the code and launches a web browser with a sample sheet music library.
+* by **default**, grunt generates the debug, the release, and the minified versions of the OSMD build, after running the tests and the linters.
+
+Other custom tasks are useful during development. We use:
+* **fast-test** to quickly execute the tests, with no code quality checking.
 
 <!--
     // Register tasks
     grunt.registerTask('all',     ['typings', 'default']);
     grunt.registerTask('start',   ['typings']);
     grunt.registerTask('default', ['browserify', 'lint', 'karma:ci', 'uglify']);
-    grunt.registerTask('npmtest', ['typings', 'test']);
+    grunt.registerTask('npm-test', ['typings', 'test']);
     grunt.registerTask('test',    ['browserify:debug', 'lint', 'karma:ci']);
-    grunt.registerTask('fasttest', ['browserify:debug', 'karma:ci']);
+    grunt.registerTask('fast-test', ['browserify:debug', 'karma:ci']);
     grunt.registerTask('rebuild', ['clean', 'default']);
     grunt.registerTask('publish', ['clean', 'typings', 'browserify:dist', 'uglify:bundle']);
     grunt.registerTask('lint',    ['jshint', 'tslint']);
