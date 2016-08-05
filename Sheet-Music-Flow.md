@@ -1,5 +1,7 @@
 This is how OSMD works internally, from the input MusicXML document to the output rendered sheet music.
 
+![Alt attribute text Here](images/flow.png)
+
 * <div>It all starts with a MusicXML document. The element `score-partwise` is extracted from the XML document, and passed to a
 `MusicSheetReader` object (see `src/MusicalScore/ScoreIO/MusicSheetReader.ts`):
 ```typescript
