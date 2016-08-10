@@ -5,6 +5,7 @@
 ### Dev Docs
 * [[Directory Layout]]
 * [[Grunt Tasks]]
+* [[Build Instructions]]
 * Sheet music structure
 * Class documentation
 * OSMD flow document
