@@ -14,10 +14,10 @@ After building OSMD, the following folders will appear:
 
 ## Structure of the source code
 * **Common**
-    * **DataObjects**
-    * **Enums**
-    * **FileIO**
-    * **Logging.ts**
+    * **DataObjects** contains basic data objects like fractions, points, rectangles, colours, ...
+    * **Enums** contains constants for fonts and text styles.
+    * **FileIO** contains code for handling .xml and .mxl files.
+    * **Logging.ts** for message logging.
 * **MusicalScore**
     * ...
 * **OSMD**
