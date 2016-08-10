@@ -19,7 +19,24 @@ After building OSMD, the following folders will appear:
     * **FileIO** contains code for handling .xml and .mxl files.
     * **Logging.ts** for message logging.
 * **MusicalScore**
-    * ...
+    * **Graphical**
+      * xxx
+    * **Interfaces**
+      * xxx
+    * **MusicParts**
+      * xxx
+    * **MusicSource**
+      * xxx
+    * **ScoreIO**
+      * xxx
+    * **VoiceData**
+      * xxx
+    * **Exceptions.ts**
+    * **Instrument.ts**
+    * **InstrumentalGroup.ts**
+    * **Label.ts**
+    * **MusicSheet.ts**
+    * **SubInstrument.ts**
 * **OSMD**
     * **OSMD.ts** contains the API for OSMD
     * **Cursor.ts** implements the cursor iterating the music sheet
