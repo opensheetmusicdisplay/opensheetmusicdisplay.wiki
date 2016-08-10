@@ -8,4 +8,4 @@
 * [[Build Instructions]]
 * Sheet music structure
 * Class documentation
-* OSMD flow document
+* [[OSMD Flow | Sheet music Flow]]
