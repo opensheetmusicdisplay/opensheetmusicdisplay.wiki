@@ -31,11 +31,11 @@ After building OSMD, the following folders will appear:
       * xxx
     * **VoiceData**
       * xxx
-    * **Exceptions.ts**
+    * **Exceptions.ts** implements errors in reading music sheets
     * **Instrument.ts**
     * **InstrumentalGroup.ts**
-    * **Label.ts**
-    * **MusicSheet.ts**
+    * **Label.ts** for text labels in music sheets
+    * **MusicSheet.ts** logical representation of music sheets: title and other metadata, page width, instruments, measures, ....
     * **SubInstrument.ts**
 * **OSMD**
     * **OSMD.ts** contains the API for OSMD
