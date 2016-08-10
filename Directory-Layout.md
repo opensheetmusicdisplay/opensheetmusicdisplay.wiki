@@ -20,7 +20,15 @@ After building OSMD, the following folders will appear:
     * **Logging.ts** for messages logging.
 * **MusicalScore**
     * **Graphical**
-      * xxx
+      * **VexFlow** implements the OSMD graphical objects with VexFlow.
+      * **GraphicalNote** is the graphical counterpart of a `Note`.
+      * **Measure** is the graphical counterpart of a `SourceMeasure`.
+      * **GraphicalMusicSheet** is the graphical counterpart of a `MusicSheet`.
+      * **MusicSheetCalculator** takes a `MusicSheet` and populates a `GraphicalMusicSheet`.
+      * **MusicSheetDrawer** draws a `GraphicalMusicSheet`.
+      * **MusicSystem** represents a "row" in a music sheet, which includes all instruments and measures until a new line.
+      * **StaffEntry** is the graphical counterpart of a `SourceStaffEntry`.
+      * ...
     * **Interfaces** contains interface classes for graphical symbols, text display and other, which are then implemented with VexFlow methods
     * **MusicParts** provides iteration through the music sheet (handles repetitions too)
       * **MusicPartManager.ts**
