@@ -19,7 +19,7 @@ After building OSMD, the following folders will appear:
     * **FileIO** contains code for handling .xml and .mxl files.
     * **Logging.ts** for messages logging.
 * **MusicalScore**
-    * **Graphical**
+    * **Graphical** contains definitions of "graphical" objects.
       * **VexFlow** implements the OSMD graphical objects with VexFlow.
       * **GraphicalNote** is the graphical counterpart of a `Note`.
       * **Measure** is the graphical counterpart of a `SourceMeasure`.
@@ -39,9 +39,10 @@ After building OSMD, the following folders will appear:
       * InstrumentReader.ts
       * MusicSheetReader.ts
       * VoiceGenerator.ts
-    * **VoiceData**
-      * xxx
-    * **Exceptions.ts** implements errors in reading music sheets
+    * **VoiceData** contains definitions of "source" objects.
+      * **Expressions** like crescendo, style of playing, ...
+      * **Instructions** like clef signatures, key signatures, time signatures and repeats.
+    * **Exceptions.ts** for errors in reading the music sheet
     * **Instrument.ts**
     * **InstrumentalGroup.ts**
     * **Label.ts** for text labels in music sheets
