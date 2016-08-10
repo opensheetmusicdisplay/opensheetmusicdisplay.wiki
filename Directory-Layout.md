@@ -6,7 +6,7 @@ This is the general structure of the OSMD project:
 * **test** contains code and resources for tests.
     * **data** contains sample MusicXML documents.
 * **demo** contains the code for a sample sheet music browser.
-* **external** contains the [typings](https://github.com/typings/typings) for [VexFlow](https://github.com/0xfe/vexflow) (which will hopefully be published in the registry)
+* **external** contains the [typings](https://github.com/typings/typings) for [VexFlow](https://github.com/0xfe/vexflow) (which should be published in the registry)
 
 After building OSMD, the following folders will appear:
 * **node_modules** contains the npm packages which OSMD depends on.
@@ -17,15 +17,14 @@ After building OSMD, the following folders will appear:
     * **DataObjects** contains basic data objects like fractions, points, rectangles, colours, ...
     * **Enums** contains constants for fonts and text styles.
     * **FileIO** contains code for handling .xml and .mxl files.
-    * **Logging.ts** for message logging.
+    * **Logging.ts** for messages logging.
 * **MusicalScore**
     * **Graphical**
       * xxx
-    * **Interfaces**
-      * xxx
-    * **MusicParts**
-      * MusicPartManager.ts
-      * MusicPartManagerIterator.ts
+    * **Interfaces** contains interface classes for graphical symbols, text display and other, which are then implemented with VexFlow methods
+    * **MusicParts** provides iteration through the music sheet (handles repetitions too)
+      * **MusicPartManager.ts**
+      * **MusicPartManagerIterator.ts**
     * **MusicSource**
       * ...
     * **ScoreIO**
