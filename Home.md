@@ -1,6 +1,7 @@
-## The OSMD Wiki
+This is the wiki for the OSMD project.
 
-[[Basic usage]]
+### Usage
+For instructions on how to use OSMD in your software, please have a look [[here|Basic usage]].
 
 ### Dev Docs
 * [[Directory Layout]]
