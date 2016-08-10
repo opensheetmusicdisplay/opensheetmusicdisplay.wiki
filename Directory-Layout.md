@@ -24,11 +24,14 @@ After building OSMD, the following folders will appear:
     * **Interfaces**
       * xxx
     * **MusicParts**
-      * xxx
+      * MusicPartManager.ts
+      * MusicPartManagerIterator.ts
     * **MusicSource**
-      * xxx
+      * ...
     * **ScoreIO**
-      * xxx
+      * InstrumentReader.ts
+      * MusicSheetReader.ts
+      * VoiceGenerator.ts
     * **VoiceData**
       * xxx
     * **Exceptions.ts** implements errors in reading music sheets
