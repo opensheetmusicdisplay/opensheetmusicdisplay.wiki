@@ -3,7 +3,7 @@ This is the general structure of the OSMD project:
 * **build** contains build outputs.
 * **dist** contains the output of the transpilation from TypeScript to Javascript.
 * **src** contains all the source code.
-* **test** contains code and resources for tests.
+* **test** contains code and resources for tests. This directory mirrors the structure of the src folder, with the convention that names for files end with the `_Test` suffix.
     * **data** contains sample MusicXML documents.
 * **demo** contains the code for a sample sheet music browser.
 * **external** contains the [typings](https://github.com/typings/typings) for [VexFlow](https://github.com/0xfe/vexflow) (which should be published in the registry)
