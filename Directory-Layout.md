@@ -30,9 +30,7 @@ After building OSMD, the following folders will appear:
       * **StaffEntry** is the graphical counterpart of a `SourceStaffEntry`.
       * ...
     * **Interfaces** contains interface classes for graphical symbols, text display and other, which are then implemented with VexFlow methods
-    * **MusicParts** provides iteration through the music sheet (handles repetitions too)
-      * **MusicPartManager.ts**
-      * **MusicPartManagerIterator.ts**
+    * **MusicParts** provides iteration through the music sheet (will handle repetitions too)
     * **MusicSource**
       * ...
     * **ScoreIO**
@@ -43,11 +41,7 @@ After building OSMD, the following folders will appear:
       * **Expressions** like crescendo, style of playing, ...
       * **Instructions** like clef signatures, key signatures, time signatures and repeats.
     * **Exceptions.ts** for errors in reading the music sheet
-    * **Instrument.ts**
-    * **InstrumentalGroup.ts**
-    * **Label.ts** for text labels in music sheets
     * **MusicSheet.ts** logical representation of music sheets: title and other metadata, page width, instruments, measures, ....
-    * **SubInstrument.ts**
 * **OSMD**
     * **OSMD.ts** contains the API for OSMD
     * **Cursor.ts** implements the cursor iterating the music sheet
