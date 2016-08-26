@@ -16,7 +16,7 @@
    id="svg2"
    version="1.1"
    inkscape:version="0.91 r13725"
-   sodipodi:docname="drawing.svg"
+   sodipodi:docname="flow.svg"
    inkscape:export-filename="/Users/acondolu/Desktop/drawing.png"
    inkscape:export-xdpi="84.669998"
    inkscape:export-ydpi="84.669998">
@@ -336,13 +336,13 @@
        y1="-76.939484"
        x2="602.70178"
        y2="714.3089"
-       gradientTransform="matrix(0.9815639,0,0,1.0000606,9.3730382,171.07157)" />
+       gradientTransform="matrix(0.9812968,0,0,1.3112874,9.4632825,102.30726)" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient3413-0"
        id="linearGradient12982"
        gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(0.98355709,0,0,0.92215856,6.1988099,491.25829)"
+       gradientTransform="matrix(0.98355709,0,0,0.92215856,9.0219911,485.25829)"
        x1="66.481636"
        y1="-76.939484"
        x2="602.70178"
@@ -375,18 +375,18 @@
      borderopacity="1.0"
      inkscape:pageopacity="1"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.6290957"
-     inkscape:cx="254.71939"
-     inkscape:cy="706.27496"
+     inkscape:zoom="0.81454785"
+     inkscape:cx="373.36955"
+     inkscape:cy="468.65431"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
      units="mm"
      showguides="false"
-     inkscape:window-width="2560"
-     inkscape:window-height="1308"
-     inkscape:window-x="0"
-     inkscape:window-y="1"
+     inkscape:window-width="1366"
+     inkscape:window-height="745"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
      inkscape:window-maximized="1" />
   <metadata
      id="metadata7">
@@ -484,16 +484,28 @@
        height="185.93051"
        x="75.510887"
        y="142.54175" />
+    <path
+       id="path3483"
+       style="fill:none;stroke:#000000;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       sodipodi:type="arc"
+       sodipodi:cx="54.339321"
+       sodipodi:cy="251.2715"
+       sodipodi:rx="86.347931"
+       sodipodi:ry="96.98632"
+       sodipodi:start="5.4105207"
+       sodipodi:end="0.87266463"
+       sodipodi:open="true"
+       d="m 109.8427,176.97567 a 86.347931,96.98632 0 0 1 30.84455,74.29583 86.347931,96.98632 0 0 1 -30.84455,74.29583" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="130.30289"
+       x="138.30289"
        y="182.76266"
        id="text4236"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan4238"
-         x="130.30289"
+         x="138.30289"
          y="182.76266">MusicSheetReader.createMusicSheet(part-wise)</tspan></text>
     <circle
        style="fill:none;fill-opacity:0.46496815;stroke:#ffffff;stroke-width:2.75837064;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
@@ -505,18 +517,18 @@
        style="fill:none;fill-opacity:0.46496815;stroke:#000000;stroke-width:3.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="path9838"
        transform="scale(-1,1)"
-       cx="-164.336"
+       cx="-168.336"
        cy="252.33887"
        r="27.611441" />
     <text
        sodipodi:linespacing="125%"
        id="text10511"
        y="257.1712"
-       x="195.34285"
+       x="207.34285"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          y="257.1712"
-         x="195.34285"
+         x="207.34285"
          id="tspan10513"
          sodipodi:role="line">InstrumentReader.readNextXmlMeasure(...)</tspan></text>
     <text
@@ -531,32 +543,32 @@
          x="153.77043"
          y="299.16736">RepetitionCalculator.calculateRepetitions()</tspan></text>
     <rect
-       y="353.70441"
-       x="74.718353"
-       height="228.33684"
-       width="532.5592"
+       y="341.77686"
+       x="74.79081"
+       height="299.39703"
+       width="532.41431"
        id="rect12920"
-       style="fill:#7fb539;fill-opacity:0.02745098;stroke:url(#linearGradient12942);stroke-width:1;stroke-miterlimit:4;stroke-dasharray:6,6;stroke-dashoffset:0;stroke-opacity:1" />
+       style="fill:#7fb539;fill-opacity:0.02745098;stroke:url(#linearGradient12942);stroke-width:1;stroke-miterlimit:4;stroke-dasharray:6, 6;stroke-dashoffset:0;stroke-opacity:1" />
     <text
        sodipodi:linespacing="125%"
        id="text12922"
-       y="395.85226"
+       y="383.85226"
        x="128.43893"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
-         y="395.85226"
+         y="383.85226"
          x="128.43893"
          id="tspan12924"
-         sodipodi:role="line">MusicSheetCalculator.createAccidentalCalculators()</tspan></text>
+         sodipodi:role="line">MusicSheetCalculator.prepareGraphicalMusicSheet()</tspan></text>
     <circle
        r="9.0003204"
-       cy="390.62408"
-       cx="111.14565"
+       cy="378.62408"
+       cx="110.25032"
        id="circle12926"
        style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <circle
        r="27.611441"
-       cy="451.42847"
+       cy="421.42847"
        cx="-138.47205"
        transform="scale(-1,1)"
        id="circle12928"
@@ -564,102 +576,87 @@
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="circle12930"
-       cx="110.34131"
-       cy="450.94946"
+       cx="110.25032"
+       cy="420.94946"
        r="9.0003204" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="177.48221"
-       y="455.25909"
+       y="425.25909"
        id="text12932"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan12934"
          x="177.48221"
-         y="455.25909">.createGraphicalMeasureForSourceMeasure(...)</tspan></text>
-    <text
-       sodipodi:linespacing="125%"
-       id="text12936"
-       y="518.25696"
-       x="127.90648"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         y="518.25696"
-         x="127.90648"
-         id="tspan12938"
-         sodipodi:role="line">RepetitionCalculator.calculateRepetitions()</tspan></text>
-    <circle
-       r="9.0003204"
-       cy="513.02875"
-       cx="110.61317"
-       id="circle12940"
-       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+         y="425.25909">.createGraphicalMeasureForSourceMeasure(...)</tspan></text>
     <rect
-       style="fill:#7fb539;fill-opacity:0.02745098;stroke:url(#linearGradient12982);stroke-width:1;stroke-miterlimit:4;stroke-dasharray:6,6;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#7fb539;fill-opacity:0.02745098;stroke:url(#linearGradient12982);stroke-width:1;stroke-miterlimit:4;stroke-dasharray:6, 6;stroke-dashoffset:0;stroke-opacity:1"
        id="rect12960"
        width="533.64069"
        height="210.55002"
-       x="71.676819"
-       y="659.66449" />
+       x="74.5"
+       y="653.66449" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="126.43893"
-       y="713.85229"
+       y="719.85229"
        id="text12962"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
-         id="tspan12964"
          x="126.43893"
-         y="713.85229">MusicSheetReader.createMusicSheet(part-wise)</tspan></text>
+         y="719.85229"
+         id="tspan4638">.drawSheet(GraphicalMusicSheet)</tspan></text>
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="circle12966"
-       cx="109.14565"
-       cy="708.62408"
+       cx="110.25032"
+       cy="714.62408"
        r="9.0003204" />
     <circle
        style="fill:none;fill-opacity:0.46496815;stroke:#000000;stroke-width:3.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="circle12968"
        transform="scale(-1,1)"
        cx="-136.47205"
-       cy="769.42847"
+       cy="765.42847"
        r="27.611441" />
     <circle
        r="9.0003204"
-       cy="768.94946"
-       cx="108.34131"
+       cy="764.94946"
+       cx="110.25032"
        id="circle12970"
        style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <text
        sodipodi:linespacing="125%"
        id="text12972"
-       y="773.25909"
-       x="183.48221"
+       y="767.25909"
+       x="175.48221"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
-         y="773.25909"
-         x="183.48221"
-         id="tspan12974"
-         sodipodi:role="line">InstrumentReader.readNextXmlMeasure()</tspan></text>
+         y="767.25909"
+         x="175.48221"
+         sodipodi:role="line"
+         id="tspan4642">.drawMusicSystem</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="125.90648"
-       y="836.25696"
+       x="189.74557"
+       y="792.83301"
        id="text12976"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
-         id="tspan12978"
-         x="125.90648"
-         y="836.25696">RepetitionCalculator.calculateRepetitions()</tspan></text>
-    <circle
-       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       id="circle12980"
-       cx="108.61317"
-       cy="831.02875"
-       r="9.0003204" />
+         x="189.74557"
+         y="792.83301"
+         id="tspan4646">draw staff lines (measures), system lines,</tspan><tspan
+         sodipodi:role="line"
+         x="189.74557"
+         y="811.58301"
+         id="tspan4650">labels, instrument brackets, group brackets,</tspan><tspan
+         sodipodi:role="line"
+         x="189.74557"
+         y="830.33301"
+         id="tspan4652">measure numbers, ...</tspan></text>
     <rect
        style="opacity:1;fill:url(#linearGradient24408);fill-opacity:1;stroke:none;stroke-width:2.046;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:12.276, 12.276;stroke-dashoffset:0;stroke-opacity:1"
        id="rect24400"
@@ -670,17 +667,17 @@
     <flowRoot
        xml:space="preserve"
        id="flowRoot24792"
-       style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:30px;line-height:125%;font-family:'.Aqua Kana';-inkscape-font-specification:'.Aqua Kana, Light';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#316a2d;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;"
-       transform="matrix(0,1,-1,0,803.91867,-523.54761)"><flowRegion
+       style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:30px;line-height:125%;font-family:'.Aqua Kana';-inkscape-font-specification:'.Aqua Kana, Light';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#316a2d;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       transform="matrix(0,1,-1,0,805.91017,-523.54761)"><flowRegion
          id="flowRegion24794"><rect
            id="rect24796"
            width="227.37622"
            height="49.0812"
            x="665.10052"
            y="161.88872"
-           style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:30px;line-height:125%;font-family:'.Aqua Kana';-inkscape-font-specification:'.Aqua Kana, Light';text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#316a2d;fill-opacity:1;" /></flowRegion><flowPara
+           style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:30px;line-height:125%;font-family:'.Aqua Kana';-inkscape-font-specification:'.Aqua Kana, Light';text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#316a2d;fill-opacity:1" /></flowRegion><flowPara
          id="flowPara24798">READER</flowPara></flowRoot>    <flowRoot
-       transform="matrix(0,1,-1,0,804.18867,-313.54761)"
+       transform="matrix(0,1,-1,0,806.36427,-325.54761)"
        style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:30px;line-height:125%;font-family:'.Aqua Kana';-inkscape-font-specification:'.Aqua Kana, Light';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#316a2d;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        id="flowRoot24800"
        xml:space="preserve"><flowRegion
@@ -694,59 +691,204 @@
          id="flowPara24806">CALCULATOR</flowPara></flowRoot>    <flowRoot
        xml:space="preserve"
        id="flowRoot24808"
-       style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:30px;line-height:125%;font-family:'.Aqua Kana';-inkscape-font-specification:'.Aqua Kana, Light';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#316a2d;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;"
-       transform="matrix(0,1,-1,0,803.91867,-8.5492674)"><flowRegion
+       style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:30px;line-height:125%;font-family:'.Aqua Kana';-inkscape-font-specification:'.Aqua Kana, Light';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#316a2d;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       transform="matrix(0,1,-1,0,805.91017,-14.549267)"><flowRegion
          id="flowRegion24810"><rect
            id="rect24812"
            width="227.37622"
            height="49.0812"
            x="665.10052"
            y="161.88872"
-           style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:30px;line-height:125%;font-family:'.Aqua Kana';-inkscape-font-specification:'.Aqua Kana, Light';text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#316a2d;fill-opacity:1;" /></flowRegion><flowPara
+           style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:30px;line-height:125%;font-family:'.Aqua Kana';-inkscape-font-specification:'.Aqua Kana, Light';text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#316a2d;fill-opacity:1" /></flowRegion><flowPara
          id="flowPara24814">DRAWER</flowPara></flowRoot>    <text
        sodipodi:linespacing="125%"
        id="text4487"
-       y="214.76266"
-       x="154.30289"
+       y="212.76266"
+       x="152.30289"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
-         y="214.76266"
-         x="154.30289"
+         y="212.76266"
+         x="152.30289"
          id="tspan4489"
          sodipodi:role="line">.initializeReading()</tspan></text>
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 111.11301,176.26569 23.62592,16.26061"
+       d="m -250.88356,405.44337 23.62592,16.26061"
        id="path4540"
        inkscape:connector-curvature="0" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 135.11118,191.483 0,117.92009 -24.48444,11.792"
+       d="m -228.28061,421.05822 0,117.92009 -24.48444,11.792"
        id="path4788"
        inkscape:connector-curvature="0" />
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="path4240"
-       cx="109.0096"
+       cx="110.25032"
        cy="177.53448"
        r="9.0003204" />
     <circle
        r="9.0003204"
        cy="252.47372"
-       cx="136.97757"
+       cx="141.25032"
        id="circle4244"
        style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
     <circle
        style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="path4240-6"
-       cx="136.47713"
+       cx="133.25032"
        cy="293.93918"
        r="9.0003204" />
     <circle
        r="9.0003204"
        cy="209.53448"
-       cx="137.0096"
+       cx="131.25032"
        id="circle4491"
+       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot3459"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"><flowRegion
+         id="flowRegion3461"><rect
+           id="rect3463"
+           width="426.0032"
+           height="234.48592"
+           x="-462.83347"
+           y="196.67276" /></flowRegion><flowPara
+         id="flowPara3465"
+         style="-inkscape-font-specification:'sans-serif, Normal';font-family:sans-serif;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12.5px;text-anchor:start;text-align:start;writing-mode:lr;line-height:125%">CALCULATOR</flowPara><flowPara
+         id="flowPara3467"
+         style="-inkscape-font-specification:'sans-serif, Normal';font-family:sans-serif;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12.5px;text-anchor:start;text-align:start;writing-mode:lr;line-height:125%">MusicSheetCalculator.prepareGraphicalMusicSheet()</flowPara><flowPara
+         id="flowPara3469"
+         style="-inkscape-font-specification:'sans-serif, Normal';font-family:sans-serif;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12.5px;text-anchor:start;text-align:start;writing-mode:lr;line-height:125%">  LOOP createGraphicalMeasuresForSourceMeasureMusicSheetCalculator.calculate()  clean up  .createGraphicalTies  .calculateXLayout  .calculateMusicSystems  GraphicalMusicSheet.transformRelativeToAbsolutePosition</flowPara><flowPara
+         id="flowPara3471"
+         style="-inkscape-font-specification:'sans-serif, Normal';font-family:sans-serif;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12.5px;text-anchor:start;text-align:start;writing-mode:lr;line-height:125%" /><flowPara
+         id="flowPara3473"
+         style="-inkscape-font-specification:'sans-serif, Normal';font-family:sans-serif;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12.5px;text-anchor:start;text-align:start;writing-mode:lr;line-height:125%" /><flowPara
+         id="flowPara3475"
+         style="-inkscape-font-specification:'sans-serif, Normal';font-family:sans-serif;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12.5px;text-anchor:start;text-align:start;writing-mode:lr;line-height:125%" /><flowPara
+         id="flowPara3477"
+         style="-inkscape-font-specification:'sans-serif, Normal';font-family:sans-serif;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12.5px;text-anchor:start;text-align:start;writing-mode:lr;line-height:125%" /><flowPara
+         id="flowPara3479"
+         style="-inkscape-font-specification:'sans-serif, Normal';font-family:sans-serif;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12.5px;text-anchor:start;text-align:start;writing-mode:lr;line-height:125%" /><flowPara
+         id="flowPara3481"
+         style="-inkscape-font-specification:'sans-serif, Normal';font-family:sans-serif;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;font-size:12.5px;text-anchor:start;text-align:start;writing-mode:lr;line-height:125%" /></flowRoot>    <path
+       id="path3483-8"
+       style="fill:none;stroke:#000000;stroke-width:4;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       sodipodi:type="arc"
+       sodipodi:cx="53.186634"
+       sodipodi:cy="537.45044"
+       sodipodi:rx="86.347931"
+       sodipodi:ry="96.98632"
+       sodipodi:start="5.4105207"
+       sodipodi:end="0.87266463"
+       sodipodi:open="true"
+       d="m 108.69002,463.15461 a 86.347931,96.98632 0 0 1 30.84454,74.29583 86.347931,96.98632 0 0 1 -30.84455,74.29583" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="137.15019"
+       y="468.94165"
+       id="text4236-6"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4238-6"
+         x="137.15019"
+         y="468.94165">MusicSheetCalculator.calculate()</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text10511-2"
+       y="531.07343"
+       x="156.31084"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="531.07343"
+         x="156.31084"
+         id="tspan10513-3"
+         sodipodi:role="line">.calculateXLayout()</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="152.61774"
+       y="563.34631"
+       id="text4236-3-0"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4238-3-3"
+         x="152.61774"
+         y="563.34631">.calculateMusicSystems()</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text4487-5"
+       y="498.94165"
+       x="149.15019"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="498.94165"
+         x="149.15019"
+         id="tspan4489-3"
+         sodipodi:role="line">.createGraphicalTies()</tspan></text>
+    <circle
+       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path4240-3"
+       cx="109.09763"
+       cy="463.71347"
+       r="9.0003204" />
+    <circle
+       r="9.0003204"
+       cy="526.05286"
+       cx="138.89732"
+       id="circle4244-5"
+       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <circle
+       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path4240-6-7"
+       cx="126.09763"
+       cy="590.1181"
+       r="9.0003204" />
+    <circle
+       r="9.0003204"
+       cy="493.71347"
+       cx="130.09763"
+       id="circle4491-9"
+       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text
+       sodipodi:linespacing="125%"
+       id="text4510"
+       y="595.04004"
+       x="144.34099"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="595.04004"
+         x="144.34099"
+         id="tspan4512"
+         sodipodi:role="line">GraphicalMusicSheet.</tspan><tspan
+         y="613.79004"
+         x="144.34099"
+         sodipodi:role="line"
+         id="tspan4630">transformRelativeToAbsolutePosition()</tspan></text>
+    <circle
+       style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="circle4628"
+       cx="136.79732"
+       cy="560.05286"
+       r="9.0003204" />
+    <text
+       sodipodi:linespacing="125%"
+       id="text4632"
+       y="687.85229"
+       x="126.43893"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:monospace;-inkscape-font-specification:'monospace, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="687.85229"
+         x="126.43893"
+         id="tspan4634"
+         sodipodi:role="line">VexFlowMusicSheetDrawer.scale(zoom)</tspan></text>
+    <circle
+       r="9.0003204"
+       cy="682.62408"
+       cx="110.25032"
+       id="circle4636"
        style="fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   </g>
 </svg>
