@@ -1,7 +1,9 @@
 This is how OSMD works internally, from the input MusicXML document to the output rendered sheet music.
 
-<img src="images/flow.png" alt="OSMD Flow Image" style="box-shadow: 1px 1px 5px #aaa;">
+![OSMD Flow Image](images/flow.png)
 
+
+<!-- The following text is apparently not necessary anymore 
 * <div>It all starts with a MusicXML document. The element `score-partwise` is extracted from the XML document, and passed to a
 `MusicSheetReader` object (see `src/MusicalScore/ScoreIO/MusicSheetReader.ts`):
 ```typescript
@@ -21,3 +23,5 @@ The `MusicSheetReader.createMusicSheet` method:
 </div>
 * ...
 * ...
+
+-->
