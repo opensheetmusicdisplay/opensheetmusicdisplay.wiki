@@ -20,8 +20,8 @@
    inkscape:version="0.91 r13725"
    sodipodi:docname="OSMD-voices.svg"
    inkscape:export-filename="C:\Users\Andrea\src\GitHub\opensheetmusicdisplay.wiki\images\OSMD-voices.png"
-   inkscape:export-xdpi="90.077133"
-   inkscape:export-ydpi="90.077133">
+   inkscape:export-xdpi="100.18783"
+   inkscape:export-ydpi="100.18783">
   <metadata
      id="metadata29921">
     <rdf:RDF>
@@ -41,7 +41,7 @@
      objecttolerance="10"
      gridtolerance="10"
      guidetolerance="10"
-     inkscape:pageopacity="1"
+     inkscape:pageopacity="0"
      inkscape:pageshadow="2"
      inkscape:window-width="1366"
      inkscape:window-height="745"
@@ -524,17 +524,6 @@ fill: TRANSPARENT;
        id="tspan31377-4"
        x="8.3341818"
        y="166.29559">StaffEntry</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#ff3333;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     x="77.468491"
-     y="-10.961096"
-     id="text31375-8-5"
-     sodipodi:linespacing="125%"><tspan
-       sodipodi:role="line"
-       id="tspan31377-4-0"
-       x="77.468491"
-       y="-10.961096">Voice</tspan></text>
   <rect
      style="fill:none;fill-opacity:1;stroke:#0df20d;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect35177"
