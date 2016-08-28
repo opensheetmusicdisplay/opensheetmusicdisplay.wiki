@@ -1,9 +1,3 @@
-<style>
-.markdown-body img {
-  background-color: transparent !important;
-}
-</style>
-
 Here is an overview of the terms used in the OSMD object model:
 
 ![General OSMD](images/general.png)
