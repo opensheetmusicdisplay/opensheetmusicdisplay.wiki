@@ -1,6 +1,6 @@
 <style>
 .markdown-body img {
-  background-color: transparent;
+  background-color: transparent !important;
 }
 </style>
 
