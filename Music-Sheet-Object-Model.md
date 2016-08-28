@@ -1,4 +1,8 @@
+Here is an overview of the terms used in the OSMD object model:
+
 ![General OSMD](images/general.png)
+
+More specifically, the most important differences between OSMD and the VexFlow naming are:
 
 ||VexFlow|OSMD|
 |---|---|---|
