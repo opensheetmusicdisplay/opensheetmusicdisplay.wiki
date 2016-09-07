@@ -13,7 +13,7 @@
    x="0"
    y="0"
    width="700"
-   height="300"
+   height="350"
    version="1.1"
    style="display:block"
    id="svg2"
@@ -48,8 +48,8 @@
      id="namedview3167"
      showgrid="false"
      inkscape:zoom="1.0381163"
-     inkscape:cx="381.63116"
-     inkscape:cy="176.37417"
+     inkscape:cx="434.08151"
+     inkscape:cy="214.9055"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
@@ -186,7 +186,7 @@ fill: TRANSPARENT;
        x2="555.44684"
        y2="267.68964"
        gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(0.65822788,0,0,1.1736753,321.44327,-151.05626)" />
+       gradientTransform="matrix(0.65822788,0,0,1.1736753,321.63118,-94.313275)" />
     <linearGradient
        inkscape:collect="always"
        id="linearGradient18581">
@@ -200,30 +200,16 @@ fill: TRANSPARENT;
          id="stop18585" />
     </linearGradient>
   </defs>
-  <rect
-     style="fill:#0086cc;fill-opacity:0.11764706;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-     id="rect19187"
-     width="160.06889"
-     height="239.76282"
-     x="57.897247"
-     y="38.657837" />
   <path
-     d="m 89,118.74309 60,0 0,4 -60,0 0,-4 z"
+     d="m 89,168.74309 60,0 0,4 -60,0 0,-4 z"
      class="g6_1"
      id="path2740"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
-  <rect
-     style="fill:#227098;fill-opacity:0.11764706;stroke:none;stroke-width:0.99870098;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-     id="rect16547"
-     width="184.1097"
-     height="239.55864"
-     x="222.73346"
-     y="38.645405" />
   <g
      id="g2632"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_g"
        transform="matrix(20,0,0,20,269.8,592.7)"
@@ -234,19 +220,19 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <path
-     d="m 89.4188,114.24309 c 47,-22 260.8,-11.6 305.4,15 -44.7,-25.3 -258.4,-35.8 -305.4,-15 z"
+     d="m 89.4188,164.24309 c 47,-22 260.8,-11.6 305.4,15 -44.7,-25.3 -258.4,-35.8 -305.4,-15 z"
      class="g1_1"
      id="path88"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
   <path
-     d="m 171,124.74309 69,0 0,4 -69,0 0,-4 z"
+     d="m 171,174.74309 69,0 0,4 -69,0 0,-4 z"
      class="g6_1"
      id="path2748"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 171,118.74309 69,0 0,4 -69,0 0,-4 z"
+     d="m 171,168.74309 69,0 0,4 -69,0 0,-4 z"
      class="g6_1"
      id="path2746"
      inkscape:connector-curvature="0"
@@ -254,7 +240,7 @@ fill: TRANSPARENT;
   <g
      id="g234"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_2"
        transform="matrix(20,0,0,20,262.3,627)"
@@ -265,173 +251,159 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7624-0"
      width="16.375824"
      height="76.581001"
      x="226.8532"
-     y="109.20294" />
+     y="159.20294" />
   <path
-     d="m 91.5188,233.54309 c 32.1,9.3 128.6,9.3 160.8,0 -32.2,10.5 -128.7,10.5 -160.8,0 z"
+     d="m 91.5188,283.54309 c 32.1,9.3 128.6,9.3 160.8,0 -32.2,10.5 -128.7,10.5 -160.8,0 z"
      class="g1_1"
      id="path90"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
   <path
-     d="m 127.5188,165.04309 c 6.6,4.4 26.3,4.4 32.9,0 -6.6,5.6 -26.3,5.6 -32.9,0 z"
+     d="m 127.5188,215.04309 c 6.6,4.4 26.3,4.4 32.9,0 -6.6,5.6 -26.3,5.6 -32.9,0 z"
      class="g1_1"
      id="path92"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
   <path
-     d="m 124.6188,225.44309 c 15.2,15.4 85.1,7.6 89.7,-9.1 -4.5,17.9 -74.4,25.7 -89.7,9.1 z"
+     d="m 124.6188,275.44309 c 15.2,15.4 85.1,7.6 89.7,-9.1 -4.5,17.9 -74.4,25.7 -89.7,9.1 z"
      class="g1_1"
      id="path94"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
   <path
-     d="m 262.1188,132.74309 45,0 0,4 -45,0 0,-4 z"
+     d="m 262.1188,182.74309 45,0 0,4 -45,0 0,-4 z"
      class="g6_1"
      id="path2756"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     y="109.20294"
+     y="159.20294"
      x="248.8532"
      height="76.581001"
      width="16.375824"
      id="rect7641"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 264.8188,168.44309 c 10.9,7.7 43.6,7.7 54.5,0 -10.9,8.9 -43.6,8.9 -54.5,0 z"
+     d="m 264.8188,218.44309 c 10.9,7.7 43.6,7.7 54.5,0 -10.9,8.9 -43.6,8.9 -54.5,0 z"
      class="g1_1"
      id="path98"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
-  <rect
-     style="fill:#0086cb;fill-opacity:0.11764706;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-     id="rect19189"
-     width="124.2635"
-     height="239.85753"
-     x="414.21176"
-     y="38.468616" />
   <path
-     d="m 433.8188,208.24309 c 18.1,-10.6 72.5,-10.6 90.6,0 -18.1,-9.3 -72.5,-9.3 -90.6,0 z"
+     d="m 433.8188,258.24309 c 18.1,-10.6 72.5,-10.6 90.6,0 -18.1,-9.3 -72.5,-9.3 -90.6,0 z"
      class="g1_1"
      id="path100"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
-  <rect
-     y="37.550484"
-     x="543.62842"
-     height="240.73051"
-     width="147.77364"
-     id="rect19191"
-     style="fill:#00a8ff;fill-opacity:0.11764706;stroke:none;stroke-width:1.09029818;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 634.5188,156.94309 c 19.8,9.3 79.2,9.3 99,0 -19.8,10.6 -79.2,10.6 -99,0 z"
+     d="m 634.5188,206.94309 c 19.8,9.3 79.2,9.3 99,0 -19.8,10.6 -79.2,10.6 -99,0 z"
      class="g1_1"
      id="path102"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
   <path
-     d="m 684.7188,139.44309 c 10.3,-8.4 41.2,-8.4 51.5,0 -10.3,-7.2 -41.2,-7.2 -51.5,0 z"
+     d="m 684.7188,189.44309 c 10.3,-8.4 41.2,-8.4 51.5,0 -10.3,-7.2 -41.2,-7.2 -51.5,0 z"
      class="g1_1"
      id="path104"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
   <path
-     d="m 307.1188,137.74309 -10,0 0,4 10,0 0,-4 z"
+     d="m 307.1188,187.74309 -10,0 0,4 10,0 0,-4 z"
      class="g6_1"
      id="path2758"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7643"
      width="16.375824"
      height="76.581001"
      x="294.85321"
-     y="109.20294" />
+     y="159.20294" />
   <path
-     d="m 40.618796,135.24309 372.000004,0 m -372.000004,7 372.000004,0 m -372.000004,8 372.000004,0 m -372.000004,8 372.000004,0 m -372.000004,7 372.000004,0"
+     d="m 40.618796,185.24309 372.000004,0 m -372.000004,7 372.000004,0 m -372.000004,8 372.000004,0 m -372.000004,8 372.000004,0 m -372.000004,7 372.000004,0"
      class="g2_1"
      id="path120"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:bevel" />
   <path
-     d="m 330,118.74309 69,0 0,4 -69,0 0,-4 z"
+     d="m 330,168.74309 69,0 0,4 -69,0 0,-4 z"
      class="g6_1"
      id="path2766"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 330,124.74309 69,0 0,4 -69,0 0,-4 z"
+     d="m 330,174.74309 69,0 0,4 -69,0 0,-4 z"
      class="g6_1"
      id="path2768"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     y="109.20294"
+     y="159.20294"
      x="316.85321"
      height="76.581001"
      width="16.375824"
      id="rect7645"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 40.618796,215.24309 372.000004,0 m -372.000004,7 372.000004,0 m -372.000004,8 372.000004,0 m -372.000004,8 372.000004,0 m -372.000004,7 372.000004,0"
+     d="m 40.618796,265.24309 372.000004,0 m -372.000004,7 372.000004,0 m -372.000004,8 372.000004,0 m -372.000004,8 372.000004,0 m -372.000004,7 372.000004,0"
      class="g2_1"
      id="path124"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:bevel" />
   <rect
-     y="187.20294"
+     y="237.20294"
      x="248.85321"
      height="81.397423"
      width="16.375824"
      id="rect7657"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 412.6188,135.24309 435,0 m -435,7 435,0 m -435,8 435,0 m -435,8 435,0 m -435,7 435,0"
+     d="m 412.6188,185.24309 435,0 m -435,7 435,0 m -435,8 435,0 m -435,8 435,0 m -435,7 435,0"
      class="g2_1"
      id="path130"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:bevel" />
   <path
-     d="m 412.6188,215.24309 435,0 m -435,7 435,0 m -435,8 435,0 m -435,8 435,0 m -435,7 435,0"
+     d="m 412.6188,265.24309 435,0 m -435,7 435,0 m -435,8 435,0 m -435,8 435,0 m -435,7 435,0"
      class="g2_1"
      id="path132"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:bevel" />
   <path
-     d="m 40.118796,134.74309 0,110"
+     d="m 40.118796,184.74309 0,110"
      class="g3_1"
      id="path160"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:bevel" />
   <path
-     d="m 411.1188,134.74309 0,110"
+     d="m 411.1188,184.74309 0,110"
      class="g3_1"
      id="path164"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:bevel" />
   <path
-     d="m 846.1188,134.74309 0,110"
+     d="m 846.1188,184.74309 0,110"
      class="g3_1"
      id="path172"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:bevel" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7647"
      width="16.375824"
      height="76.581001"
      x="340.85321"
-     y="109.20294" />
+     y="159.20294" />
   <g
      id="g264"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_2"
        transform="matrix(20,0,0,20,506.6,630.8)"
@@ -444,7 +416,7 @@ fill: TRANSPARENT;
   <g
      id="g276"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_2"
        transform="matrix(20,0,0,20,531.7,627)"
@@ -457,7 +429,7 @@ fill: TRANSPARENT;
   <g
      id="g282"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_3"
        transform="matrix(20,0,0,20,559.9,604.1)"
@@ -468,7 +440,7 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <path
-     d="m 620.1188,206.74309 15,0"
+     d="m 620.1188,256.74309 15,0"
      class="g5_1"
      id="path892"
      inkscape:connector-curvature="0"
@@ -476,7 +448,7 @@ fill: TRANSPARENT;
   <g
      id="g288"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_3"
        transform="matrix(20,0,0,20,633.4,665.2)"
@@ -489,7 +461,7 @@ fill: TRANSPARENT;
   <g
      id="g294"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_2"
        transform="matrix(20,0,0,20,632.1,615.6)"
@@ -502,7 +474,7 @@ fill: TRANSPARENT;
   <g
      id="g312"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_3"
        transform="matrix(20,0,0,20,808,615.6)"
@@ -515,7 +487,7 @@ fill: TRANSPARENT;
   <g
      id="g318"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_3"
        transform="matrix(20,0,0,20,833.1,627)"
@@ -526,66 +498,66 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <rect
-     style="fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="fill:#0086cc;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect6789"
      width="20.228947"
      height="172.42769"
      x="74.099373"
-     y="94.272064" />
+     y="144.27206" />
   <path
-     d="m 89.6188,145.24309 0,-26.04343"
+     d="m 89.6188,195.24309 0,-26.04343"
      class="g4_1"
      id="path488"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 79.6188,231.24309 0,23"
+     d="m 79.6188,281.24309 0,23"
      class="g4_1"
      id="path494"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 125.1188,181.74309 92,0 0,4 -92,0 0,-4 z"
+     d="m 125.1188,231.74309 92,0 0,4 -92,0 0,-4 z"
      class="g6_1"
      id="path2744"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     y="94.272064"
+     y="144.27206"
      x="110.09937"
      height="172.42769"
      width="20.228947"
      id="rect7618"
-     style="fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="fill:#0086cc;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 116.6188,163.24309 0,25"
+     d="m 116.6188,213.24309 0,25"
      class="g4_1"
      id="path496"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 148.1188,124.74309 -10,0 0,4 10,0 0,-4 z"
+     d="m 148.1188,174.74309 -10,0 0,4 10,0 0,-4 z"
      class="g6_1"
      id="path2742"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     style="fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="fill:#0086cc;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7620"
      width="20.228947"
      height="172.42769"
      x="134.09937"
-     y="94.272064" />
+     y="144.27206" />
   <path
-     d="m 148.6188,145.24309 0,-25.70286"
+     d="m 148.6188,195.24309 0,-25.70286"
      class="g4_1"
      id="path498"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 125.6188,213.24309 0,-30.87315"
+     d="m 125.6188,263.24309 0,-30.87315"
      class="g4_1"
      id="path500"
      inkscape:connector-curvature="0"
@@ -594,328 +566,328 @@ fill: TRANSPARENT;
   <g
      id="g2638"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)" />
+     transform="translate(-18.881204,-419.25691)" />
   <rect
-     y="109.20294"
+     y="159.20294"
      x="362.85321"
      height="76.581001"
      width="16.375824"
      id="rect7649"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7651"
      width="16.375824"
      height="75.136093"
      x="386.85321"
-     y="109.20294" />
+     y="159.20294" />
   <rect
-     y="94.272064"
+     y="144.27206"
      x="158.09937"
      height="172.42769"
      width="20.228947"
      id="rect7622"
-     style="fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="fill:#0086cc;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 171.00005,202.24309 0,-19.87315"
+     d="m 171.00005,252.24309 0,-19.87315"
      class="g4_1"
      id="path502"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 162.6188,163.24309 0,19"
+     d="m 162.6188,213.24309 0,19"
      class="g4_1"
      id="path504"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 171.6188,148.24309 0,-29.04343"
+     d="m 171.6188,198.24309 0,-29.04343"
      class="g4_1"
      id="path506"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <rect
-     style="fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="fill:#0086cc;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7624"
      width="20.228947"
      height="172.42769"
      x="182.09937"
-     y="94.272064" />
+     y="144.27206" />
   <path
-     d="m 193.6188,145.24309 0,-26.04343"
+     d="m 193.6188,195.24309 0,-26.04343"
      class="g4_1"
      id="path508"
      inkscape:connector-curvature="0"
-     style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
+     style="fill:#0086cc;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel;fill-opacity:0.86274511"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 216.6188,206.24309 0,-22"
+     d="m 216.6188,256.24309 0,-22"
      class="g4_1"
      id="path530"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 216.6188,152.24309 0,-31"
+     d="m 216.6188,202.24309 0,-31"
      class="g4_1"
      id="path532"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 330,189.74309 46,0 0,4 -46,0 0,-4 z"
+     d="m 330,239.74309 46,0 0,4 -46,0 0,-4 z"
      class="g6_1"
      id="path2764"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     y="187.20294"
+     y="237.20294"
      x="362.85321"
      height="81.397423"
      width="16.375824"
      id="rect7653"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 262.6188,210.24309 0,-18"
+     d="m 262.6188,260.24309 0,-18"
      class="g4_1"
      id="path534"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#227098;fill-opacity:0.86274511;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7655"
      width="16.375824"
      height="80.915787"
      x="316.85321"
-     y="187.68459" />
+     y="237.68459" />
   <path
-     d="m 253.6188,167.24309 0,18"
+     d="m 253.6188,217.24309 0,18"
      class="g4_1"
      id="path536"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 262.6188,156.24309 0,-22.92657"
+     d="m 262.6188,206.24309 0,-22.92657"
      class="g4_1"
      id="path538"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 239.6188,148.24309 0,-29.16739"
+     d="m 239.6188,198.24309 0,-29.16739"
      class="g4_1"
      id="path540"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 254.00005,232.24309 0,22"
+     d="m 254.00005,282.24309 0,22"
      class="g4_1"
      id="path544"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 320.6188,167.24309 0,18"
+     d="m 320.6188,217.24309 0,18"
      class="g4_1"
      id="path546"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 307.6188,156.24309 0,-23.16739"
+     d="m 307.6188,206.24309 0,-23.16739"
      class="g4_1"
      id="path548"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 321.00005,235.24309 0,22"
+     d="m 321.00005,285.24309 0,22"
      class="g4_1"
      id="path550"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 330,213.24309 0,-22.92657"
+     d="m 330,263.24309 0,-22.92657"
      class="g4_1"
      id="path552"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 330.6188,152.24309 0,-32.92657"
+     d="m 330.6188,202.24309 0,-32.92657"
      class="g4_1"
      id="path554"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 375.6188,213.24309 0,-22.92657"
+     d="m 375.6188,263.24309 0,-22.92657"
      class="g4_1"
      id="path556"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 375.6188,148.24309 0,-29.16739"
+     d="m 375.6188,198.24309 0,-29.16739"
      class="g4_1"
      id="path558"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 352.6188,145.24309 0,-25.92657"
+     d="m 352.6188,195.24309 0,-25.92657"
      class="g4_1"
      id="path560"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 398.6188,152.24309 0,-32.68575"
+     d="m 398.6188,202.24309 0,-32.68575"
      class="g4_1"
      id="path562"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <rect
-     y="187.42012"
+     y="237.42012"
      x="420.17206"
      height="33.586327"
      width="16.375824"
      id="rect7672"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 432.6188,210.24309 0,-18"
+     d="m 432.6188,260.24309 0,-18"
      class="g4_1"
      id="path564"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <rect
-     y="116.0144"
+     y="166.0144"
      x="420.17206"
      height="31.85924"
      width="16.375824"
      id="rect7668"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 432.6188,141.24309 0,-21"
+     d="m 432.6188,191.24309 0,-21"
      class="g4_1"
      id="path566"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7674"
      width="16.375824"
      height="40.397747"
      x="419.89999"
-     y="224.60867" />
+     y="274.60867" />
   <path
-     d="m 422.6188,239.24309 0,21"
+     d="m 422.6188,289.24309 0,21"
      class="g4_1"
      id="path570"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 447.6188,178.74309 51.2,5.9 0,3.8 -51.2,-5.8 0,-3.9 z"
+     d="m 447.6188,228.74309 51.2,5.9 0,3.8 -51.2,-5.8 0,-3.9 z"
      class="g6_1"
      id="path2796"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 447.6188,173.04309 51.2,5.8 0,3.9 -51.2,-5.9 0,-3.8 z"
+     d="m 447.6188,223.04309 51.2,5.8 0,3.9 -51.2,-5.9 0,-3.8 z"
      class="g6_1"
      id="path2798"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     y="146.60867"
+     y="196.60867"
      x="444.17206"
      height="40.397747"
      width="16.375824"
      id="rect7676"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 448.37798,155.12268 -0.36123,27.06409"
+     d="m 448.37798,205.12268 -0.36123,27.06409"
      class="g4_1"
      id="path656"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7678"
      width="16.375824"
      height="40.397747"
      x="468.17206"
-     y="142.60867" />
+     y="192.60867" />
   <path
-     d="m 473.6188,151.24309 0,32"
+     d="m 473.6188,201.24309 0,32"
      class="g4_1"
      id="path658"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <rect
-     y="150.60867"
+     y="200.60867"
      x="494.17206"
      height="40.397747"
      width="16.375824"
      id="rect7680"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 498.49839,162.76145 -0.46098,24.80615"
+     d="m 498.49839,212.76145 -0.46098,24.80615"
      class="g4_1"
      id="path662"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <rect
-     y="202.60867"
+     y="252.60867"
      x="520.17206"
      height="40.397747"
      width="16.375824"
      id="rect7684"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 523.6188,212.24309 0,26"
+     d="m 523.6188,262.24309 0,26"
      class="g4_1"
      id="path664"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7682"
      width="16.375793"
      height="35.581333"
      x="520.17206"
-     y="148.60867" />
+     y="198.60867" />
   <path
-     d="m 523.6188,159.24309 0,20"
+     d="m 523.6188,209.24309 0,20"
      class="g4_1"
      id="path666"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 557.1188,115.64309 51.1,7.8 0,3.8 -51.1,-7.8 0,-3.8 z"
+     d="m 557.1188,165.64309 51.1,7.8 0,3.8 -51.1,-7.8 0,-3.8 z"
      class="g6_1"
      id="path2802"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 557.1188,109.84309 51.1,7.8 0,3.8 -51.1,-7.7 0,-3.9 z"
+     d="m 557.1188,159.84309 51.1,7.8 0,3.8 -51.1,-7.7 0,-3.9 z"
      class="g6_1"
      id="path2800"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7686"
      width="14.432092"
      height="33.962311"
      x="546.11578"
-     y="107.04411" />
+     y="157.04411" />
   <g
      id="g1886"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,566.9,604.1)"
@@ -926,49 +898,49 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <rect
-     y="137.17328"
+     y="187.17328"
      x="547.23724"
      height="13.492544"
      width="14.672934"
      id="rect7719"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 557.6188,141.75739 0,-30.87659"
+     d="m 557.6188,191.75739 0,-30.87659"
      class="g4_1"
      id="path670"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 570.1188,199.74309 15,0"
+     d="m 570.1188,249.74309 15,0"
      class="g5_1"
      id="path886"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-linejoin:bevel" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7725"
      width="14.672913"
      height="25.292757"
      x="571.19379"
-     y="179.71365" />
+     y="229.71365" />
   <path
-     d="m 582.6188,198.24309 0,-16"
+     d="m 582.6188,248.24309 0,-16"
      class="g4_1"
      id="path672"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7721"
      width="14.913733"
      height="35.888874"
      x="570.95294"
-     y="109.11754" />
+     y="159.11754" />
   <g
      id="g1910"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,592,607.9)"
@@ -979,194 +951,194 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <rect
-     y="141.51387"
+     y="191.51387"
      x="572.17206"
      height="13.492544"
      width="14.672934"
      id="rect7723"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 582.6188,145.75739 0,-31.04687"
+     d="m 582.6188,195.75739 0,-31.04687"
      class="g4_1"
      id="path674"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <path
-     d="m 620.1188,199.74309 15,0"
+     d="m 620.1188,249.74309 15,0"
      class="g5_1"
      id="path890"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-linejoin:bevel" />
   <path
-     d="m 632.3188,165.34309 94.4,5.8 0,3.8 -94.4,-5.8 0,-3.8 z"
+     d="m 632.3188,215.34309 94.4,5.8 0,3.8 -94.4,-5.8 0,-3.8 z"
      class="g6_1"
      id="path2804"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     y="163.50522"
+     y="213.50522"
      x="621.19379"
      height="39.501183"
      width="14.672913"
      id="rect7735"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 632.6188,194.24309 0,-27"
+     d="m 632.6188,244.24309 0,-27"
      class="g4_1"
      id="path676"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 632.3188,125.34309 26.1,-1 0,3.8 -26.1,1 0,-3.8 z"
+     d="m 632.3188,175.34309 26.1,-1 0,3.8 -26.1,1 0,-3.8 z"
      class="g6_1"
      id="path2812"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 632.3188,119.64309 51.2,-2 0,3.8 -51.2,2 0,-3.8 z"
+     d="m 632.3188,169.64309 51.2,-2 0,3.8 -51.2,2 0,-3.8 z"
      class="g6_1"
      id="path2810"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <rect
-     y="117.59917"
+     y="167.59917"
      x="621.19379"
      height="35.40723"
      width="14.672913"
      id="rect7731"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <rect
-     y="115.96634"
+     y="165.96634"
      x="645.19379"
      height="45.040062"
      width="14.672913"
      id="rect7739"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <path
-     d="m 657.6188,152.24309 0,-33.02172"
+     d="m 657.6188,202.24309 0,-33.02172"
      class="g4_1"
      id="path686"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7737"
      width="14.672913"
      height="36.611336"
      x="621.19379"
-     y="209.51385" />
+     y="259.51385" />
   <path
-     d="m 623.6188,216.24309 0,26"
+     d="m 623.6188,266.24309 0,26"
      class="g4_1"
      id="path688"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 682.6188,141.24309 0,-22"
+     d="m 682.6188,191.24309 0,-22"
      class="g4_1"
      id="path718"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 707.6188,198.24309 0,-26"
+     d="m 707.6188,248.24309 0,-26"
      class="g4_1"
      id="path720"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 744.6188,198.24309 0,-16"
+     d="m 744.6188,248.24309 0,-16"
      class="g4_1"
      id="path722"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 735.6188,155.24309 0,24"
+     d="m 735.6188,205.24309 0,24"
      class="g4_1"
      id="path724"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 744.6188,141.24309 0,-31"
+     d="m 744.6188,191.24309 0,-31"
      class="g4_1"
      id="path726"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 726.6188,202.24309 0,-29"
+     d="m 726.6188,252.24309 0,-29"
      class="g4_1"
      id="path728"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 769.6188,137.24309 0,-27"
+     d="m 769.6188,187.24309 0,-27"
      class="g4_1"
      id="path730"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 805.6188,145.24309 0,-35"
+     d="m 805.6188,195.24309 0,-35"
      class="g4_1"
      id="path734"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 784.6188,148.24309 0,-38"
+     d="m 784.6188,198.24309 0,-38"
      class="g4_1"
      id="path736"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 821.6188,159.24309 0,21"
+     d="m 821.6188,209.24309 0,21"
      class="g4_1"
      id="path738"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel" />
   <path
-     d="m 159.1188,206.74309 14,0"
+     d="m 159.1188,256.74309 14,0"
      class="g5_1"
      id="path830"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-linejoin:bevel" />
   <path
-     d="m 204.1188,206.74309 15,0"
+     d="m 204.1188,256.74309 15,0"
      class="g5_1"
      id="path834"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-linejoin:bevel" />
   <path
-     d="m 570.1188,206.74309 15,0"
+     d="m 570.1188,256.74309 15,0"
      class="g5_1"
      id="path888"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-linejoin:bevel" />
   <path
-     d="m 714.1188,206.74309 14,0"
+     d="m 714.1188,256.74309 14,0"
      class="g5_1"
      id="path908"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-linejoin:bevel" />
   <path
-     d="m 696.1188,199.74309 14,0"
+     d="m 696.1188,249.74309 14,0"
      class="g5_1"
      id="path910"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-linejoin:bevel" />
   <path
-     d="m 696.1188,206.74309 14,0"
+     d="m 696.1188,256.74309 14,0"
      class="g5_1"
      id="path912"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-linejoin:bevel" />
   <path
-     d="m 732.1188,199.74309 14,0"
+     d="m 732.1188,249.74309 14,0"
      class="g5_1"
      id="path914"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-linejoin:bevel" />
   <path
-     d="m 732.1188,206.74309 14,0"
+     d="m 732.1188,256.74309 14,0"
      class="g5_1"
      id="path916"
      inkscape:connector-curvature="0"
@@ -1174,7 +1146,7 @@ fill: TRANSPARENT;
   <g
      id="g1322"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,98.8,615.6)"
@@ -1187,7 +1159,7 @@ fill: TRANSPARENT;
   <g
      id="g1352"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_6"
        transform="matrix(20,0,0,20,98.5,699.6)"
@@ -1200,7 +1172,7 @@ fill: TRANSPARENT;
   <g
      id="g1358"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,135.1,684.3)"
@@ -1213,7 +1185,7 @@ fill: TRANSPARENT;
   <g
      id="g1364"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,135.1,630.8)"
@@ -1226,7 +1198,7 @@ fill: TRANSPARENT;
   <g
      id="g1370"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,157.8,615.6)"
@@ -1239,7 +1211,7 @@ fill: TRANSPARENT;
   <g
      id="g1376"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,180.5,672.9)"
@@ -1252,7 +1224,7 @@ fill: TRANSPARENT;
   <g
      id="g1382"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,180.5,630.8)"
@@ -1265,7 +1237,7 @@ fill: TRANSPARENT;
   <g
      id="g1388"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,180.5,619.4)"
@@ -1278,7 +1250,7 @@ fill: TRANSPARENT;
   <g
      id="g1394"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,226,676.7)"
@@ -1291,7 +1263,7 @@ fill: TRANSPARENT;
   <g
      id="g1400"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,226,623.2)"
@@ -1304,7 +1276,7 @@ fill: TRANSPARENT;
   <g
      id="g1406"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,203.3,615.6)"
@@ -1317,7 +1289,7 @@ fill: TRANSPARENT;
   <g
      id="g1484"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,248.7,619.4)"
@@ -1330,7 +1302,7 @@ fill: TRANSPARENT;
   <g
      id="g1496"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,272.4,680.5)"
@@ -1343,7 +1315,7 @@ fill: TRANSPARENT;
   <g
      id="g1502"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,272.4,634.7)"
@@ -1356,7 +1328,7 @@ fill: TRANSPARENT;
   <g
      id="g1508"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,272.4,627)"
@@ -1369,7 +1341,7 @@ fill: TRANSPARENT;
   <g
      id="g1526"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,272.4,699.6)"
@@ -1382,7 +1354,7 @@ fill: TRANSPARENT;
   <g
      id="g1532"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,339.4,684.3)"
@@ -1395,7 +1367,7 @@ fill: TRANSPARENT;
   <g
      id="g1538"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,339.4,634.7)"
@@ -1408,7 +1380,7 @@ fill: TRANSPARENT;
   <g
      id="g1544"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,339.4,623.2)"
@@ -1421,7 +1393,7 @@ fill: TRANSPARENT;
   <g
      id="g1550"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,316.7,627)"
@@ -1434,7 +1406,7 @@ fill: TRANSPARENT;
   <g
      id="g1562"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,339.4,703.4)"
@@ -1447,7 +1419,7 @@ fill: TRANSPARENT;
   <g
      id="g1568"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,362.2,615.6)"
@@ -1460,7 +1432,7 @@ fill: TRANSPARENT;
   <g
      id="g1574"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,384.9,684.3)"
@@ -1473,7 +1445,7 @@ fill: TRANSPARENT;
   <g
      id="g1580"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,384.9,619.4)"
@@ -1486,7 +1458,7 @@ fill: TRANSPARENT;
   <g
      id="g1586"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,407.6,623.2)"
@@ -1499,7 +1471,7 @@ fill: TRANSPARENT;
   <g
      id="g1592"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,441.4,680.5)"
@@ -1512,7 +1484,7 @@ fill: TRANSPARENT;
   <g
      id="g1598"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,441.4,611.7)"
@@ -1525,7 +1497,7 @@ fill: TRANSPARENT;
   <g
      id="g1610"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,441.4,707.2)"
@@ -1538,7 +1510,7 @@ fill: TRANSPARENT;
   <g
      id="g1856"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,466.5,623.2)"
@@ -1551,7 +1523,7 @@ fill: TRANSPARENT;
   <g
      id="g1868"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,491.6,619.4)"
@@ -1564,7 +1536,7 @@ fill: TRANSPARENT;
   <g
      id="g1880"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,516.7,630.8)"
@@ -1577,7 +1549,7 @@ fill: TRANSPARENT;
   <g
      id="g1892"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,541.8,680.5)"
@@ -1590,7 +1562,7 @@ fill: TRANSPARENT;
   <g
      id="g1898"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,541.8,627)"
@@ -1603,7 +1575,7 @@ fill: TRANSPARENT;
   <g
      id="g1904"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,592,669)"
@@ -1616,7 +1588,7 @@ fill: TRANSPARENT;
   <g
      id="g1922"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_6"
        transform="matrix(20,0,0,20,641.9,684.3)"
@@ -1629,7 +1601,7 @@ fill: TRANSPARENT;
   <g
      id="g1928"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,642.2,665.2)"
@@ -1640,7 +1612,7 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <path
-     d="m 632.6188,145.24309 0,-24.85143"
+     d="m 632.6188,195.24309 0,-24.85143"
      class="g4_1"
      id="path680"
      inkscape:connector-curvature="0"
@@ -1649,7 +1621,7 @@ fill: TRANSPARENT;
   <g
      id="g1940"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,642.2,615.6)"
@@ -1660,16 +1632,16 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7733"
      width="14.672913"
      height="31.072456"
      x="619.19379"
-     y="147.51387" />
+     y="197.51387" />
   <g
      id="g1958"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,667.2,623.2)"
@@ -1680,16 +1652,16 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7741"
      width="14.672913"
      height="34.608006"
      x="671.19379"
-     y="114.39841" />
+     y="164.39841" />
   <g
      id="g2054"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,692.3,611.7)"
@@ -1702,7 +1674,7 @@ fill: TRANSPARENT;
   <g
      id="g2066"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,735.5,672.9)"
@@ -1715,7 +1687,7 @@ fill: TRANSPARENT;
   <g
      id="g2072"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,717.4,669)"
@@ -1728,7 +1700,7 @@ fill: TRANSPARENT;
   <g
      id="g2078"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,753.6,669)"
@@ -1749,7 +1721,7 @@ fill: TRANSPARENT;
   <g
      id="g2088"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,753.6,611.7)"
@@ -1762,7 +1734,7 @@ fill: TRANSPARENT;
   <g
      id="g2094"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,794.4,619.4)"
@@ -1775,7 +1747,7 @@ fill: TRANSPARENT;
   <g
      id="g2100"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,778.7,607.9)"
@@ -1788,7 +1760,7 @@ fill: TRANSPARENT;
   <g
      id="g2106"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,815,615.6)"
@@ -1801,7 +1773,7 @@ fill: TRANSPARENT;
   <g
      id="g2118"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,840.1,627)"
@@ -1814,7 +1786,7 @@ fill: TRANSPARENT;
   <g
      id="g2340"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_7"
        transform="matrix(20,0,0,20,65.5,627)"
@@ -1827,7 +1799,7 @@ fill: TRANSPARENT;
   <g
      id="g2352"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_8"
        transform="matrix(20,0,0,20,65.5,692)"
@@ -1840,7 +1812,7 @@ fill: TRANSPARENT;
   <g
      id="g2468"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_c"
        transform="matrix(20,0,0,20,98.8,684.3)"
@@ -1851,16 +1823,16 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7670"
      width="16.375824"
      height="28.137157"
      x="420.17206"
-     y="154.60867" />
+     y="204.60867" />
   <g
      id="g2498"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_a"
        transform="matrix(20,0,0,20,441.4,634.7)"
@@ -1871,16 +1843,16 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <rect
-     y="193.72412"
+     y="243.72412"
      x="519.83148"
      height="19.282299"
      width="16.716366"
      id="rect7688"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#0086cb;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <g
      id="g2546"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_c"
        transform="matrix(20,0,0,20,541.8,671.7)"
@@ -1893,7 +1865,7 @@ fill: TRANSPARENT;
   <g
      id="g2552"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_a"
        transform="matrix(20,0,0,20,541.8,596.5)"
@@ -1905,13 +1877,13 @@ fill: TRANSPARENT;
   </g>
   <text
      x="148"
-     y="-537"
+     y="-487"
      dx="0"
      class="s5_1"
      id="text2650"
      style="font-size:18.32999992px;font-family:MScoreText_1j1"></text>
   <path
-     d="m 623.6188,155.24309 0,22"
+     d="m 623.6188,205.24309 0,22"
      class="g4_1"
      id="path678"
      inkscape:connector-curvature="0"
@@ -1919,7 +1891,7 @@ fill: TRANSPARENT;
   <g
      id="g1934"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,642.2,623.2)"
@@ -1930,43 +1902,43 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <path
-     d="m 707.6188,175.74309 19.1,1.1 0,3.8 -19.1,-1.1 0,-3.8 z"
+     d="m 707.6188,225.74309 19.1,1.1 0,3.8 -19.1,-1.1 0,-3.8 z"
      class="g6_1"
      id="path2806"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 707.6188,181.44309 19.1,1.2 0,3.8 -19.1,-1.2 0,-3.8 z"
+     d="m 707.6188,231.44309 19.1,1.2 0,3.8 -19.1,-1.2 0,-3.8 z"
      class="g6_1"
      id="path2808"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 734.7188,176.84309 87.5,2 0,3.8 -87.5,-2 0,-3.8 z"
+     d="m 734.7188,226.84309 87.5,2 0,3.8 -87.5,-2 0,-3.8 z"
      class="g6_1"
      id="path2822"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 822.2188,173.04309 -10.1,-0.2 0,3.8 10.1,0.2 0,-3.8 z"
+     d="m 822.2188,223.04309 -10.1,-0.2 0,3.8 10.1,0.2 0,-3.8 z"
      class="g6_1"
      id="path2824"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 743.1188,107.74309 63,0 0,4 -63,0 0,-4 z"
+     d="m 743.1188,157.74309 63,0 0,4 -63,0 0,-4 z"
      class="g6_1"
      id="path2826"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 743.1188,113.74309 42,0 0,3 -42,0 0,-3 z"
+     d="m 743.1188,163.74309 42,0 0,3 -42,0 0,-3 z"
      class="g6_1"
      id="path2828"
      inkscape:connector-curvature="0"
      style="fill-rule:evenodd" />
   <path
-     d="m 768.1188,118.74309 17,0 0,4 -17,0 0,-4 z"
+     d="m 768.1188,168.74309 17,0 0,4 -17,0 0,-4 z"
      class="g6_1"
      id="path2830"
      inkscape:connector-curvature="0"
@@ -1974,7 +1946,7 @@ fill: TRANSPARENT;
   <g
      id="g2928"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_i"
        transform="matrix(20,0,0,20,601,651.9)"
@@ -1986,7 +1958,7 @@ fill: TRANSPARENT;
   </g>
   <text
      x="107"
-     y="-826"
+     y="-776"
      dx="0 1.9"
      class="s7_1"
      id="text2992"
@@ -1994,7 +1966,7 @@ fill: TRANSPARENT;
   <g
      id="g3054"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_j"
        transform="matrix(20,0,0,20,111.5,615.6)"
@@ -2007,7 +1979,7 @@ fill: TRANSPARENT;
   <g
      id="g3060"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_j"
        transform="matrix(20,0,0,20,285.2,623.2)"
@@ -2020,7 +1992,7 @@ fill: TRANSPARENT;
   <g
      id="g3066"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_j"
        transform="matrix(20,0,0,20,654.9,665.2)"
@@ -2033,7 +2005,7 @@ fill: TRANSPARENT;
   <g
      id="g3072"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_j"
        transform="matrix(20,0,0,20,766.3,623.2)"
@@ -2044,7 +2016,7 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <path
-     d="m 37.318796,174.24309 c 0,-8.9 -6.2,-17.6 -6.2,-26.1 0,-4.3 1.7,-8.5 6.9,-12.3 0,0 0.1,-0.1 0.1,-0.1 0,-0.2 -0.4,-0.3 -0.7,-0.3 -0.1,0 -0.4,0 -0.6,0.1 -6.7,4.8 -8.9,10.4 -8.9,16 0,9 6.6,17.8 6.6,26.5 0,4.3 -1.7,8.3 -6.9,12.1 l 0,0.1 0,0.1 c 5.2,3.8 6.9,7.8 6.9,12.1 0,8.7 -6.6,17.4 -6.6,26.5 0,5.6 2.2,11.2 8.9,16 0.2,0.1 0.5,0.1 0.6,0.1 0.3,0 0.7,-0.1 0.7,-0.3 0,0 -0.1,-0.1 -0.1,-0.2 -5.2,-3.7 -6.9,-7.9 -6.9,-12.2 0,-8.5 6.2,-17.2 6.2,-26.1 0,-5.7 -2.3,-11.1 -8.8,-16 6.5,-4.9 8.8,-10.3 8.8,-16 z"
+     d="m 37.318796,224.24309 c 0,-8.9 -6.2,-17.6 -6.2,-26.1 0,-4.3 1.7,-8.5 6.9,-12.3 0,0 0.1,-0.1 0.1,-0.1 0,-0.2 -0.4,-0.3 -0.7,-0.3 -0.1,0 -0.4,0 -0.6,0.1 -6.7,4.8 -8.9,10.4 -8.9,16 0,9 6.6,17.8 6.6,26.5 0,4.3 -1.7,8.3 -6.9,12.1 l 0,0.1 0,0.1 c 5.2,3.8 6.9,7.8 6.9,12.1 0,8.7 -6.6,17.4 -6.6,26.5 0,5.6 2.2,11.2 8.9,16 0.2,0.1 0.5,0.1 0.6,0.1 0.3,0 0.7,-0.1 0.7,-0.3 0,0 -0.1,-0.1 -0.1,-0.2 -5.2,-3.7 -6.9,-7.9 -6.9,-12.2 0,-8.5 6.2,-17.2 6.2,-26.1 0,-5.7 -2.3,-11.1 -8.8,-16 6.5,-4.9 8.8,-10.3 8.8,-16 z"
      class="g6_1"
      id="path3090"
      inkscape:connector-curvature="0"
@@ -2145,23 +2117,8 @@ fill: TRANSPARENT;
 ]]></style>
   <title
      id="title3165">lg-60011012 Page1</title>
-  <text
-     xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;"
-     x="63.944828"
-     y="55.280647"
-     id="text18591-0-1"
-     sodipodi:linespacing="125%"><tspan
-       sodipodi:role="line"
-       id="tspan18593-0-0"
-       x="63.944828"
-       y="55.280647">VerticalGraphical</tspan><tspan
-       sodipodi:role="line"
-       x="63.944828"
-       y="74.030647"
-       id="tspan17635">StaffEntryContainer</tspan></text>
   <g
-     transform="translate(-18.881204,-461.25691)"
+     transform="translate(-18.881204,-411.25691)"
      style="fill:#000000"
      id="g7690">
     <use
@@ -2174,7 +2131,7 @@ fill: TRANSPARENT;
        xlink:href="#f1_5" />
   </g>
   <g
-     transform="translate(-18.881204,-461.25691)"
+     transform="translate(-18.881204,-411.25691)"
      style="fill:#000000"
      id="g7694">
     <use
@@ -2187,7 +2144,7 @@ fill: TRANSPARENT;
        xlink:href="#f1_5" />
   </g>
   <g
-     transform="translate(-18.881204,-461.25691)"
+     transform="translate(-18.881204,-411.25691)"
      style="fill:#000000"
      id="g7698">
     <use
@@ -2200,7 +2157,7 @@ fill: TRANSPARENT;
        xlink:href="#f1_5" />
   </g>
   <g
-     transform="translate(-18.881204,-461.25691)"
+     transform="translate(-18.881204,-411.25691)"
      style="fill:#000000"
      id="g7702">
     <use
@@ -2213,16 +2170,16 @@ fill: TRANSPARENT;
        xlink:href="#f1_5" />
   </g>
   <rect
-     y="109.50523"
+     y="159.50523"
      x="595.19379"
      height="39.501183"
      width="14.672913"
      id="rect7727"
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <g
      id="g1916"
      style="fill:#000000"
-     transform="translate(-18.881204,-469.25691)">
+     transform="translate(-18.881204,-419.25691)">
     <use
        xlink:href="#f1_5"
        transform="matrix(20,0,0,20,617.1,611.7)"
@@ -2233,14 +2190,14 @@ fill: TRANSPARENT;
        height="100%" />
   </g>
   <rect
-     style="display:block;fill:#ffffff;fill-opacity:0.8;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     style="display:block;fill:#00a8ff;fill-opacity:0.86274511;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
      id="rect7729"
      width="14.672934"
      height="13.492544"
      x="597.19379"
-     y="143.51387" />
+     y="193.51387" />
   <g
-     transform="translate(-18.881204,-461.25691)"
+     transform="translate(-18.881204,-411.25691)"
      style="fill:#000000"
      id="g7706">
     <use
@@ -2253,50 +2210,93 @@ fill: TRANSPARENT;
        xlink:href="#f1_5" />
   </g>
   <path
-     d="m 607.6188,149.07625 0,-30.85488"
+     d="m 607.6188,199.07625 0,-30.85488"
      class="g4_1"
      id="path682"
      inkscape:connector-curvature="0"
      style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
      sodipodi:nodetypes="cc" />
-  <text
-     sodipodi:linespacing="125%"
-     id="text7887"
-     y="54.982422"
-     x="273.34842"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     xml:space="preserve"><tspan
-       y="54.982422"
-       x="273.34842"
-       id="tspan7889"
-       sodipodi:role="line">VoiceEntry</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     x="435.34842"
-     y="54.982422"
-     id="text7891"
-     sodipodi:linespacing="125%"><tspan
-       sodipodi:role="line"
-       id="tspan7893"
-       x="435.34842"
-       y="54.982422">StaffEntry</tspan></text>
   <rect
      style="display:block;fill:url(#linearGradient18587);fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:6, 6;stroke-dashoffset:0;stroke-opacity:1"
      id="rect18579"
      width="70.838997"
      height="273.40918"
-     x="635.28687"
-     y="26.419853" />
+     x="635.47479"
+     y="83.162834" />
+  <rect
+     y="62.376801"
+     x="57.957771"
+     height="45.781876"
+     width="163.47116"
+     id="rect23753"
+     style="display:block;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#0086cc;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     x="65.888687"
+     y="79.924255"
+     id="text18591-0-1"
+     sodipodi:linespacing="125%"><tspan
+       sodipodi:role="line"
+       id="tspan18593-0-0"
+       x="65.888687"
+       y="79.924255">VerticalGraphical</tspan><tspan
+       sodipodi:role="line"
+       x="65.888687"
+       y="98.674255"
+       id="tspan17635">StaffEntryContainer</tspan></text>
+  <rect
+     y="73.167374"
+     x="275.56903"
+     height="31.33263"
+     width="96.041336"
+     id="rect23753-5"
+     style="display:block;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+  <text
+     sodipodi:linespacing="125%"
+     id="text7887"
+     y="92.809708"
+     x="283.34842"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#227098;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     xml:space="preserve"><tspan
+       y="92.809708"
+       x="283.34842"
+       id="tspan7889"
+       sodipodi:role="line">VoiceEntry</tspan></text>
+  <rect
+     y="72.204086"
+     x="419.17166"
+     height="31.33263"
+     width="96.041336"
+     id="rect23753-6"
+     style="display:block;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#0086cb;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     x="428.60544"
+     y="92.380798"
+     id="text7891"
+     sodipodi:linespacing="125%"><tspan
+       sodipodi:role="line"
+       id="tspan7893"
+       x="428.60544"
+       y="92.380798">StaffEntry</tspan></text>
+  <rect
+     y="73.167366"
+     x="534.76562"
+     height="31.332632"
+     width="121.08668"
+     id="rect23753-50"
+     style="display:block;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <text
      sodipodi:linespacing="125%"
      id="text7895"
-     y="54.982422"
-     x="551.34839"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     y="93.344086"
+     x="541.86243"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#00a8ff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      xml:space="preserve"><tspan
-       y="54.982422"
-       x="551.34839"
+       y="93.344086"
+       x="541.86243"
        id="tspan7897"
        sodipodi:role="line">GraphicalNote</tspan></text>
 </svg>
