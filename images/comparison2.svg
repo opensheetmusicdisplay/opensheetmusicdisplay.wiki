@@ -48,8 +48,8 @@
      id="namedview3167"
      showgrid="false"
      inkscape:zoom="1.0381163"
-     inkscape:cx="434.08151"
-     inkscape:cy="214.9055"
+     inkscape:cx="196.04403"
+     inkscape:cy="176.37417"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
@@ -2224,7 +2224,7 @@ fill: TRANSPARENT;
      x="635.47479"
      y="83.162834" />
   <rect
-     y="62.376801"
+     y="34.376801"
      x="57.957771"
      height="45.781876"
      width="163.47116"
@@ -2234,20 +2234,20 @@ fill: TRANSPARENT;
      xml:space="preserve"
      style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#0086cc;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      x="65.888687"
-     y="79.924255"
+     y="51.924255"
      id="text18591-0-1"
      sodipodi:linespacing="125%"><tspan
        sodipodi:role="line"
        id="tspan18593-0-0"
        x="65.888687"
-       y="79.924255">VerticalGraphical</tspan><tspan
+       y="51.924255">VerticalGraphical</tspan><tspan
        sodipodi:role="line"
        x="65.888687"
-       y="98.674255"
+       y="70.674255"
        id="tspan17635">StaffEntryContainer</tspan></text>
   <rect
-     y="73.167374"
-     x="275.56903"
+     y="45.167374"
+     x="415.24512"
      height="31.33263"
      width="96.041336"
      id="rect23753-5"
@@ -2255,34 +2255,34 @@ fill: TRANSPARENT;
   <text
      sodipodi:linespacing="125%"
      id="text7887"
-     y="92.809708"
-     x="283.34842"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#227098;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     y="64.809708"
+     x="423.02451"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#0086cb;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      xml:space="preserve"><tspan
-       y="92.809708"
-       x="283.34842"
+       y="64.809708"
+       x="423.02451"
        id="tspan7889"
        sodipodi:role="line">VoiceEntry</tspan></text>
   <rect
-     y="72.204086"
-     x="419.17166"
+     y="45.167374"
+     x="285.2753"
      height="31.33263"
      width="96.041336"
      id="rect23753-6"
      style="display:block;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <text
      xml:space="preserve"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#0086cb;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     x="428.60544"
-     y="92.380798"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#227098;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     x="294.70908"
+     y="65.344086"
      id="text7891"
      sodipodi:linespacing="125%"><tspan
        sodipodi:role="line"
        id="tspan7893"
-       x="428.60544"
-       y="92.380798">StaffEntry</tspan></text>
+       x="294.70908"
+       y="65.344086">StaffEntry</tspan></text>
   <rect
-     y="73.167366"
+     y="45.167366"
      x="534.76562"
      height="31.332632"
      width="121.08668"
@@ -2291,12 +2291,19 @@ fill: TRANSPARENT;
   <text
      sodipodi:linespacing="125%"
      id="text7895"
-     y="93.344086"
+     y="65.344086"
      x="541.86243"
      style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;display:block;fill:#00a8ff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
      xml:space="preserve"><tspan
-       y="93.344086"
+       y="65.344086"
        x="541.86243"
        id="tspan7897"
        sodipodi:role="line">GraphicalNote</tspan></text>
+  <path
+     sodipodi:nodetypes="cc"
+     style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:bevel"
+     inkscape:connector-curvature="0"
+     id="path4542"
+     class="g4_1"
+     d="m 193.6188,195.59406 0,-26.3944" />
 </svg>
