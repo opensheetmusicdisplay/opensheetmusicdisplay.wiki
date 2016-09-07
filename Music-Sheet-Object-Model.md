@@ -1,12 +1,15 @@
-Here is an overview of the terms used in the OSMD object model:
+In this document we show the main differences in the concepts and names used in OSMD and VexFlow object models.
 
-![General OSMD](images/general.png)
+We first compare the names for the main musical objects:
 
-More specifically, the most important differences between OSMD and the VexFlow naming are:
+### OSMD
+![General OSMD](images/osmd1.png)
 
-||VexFlow|OSMD|
-|---|---|---|
-|![Clef](images/clef.gif)|Clef|ClefInstruction|
-|![Time](images/timesig.png)|TimeSignature|RhythmInstruction|
-|![Key](images/keysig.png)|KeySignature|KeyInstruction|
-|Notes & Voices|![VexFlow](images/VF-voices.png)|![OSMD](images/OSMD-voices.png)|
+### VexFlow
+![General VexFlow](images/vexflow1.png)
+
+<hr/>
+
+Another big difference is in the representation of notes and voices in the measures:
+
+`// TODO`
