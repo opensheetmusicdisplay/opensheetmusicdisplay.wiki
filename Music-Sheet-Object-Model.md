@@ -13,7 +13,8 @@ We first compare the names for the main musical objects:
 Another big difference is in the representation of notes and voices in the measures:
 
 ### OSMD
+![VexFlow2](images/comparison2_osmd.png)
 
 ### VexFlow
-![VexFlow2](images/comparison2_osmd.png)
+![VexFlow2](images/comparison2_vexflow.png)
 `// TODO`
