@@ -3,9 +3,16 @@ This is the wiki for the OSMD project.
 ### Usage
 For instructions on how to use OSMD in your software, please have a look [[here|Basic usage]].
 
+### Demo
+Go [here](https://opensheetmusicdisplay.github.io/demo/) for a demo of OSMD with some sample MusicXML files.
+
 ### Dev Docs
-* [[Directory Layout]]
-* [[Grunt Tasks]]
-* [[Build Instructions]]
+* [[Build Instructions]] - how to build OSMD for your project
+* [[Directory Layout]] - how code and resources are organised in the repo
+* [[Grunt Tasks]] - the main tasks we need to automatise
 * [Class documentation](https://opensheetmusicdisplay.github.io)
-* [[OSMD Flow | Sheet music Flow]]
+
+
+These documents could help understanding how OSMD works internally:
+* [[OSMD Flow | Sheet music Flow]] - how OSMD transforms MusicXML documents to fully rendered sheet music
+* [[Music Sheet Object Model]] - for the differences between OSMD and VexFlow
