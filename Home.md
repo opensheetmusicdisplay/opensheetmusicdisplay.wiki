@@ -8,5 +8,5 @@ For instructions on how to use OSMD in your software, please have a look [[here|
 * [[Grunt Tasks]]
 * [[Build Instructions]]
 * Sheet music structure
-* Class documentation (to be generated with [typedoc.io](http://typedoc.io/api/))
+* [Class documentation](https://opensheetmusicdisplay.github.io)
 * [[OSMD Flow | Sheet music Flow]]
