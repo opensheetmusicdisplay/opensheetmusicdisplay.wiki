@@ -7,6 +7,5 @@ For instructions on how to use OSMD in your software, please have a look [[here|
 * [[Directory Layout]]
 * [[Grunt Tasks]]
 * [[Build Instructions]]
-* Sheet music structure
 * [Class documentation](https://opensheetmusicdisplay.github.io)
 * [[OSMD Flow | Sheet music Flow]]
