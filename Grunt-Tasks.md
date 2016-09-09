@@ -1,4 +1,4 @@
-OSMD uses [Grunt](http://gruntjs.com/) - the Javascript Task Runner. Its configuration is stored in the `Gruntfile.js` file.
+OSMD uses [Grunt](http://gruntjs.com/) - the Javascript Task Runner. Its configuration is stored in `Gruntfile.js`.
 
 One can run tasks with the command:
 ```bash
