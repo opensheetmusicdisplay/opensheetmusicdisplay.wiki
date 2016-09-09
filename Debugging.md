@@ -1,0 +1,3 @@
+To debug the rendering of the sample MusicXML files, one can run the tasks `build:demo` and `http-server:demo`. Build OSMD first with `grunt build:demo`, and after any change in the code. Then start OSMD by `grunt http-server:demo`, use the browser's Javascript Developer Tools, and just refresh the page when necessary.
+
+<!-- Not available anymore? In addition, if the tests are failing, one can debug the test code by using the tasks karma:debugWithFirefox and karma:debugWithChrome. Those will run all tests in the selected browser. -->
