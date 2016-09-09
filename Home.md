@@ -10,7 +10,7 @@ Go [here](https://opensheetmusicdisplay.github.io/demo/) for a demo of OSMD with
 * [[Build Instructions]] - how to build OSMD for your project
 * [[Directory Layout]] - how code and resources are organised in the repo
 * [[Grunt Tasks]] - the main tasks we need to automatise
-* [Class documentation](https://opensheetmusicdisplay.github.io)
+* [Class documentation](https://opensheetmusicdisplay.github.io/globals.html)
 
 
 These documents could help understanding how OSMD works internally:
