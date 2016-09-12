@@ -19,7 +19,7 @@
    id="svg2"
    inkscape:version="0.91 r13725"
    sodipodi:docname="comparison2_vexflow.svg"
-   inkscape:export-filename="C:\Users\Andrea\src\GitHub\opensheetmusicdisplay.wiki\images\comparison2_vexflow.png"
+   inkscape:export-filename="/Users/acondolu/GitHub/opensheetmusicdisplay.wiki/images/comparison2_vexflow.png"
    inkscape:export-xdpi="90"
    inkscape:export-ydpi="90">
   <metadata
@@ -43,15 +43,15 @@
      guidetolerance="10"
      inkscape:pageopacity="1"
      inkscape:pageshadow="2"
-     inkscape:window-width="1366"
-     inkscape:window-height="745"
+     inkscape:window-width="2560"
+     inkscape:window-height="1308"
      id="namedview3167"
      showgrid="false"
      inkscape:zoom="2.0762326"
-     inkscape:cx="607.39513"
-     inkscape:cy="212.28462"
-     inkscape:window-x="-8"
-     inkscape:window-y="-8"
+     inkscape:cx="529.12837"
+     inkscape:cy="135.22196"
+     inkscape:window-x="0"
+     inkscape:window-y="1"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg2"
      showguides="false" />
@@ -1933,6 +1933,13 @@ fill: TRANSPARENT;
        width="100%"
        height="100%" />
   </g>
+  <rect
+     y="118.86224"
+     x="518.21112"
+     height="25.273228"
+     width="17.71633"
+     id="rect4564"
+     style="display:block;fill:#227098;fill-opacity:0.8627451;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
   <g
      id="g2552"
      style="fill:#000000"
