@@ -12,6 +12,7 @@ Go [here](https://opensheetmusicdisplay.github.io/demo/) for the online demo of 
 * [[Debugging]] - How to debug OSMD using the demo in the browser
 * [[Directory Layout]] - how code and resources are organised in the repo
 * [Class documentation](https://opensheetmusicdisplay.github.io/globals.html)
+* [[Testing]] - all about testing the functionality of OSMD
 
 
 These documents could help understanding how OSMD works internally:
