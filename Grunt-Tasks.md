@@ -7,8 +7,7 @@ $ grunt <task name>
 
 These are the most useful tasks:
 ```grunt
-          lint  Lints all JavaScript and TypeScript files.                     
-          docs  Builds class documentation to /build/docs                      
+          lint  Lints all JavaScript and TypeScript files.                                         
     build:demo  Builds the demo.                                               
     build:test  Builds the tests                                               
     build:dist  Builds for distribution on npm and Bower.                      
