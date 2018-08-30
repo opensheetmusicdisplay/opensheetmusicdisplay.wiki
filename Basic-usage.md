@@ -1,29 +1,30 @@
-How to include OSMD in your software depends on which dynamic module loader one is using.
+How to include OSMD in your software depends on which dynamic module loader you use.
 
-Many different examples for using OSMD are available in the _opensheetmusicdisplay_ repository. 
-The following usage examples are available:
+These usage examples for OSMD are available in the _opensheetmusicdisplay_ repository:
 * [webpack](https://github.com/opensheetmusicdisplay/webpack-usage-example)
 * [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
 * [browserify](https://github.com/opensheetmusicdisplay/browserify-usage-example)
 
+You can also import OSMD more simply with plain html and javascript:
+
 ## Raw Javascript
 When OSMD is loaded in the browser with a global statement like:
 ```html
-<script src="osmd.js"></script>
+<script src="opensheetmusicdisplay.min.js"></script>
 ```
 
-the library exposes to the `window` scope the `OSMD` object.
+This exposes the `OpenSheetMusicDisplay` object to the `window` scope.
 
 
-To start displaying MusicXML documents, just pass to the constructor the ID of a `div` element:
+To start displaying MusicXML documents, just pass the ID of a `div` element to the constructor :
 ```javascript
-var osmd = new OSMD("div-container");
+var osmd = new OpenSheetMusicDisplay("div-container");
 ```
 
 This is equivalent to:
 ```javascript
 var container = document.getElementById("div-container");
-var osmd = new OSMD(container);
+var osmd = new OpenSheetMusicDisplay(container);
 ```
 
 A MusicXML document can be loaded with
