@@ -1,4 +1,4 @@
-This is the wiki for the OSMD project.
+Welcome to the Wiki for OpenSheetMusicDisplay (OSMD).
 
 ### Usage
 For instructions on how to use OSMD in your software, see [[Basic usage]].
