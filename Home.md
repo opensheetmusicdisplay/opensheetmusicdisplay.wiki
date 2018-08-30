@@ -16,5 +16,5 @@ If you want to run a local demo with the latest development build, see [[Debuggi
 
 
 These documents could help understanding how OSMD works internally:
-* [[OSMD Flow | Sheet music Flow]] - how OSMD transforms MusicXML documents to fully rendered sheet music
+* [[How OSMD processes Sheet music]] - how OSMD transforms MusicXML documents to fully rendered sheet music
 * [[Music Sheet Object Model]] - for the differences between OSMD and VexFlow
