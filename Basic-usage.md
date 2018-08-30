@@ -5,6 +5,8 @@ These usage examples for OSMD are available in the _opensheetmusicdisplay_ repos
 * [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
 * [browserify](https://github.com/opensheetmusicdisplay/browserify-usage-example)
 
+We offer the npm package `opensheetmusicdisplay` containing our latest release build.
+
 You can also import OSMD more simply with plain html and javascript:
 
 ## Raw Javascript
