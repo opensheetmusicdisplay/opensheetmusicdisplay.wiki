@@ -1,15 +1,26 @@
-This page describes how to build OSMD from the sources.
-
-## Build for distribution
+## 1. Get source code and install modules
 ```bash
 $ git clone https://github.com/opensheetmusicdisplay/opensheetmusicdisplay.git
 $ npm install
 ```
+`npm install` will install npm node modules without which you can't run `npm build`.<br>
+`npm install` will automatically run `npm build` after installing modules.<br>
+If there is no change in npm dependencies (see package.json), you won't have to run `npm install` again.
 
+## 2.1 Build for distribution
+```bash
+npm run build
+```
+You will find a minified opensheetmusicdisplay.min.js in the build/ folder.<br>
+You can now also run the local demo with `npm start`, see [[Debugging]]
+
+## 2.2 Build for debugging
+```bash
+$ npm run build:webpack-dev
+```
+You will find a non-minified opensheetmusicdisplay.js in the build/ folder.
 ## Run the tests
 ```bash
 $ npm test
 ```
-
-## Debug
-For debugging, see the page [[Grunt Tasks (debugging)|Grunt Tasks#debugging]].
+This will run karma tests from the test/ folder. No test should fail.
