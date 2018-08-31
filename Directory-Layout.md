@@ -17,34 +17,35 @@ After building OSMD, the following folders will appear:
     * **DataObjects** contains basic data objects like fractions, points, rectangles, colours, ...
     * **Enums** contains constants for fonts and text styles.
     * **FileIO** contains code for handling .xml and .mxl files.
-    * **Logging.ts** for messages logging.
+    * **Logging.ts** for logging informational and debug messages.
 * **MusicalScore**
-    * **Graphical** contains definitions of "graphical" objects.
-      * **VexFlow** implements the OSMD graphical objects with VexFlow.
+    * **Graphical** contains definitions of "graphical" objects. **These should be Vexflow-independent**, see /VexFlow
       * **GraphicalNote** is the graphical counterpart of a `Note`.
-      * **Measure** is the graphical counterpart of a `SourceMeasure`.
+      * **GraphicalMeasure** is the graphical counterpart of a `SourceMeasure`.
       * **GraphicalMusicSheet** is the graphical counterpart of a `MusicSheet`.
       * **MusicSheetCalculator** takes a `MusicSheet` and populates a `GraphicalMusicSheet`.
       * **MusicSheetDrawer** draws a `GraphicalMusicSheet`.
       * **MusicSystem** represents a "row" in a music sheet, which includes all instruments and measures until a new line.
       * **StaffEntry** is the graphical counterpart of a `SourceStaffEntry`.
       * ...
+      * **VexFlow** **contains VexFlow-specific extended classes of the ones in Graphical**.<br>
+For example, a VexFlowGraphicalNote extends GraphicalNote, and contains a vfnote (Vex.Flow.StaveNote).
     * **Interfaces** contains interface classes for graphical symbols, text display and other, which are then implemented with VexFlow methods
     * **MusicParts** provides iteration through the music sheet (will handle repetitions too)
     * **MusicSource**
       * ...
-    * **ScoreIO**
-      * InstrumentReader.ts
-      * MusicSheetReader.ts
-      * VoiceGenerator.ts
+    * **ScoreIO** parses MusicXML
+      * **InstrumentReader.ts** parses low-level MusicXML tags like the contents of a measure and individual notes
+      * **MusicSheetReader.ts** parses high-level MusicXML tags like _part-list_, staves and measures
+      * **VoiceGenerator.ts** creates objects of the classes Note, VoiceEntry, etc. from parameters given by InstrumentReader<br>
+see the public methods read() and createVoiceEntry().
     * **VoiceData** contains definitions of "source" objects.
       * **Expressions** like crescendo, style of playing, ...
       * **Instructions** like clef signatures, key signatures, time signatures and repeats.
     * **Exceptions.ts** for errors in reading the music sheet
     * **MusicSheet.ts** logical representation of music sheets: title and other metadata, page width, instruments, measures, ....
-* **OSMD**
-    * **OSMD.ts** contains the API for OSMD
+* **OpenSheetMusicDisplay**
+    * **OpenSheetMusicDisplay.ts** contains the API for OSMD
     * **Cursor.ts** implements the cursor iterating the music sheet
     * **AJAX.ts** provides support for loading sheet music by URL
-    * **ResizeHandler.ts** implements the automatic resizing when window size changes
 * **Util** contains methods to operate on arrays, or wrappers to basic Maths functions.
