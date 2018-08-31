@@ -44,6 +44,7 @@ More convenient debugging can be done e.g. in Visual Studio Code (not Visual Stu
 <br>
 
 You'll have to install the VSCode Debugger for Chrome Extension, see [guide here](https://code.visualstudio.com/blogs/2016/02/23/introducing-chrome-debugger-for-vs-code).
+
 While you're at it, you could install the TSLint extension for Chrome, because your code will have to pass TSLint if you want to commit it to our repository (e.g. in a Pull Request).
 Otherwise, run `npm run lint` to call eslint and tslint or just `npm run tslint`.
 
