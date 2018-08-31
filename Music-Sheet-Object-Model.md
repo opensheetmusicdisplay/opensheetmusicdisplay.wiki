@@ -9,9 +9,10 @@ We first compare the names for the main musical objects:
 ![General VexFlow](images/vexflow1.png)
 
 VexFlow does not provide ways to logically connect multiple StaffLines (Instruments),<br>
-or even to connect measures sequentially. All attributes have to be added to each instrument and measure individually.
+or even to connect measures sequentially.<br>
+All attributes have to be added to each instrument and measure individually.
 In order to deal with large logically organized scores, we have to create our own data structures,<br>
-then draw measure for measure in VexFlow.
+then draw measure for measure independently in VexFlow.
 
 <hr/>
 
@@ -29,3 +30,7 @@ There is also a VexFlowStaffEntry, which contains VexFlow-specific graphical inf
 
 More to follow.
 <!-- TODO -->
+<!-- This page should not be edited on github, because that will break the links to the images.
+     Instead, checkout the wiki repository and commit manually.
+     Or upload the images like elsewhere on GitHub with anonymous links.
+-->
