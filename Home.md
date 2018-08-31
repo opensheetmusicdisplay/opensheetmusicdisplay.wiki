@@ -12,7 +12,7 @@ If you want to run a local demo with the latest development build, see [[Debuggi
 * [[Build Instructions]] - how to build OSMD for your project
 * [[Debugging]] - How to debug OSMD using the demo in the browser
 * [[Directory Layout]] - how code and resources are organised in the repo
-* [Class documentation](https://opensheetmusicdisplay.github.io/globals.html)
+* [Class documentation on osmd.org](https://opensheetmusicdisplay.org/classdoc/)
 * [[Testing]] - all about testing the functionality of OSMD
 
 
