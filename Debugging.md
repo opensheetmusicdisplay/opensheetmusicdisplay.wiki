@@ -5,7 +5,7 @@ To debug sample MusicXML files or your own:
 * open `http://localhost:8000/` in your Browser
 * To render your own MusicXML file, drag&drop it into the window.
 
-When you make changes to the code and npm start (the webpack-dev-server) is still running, it will recompile necessary sources and your Browser page will refresh. If you change method or class signatures however, webpack-dev-server might encounter build errors, and you'll have to stop the server, `npm run build` and `npm start` again.
+When you make changes to the code and _npm start_ (the webpack-dev-server) is still running, it will recompile necessary sources and your Browser page will refresh. If you change method or class signatures however, webpack-dev-server might encounter build errors, and you'll have to stop the server, `npm run build` and `npm start` again.
 
 The local server will keep running until you close it (Ctrl-C in console), and you can't run two servers for this demo at the same time (on the same port).
 
