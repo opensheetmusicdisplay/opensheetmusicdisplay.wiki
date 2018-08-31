@@ -1,4 +1,4 @@
-In this document we show the main differences in the concepts and names used in OSMD and VexFlow object models.
+Here we show the main differences in the concepts and names used in OSMD and VexFlow object models.
 
 We first compare the names for the main musical objects:
 
@@ -8,6 +8,11 @@ We first compare the names for the main musical objects:
 ### VexFlow
 ![General VexFlow](images/vexflow1.png)
 
+VexFlow does not provide ways to logically connect multiple StaffLines (Instruments),<br>
+or even to connect measures sequentially. All attributes have to be added to each instrument and measure individually.
+In order to deal with large logically organized scores, we have to create our own data structures,<br>
+then draw measure for measure in VexFlow.
+
 <hr/>
 
 Another big difference is in the representation of notes and voices in the measures:
@@ -15,6 +20,12 @@ Another big difference is in the representation of notes and voices in the measu
 ### OSMD
 ![OSMD](images/comparison2_osmd.png)
 
+A StaffEntry for example includes all the voice entries for one instrument at one timestamp in the measure.<br>
+The data class for a StaffEntry is called SourceStaffEntry, while the graphical counterpart is a GraphicalStaffEntry.<br>
+There is also a VexFlowStaffEntry, which contains VexFlow-specific graphical information.
+
 ### VexFlow
 ![VexFlow2](images/comparison2_vexflow.png)
-`// TODO`
+
+More to follow.
+<!-- TODO -->
