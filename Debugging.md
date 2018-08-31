@@ -12,7 +12,7 @@ The local server will keep running until you close it (Ctrl-C in console), and y
 
 For breakpoints, you can e.g. use the Chrome Developer Tools. If you only get a few lines of minified code in the Sources window, you might have to add the source map (right-click in the editor), or do `npm run build:webpack-dev`, which gives you a non-minified source. (then restart the server)
 
-You can also do `npm run test` to run our karma tests and see if you broke anything. No test should fail, except if the timeout is too short, see [[Testing]]
+You can also do `npm run test` to run our karma tests and see if you broke anything. No test should fail, except if the timeout is too short, see [[Testing]].
 
 ## Debugging in Visual Studio Code
 More convenient debugging can be done e.g. in Visual Studio Code (not Visual Studio!) and a Chrome instance, by putting this `launch.json` in your workspaceFolder/.vscode/:
