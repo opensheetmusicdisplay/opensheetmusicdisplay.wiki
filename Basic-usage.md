@@ -10,6 +10,8 @@ We offer the npm package `opensheetmusicdisplay` containing our latest release b
 You can also import OSMD more simply with plain html and javascript:
 
 ## Raw Javascript
+First, you need the .js binary. Either [build it](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Build-Instructions) to use the latest version, or check our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases).
+
 When OSMD is loaded in the browser with a global statement like:
 ```html
 <script src="opensheetmusicdisplay.min.js"></script>
