@@ -4,6 +4,8 @@ To debug sample MusicXML files or your own:
 * run `npm start` in your cloned repository folder
 * open `http://localhost:8000/` in your Browser
 * To render your own MusicXML file, drag&drop it into the window.
+* It should look similar to our [public demo](https://opensheetmusicdisplay.github.io/demo/), except for a different interface and state of code.<br>
+The public demo is on the state of the last release, which can be useful to compare.
 
 When you make changes to the code and _npm start_ (the webpack-dev-server) is still running, it will recompile necessary sources and your Browser page will refresh.<br>
 If you change method or class signatures however, webpack-dev-server might encounter build errors, and you'll have to stop the server, `npm run build` and `npm start` again.
