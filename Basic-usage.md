@@ -7,12 +7,19 @@ These usage examples for OSMD are available in the _opensheetmusicdisplay_ repos
 
 We offer the npm package `opensheetmusicdisplay` containing our latest release build.
 
+In any case, you can add an [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OSMDOptions.ts)
+to the constructor since OSMD 0.5.1. For example: <br>
+`var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
+will set up OSMD in compact mode so it uses less space and does not display a title header and instrument names,<br>
+and render as a Canvas Image instead of SVG.
+
 You can also import OSMD more simply with plain html and javascript:
 
 ## Raw Javascript
-First, you need the .js binary. Either [build it](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Build-Instructions) to use the latest version, or check our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases).
+First, you need the .js binary. Either download it from our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases)
+or [build it](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Build-Instructions) to use the latest develop branch version.
 
-When OSMD is loaded in the browser with a global statement like:
+OSMD can be loaded in the browser with a global statement like:
 ```html
 <script src="opensheetmusicdisplay.min.js"></script>
 ```
@@ -45,8 +52,9 @@ osmd.render();
 ```
 
 ### Automatic resize
-OSMD supports automatically adapting the music sheet to the full page, when the browser is resized. Just pass a second option `true` to the constructor:
+OSMD supports automatically adapting the music sheet to the full page, when the browser is resized.<br>
+This is enabled by default, but can be deactivated by an [IOSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OSMDOptions.ts) parameter:
 ```javascript
-var osmd = new OSMD(container, true);
+var osmd = new OSMD(container, {autoResize: false});
 ```
-This code attaches a handler to the `window.onresize` event, calling `osmd.render` whenever the size of the window changes.
+If enabled, OSMD attaches a handler to the `window.onresize` event, calling `osmd.render` whenever the size of the window changes.
