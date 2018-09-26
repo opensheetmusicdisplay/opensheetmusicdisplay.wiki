@@ -1,3 +1,17 @@
+## Constructor
+
+After importing OSMD, you can call the constructor with an optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) parameter (since OSMD 0.5.1).<br>
+
+For example: <br>
+`var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
+will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space, not displaying the title header and instrument names,<br>
+and will render as a downloadable Canvas Image instead of SVG.
+
+You can new call `osmd.load()` on a MusicXML file and `osmd.render()`, as explained in the
+[Raw Javascript section](#Raw-Javascript).
+
+## Importing OSMD
+
 How to include OSMD in your software depends on which dynamic module loader you use.
 
 These usage examples for OSMD are available in the _opensheetmusicdisplay_ repository:
@@ -5,12 +19,6 @@ These usage examples for OSMD are available in the _opensheetmusicdisplay_ repos
 * [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
 
 We offer the npm package [opensheetmusicdisplay](https://www.npmjs.com/package/opensheetmusicdisplay) containing our latest release build.
-
-In any case, you can add an [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts)
-to the constructor since OSMD 0.5.1. For example: <br>
-`var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
-will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space, not displaying the title header and instrument names,<br>
-and will render as a downloadable Canvas Image instead of SVG.
 
 You can also import OSMD more simply with plain html and javascript:
 
