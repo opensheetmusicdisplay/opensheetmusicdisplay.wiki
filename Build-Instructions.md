@@ -7,6 +7,8 @@ $ npm install
 `npm install` will automatically run `npm build` after installing modules.<br>
 If there is no change in npm dependencies (see package.json), you won't have to run `npm install` again.
 
+If `npm install` returns an error code like `EINVAL`, you may have to run `npm cache clean --force` or even delete your node_modules folder and run `npm i` again. It's painful, because the node_modules folder can be 300MB big, but it always works (unless the package.json is faulty). This is an issue with npm.
+
 ## 2.1 Build for distribution
 ```bash
 npm run build
