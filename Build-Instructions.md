@@ -13,14 +13,14 @@ If `npm install` returns an error code like `EINVAL`, you may have to run `npm c
 ```bash
 npm run build
 ```
-You will find a minified opensheetmusicdisplay.min.js in the build/ folder.<br>
+You will find a minified `opensheetmusicdisplay.min.js` in the `build/` folder.<br>
 You can now also run the local demo with `npm start`, see [[Debugging]]
 
 ## 2.2 Build for debugging
 ```bash
 $ npm run build:webpack-dev
 ```
-You will find a non-minified opensheetmusicdisplay.js in the build/ folder.
+You will find a non-minified `opensheetmusicdisplay.js` in the build/ folder.
 ## Run the tests
 ```bash
 $ npm test
