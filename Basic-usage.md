@@ -7,7 +7,7 @@ These usage examples for OSMD are available in the _opensheetmusicdisplay_ repos
 
 We offer the npm package [opensheetmusicdisplay](https://www.npmjs.com/package/opensheetmusicdisplay) containing our latest release build.
 
-In any case, you can add an [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OSMDOptions.ts)
+In any case, you can add an [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts)
 to the constructor since OSMD 0.5.1. For example: <br>
 `var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
 will set up OSMD in compact mode so it uses less space and does not display a title header and instrument names,<br>
