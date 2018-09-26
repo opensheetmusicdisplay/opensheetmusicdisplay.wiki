@@ -21,6 +21,15 @@ You can now also run the local demo with `npm start`, see [[Debugging]]
 $ npm run build:webpack-dev
 ```
 You will find a non-minified `opensheetmusicdisplay.js` in the build/ folder.
+This means that the js is humanly readable and easy to debug, though also much bigger.
+A more efficient debugging solution is using the minified version plus source maps.
+
+## 2.3 Build with source-map
+```bash
+$ npm run build:webpack-sourcemap
+```
+This will create a minified `opensheetmusicdisplay.min.js` plus source map `opensheetmusicdisplay.min.js.map` for debugging.
+
 ## Run the tests
 ```bash
 $ npm test
