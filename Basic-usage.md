@@ -7,7 +7,7 @@ For example: <br>
 will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space, not displaying the title header and instrument names,<br>
 and will render as a downloadable Canvas Image instead of SVG.
 
-You can new call `osmd.load()` on a MusicXML file and `osmd.render()`, as explained in the
+You can now call `osmd.load()` on a MusicXML file and `osmd.render()`, as explained in the
 [Raw Javascript section](#Raw-Javascript).
 
 ## Importing OSMD
