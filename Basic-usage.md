@@ -5,7 +5,7 @@ These usage examples for OSMD are available in the _opensheetmusicdisplay_ repos
 * [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
 * [browserify](https://github.com/opensheetmusicdisplay/browserify-usage-example)
 
-We offer the npm package `opensheetmusicdisplay` containing our latest release build.
+We offer the npm package [opensheetmusicdisplay](https://www.npmjs.com/package/opensheetmusicdisplay) containing our latest release build.
 
 In any case, you can add an [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OSMDOptions.ts)
 to the constructor since OSMD 0.5.1. For example: <br>
