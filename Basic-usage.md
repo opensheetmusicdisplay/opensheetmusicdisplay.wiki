@@ -11,7 +11,7 @@ In any case, you can add an [IOSMDOptions object](https://github.com/opensheetmu
 to the constructor since OSMD 0.5.1. For example: <br>
 `var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
 will set up OSMD in compact mode so it uses less space and does not display a title header and instrument names,<br>
-and render as a Canvas Image instead of SVG.
+and will render as a downloadable Canvas Image instead of SVG.
 
 You can also import OSMD more simply with plain html and javascript:
 
