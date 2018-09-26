@@ -28,7 +28,7 @@ A more efficient debugging solution is using the minified version plus source ma
 ```bash
 $ npm run build:webpack-sourcemap
 ```
-This will create a minified `opensheetmusicdisplay.min.js` plus source map `opensheetmusicdisplay.min.js.map` for debugging.
+This will create a minified `opensheetmusicdisplay.min.js` plus source map `opensheetmusicdisplay.min.js.map` for debugging.<br>
 Minified build plus source map will have a much smaller total filesize than a non-minified build.
 
 ## Run the tests
