@@ -54,7 +54,7 @@ Otherwise, run `npm run lint` to call eslint and tslint or just `npm run tslint`
 Sometimes, breakpoints will not register in the Chrome instance, especially if you've recently changed code.<br>
 In that case:
 * Restart your debugging session in VSCode
-* Reset the breakpoints (yes, F9+F9 somehow does something)
+* Reset the breakpoints (yes, F9+F9 somehow does something sometimes)
 * Reload the sample or do something in OSMD that leads to your breakpoint.
 
 <!-- Not available anymore? In addition, if the tests are failing, one can debug the test code by using the tasks karma:debugWithFirefox and karma:debugWithChrome. Those will run all tests in the selected browser. -->
