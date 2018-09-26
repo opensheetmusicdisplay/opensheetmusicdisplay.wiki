@@ -24,7 +24,7 @@ You will find a non-minified `opensheetmusicdisplay.js` in the build/ folder.
 This means that the js is humanly readable and easy to debug, though also much bigger.
 A more efficient debugging solution is using the minified version plus source maps.
 
-## 2.3 Build with source-map
+## 2.3 Build with source map
 ```bash
 $ npm run build:webpack-sourcemap
 ```
