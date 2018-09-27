@@ -1,6 +1,6 @@
 ## Constructor
 
-New in OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) argument besides the container HTMLElement.<br>
+New in OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) argument besides the HTMLElement container.<br>
 
 For example: <br>
 `var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
