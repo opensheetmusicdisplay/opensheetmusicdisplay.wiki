@@ -1,14 +1,17 @@
 ## Constructor
 
-After importing OSMD, you can call the constructor with an optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) parameter (since OSMD 0.5.1).<br>
+New in OSMD 0.5.1, you can call the constructor with an optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) parameter.<br>
 
 For example: <br>
 `var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
-will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space, not displaying the title header and instrument names,<br>
+will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space,<br>
+not displaying the title header and instrument names,<br>
 and will render as a downloadable Canvas Image instead of SVG.
 
-You can now call `osmd.load()` on a MusicXML file and `osmd.render()`, as explained in the
-[Raw Javascript section](#Raw-Javascript).
+You can alternatively simply use the default options with:<br>
+`var osmd = new OpenSheetMusicDisplay(div);`.
+
+For the first argument and how to use the OSMD object, see the [Raw Javascript section](#Raw-Javascript).
 
 ## Importing OSMD
 
