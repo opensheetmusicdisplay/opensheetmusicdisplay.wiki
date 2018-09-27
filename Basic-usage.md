@@ -20,6 +20,10 @@ How to include OSMD in your software depends on which dynamic module loader you 
 These usage examples for OSMD are available in the _opensheetmusicdisplay_ repository:
 * [webpack](https://github.com/opensheetmusicdisplay/webpack-usage-example)
 * [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
+<!--
+* [Browserify](https://github.com/opensheetmusicdisplay/browserify-usage-example):
+Removed for now. There's no code in that project.
+-->
 
 We offer the npm package [opensheetmusicdisplay](https://www.npmjs.com/package/opensheetmusicdisplay) containing our latest release build.
 
