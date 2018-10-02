@@ -29,7 +29,7 @@ We offer the npm package [opensheetmusicdisplay](https://www.npmjs.com/package/o
 
 You can also import OSMD more simply with plain html and javascript:
 
-## Raw Javascript
+### Raw Javascript
 First, you need the .js binary. Either download it from our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases)
 or [build it](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Build-Instructions) to use the latest develop branch version.
 
@@ -41,7 +41,7 @@ OSMD can be loaded in the browser with a global statement like:
 This exposes the `OpenSheetMusicDisplay` object to the `window` scope.
 
 
-To start displaying MusicXML documents, just pass the ID of a `div` element to the constructor :
+To start displaying MusicXML documents, just pass the ID of a `div` element from your HTML to the constructor :
 ```javascript
 var osmd = new OpenSheetMusicDisplay("div-container");
 ```
