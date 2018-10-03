@@ -43,7 +43,7 @@ This exposes the `OpenSheetMusicDisplay` object to the `window` scope.
 
 To start displaying MusicXML documents, just pass the ID of a `div` element from your HTML to the constructor :
 ```javascript
-var osmd = new OpenSheetMusicDisplay("div-container");
+var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay("div-container");
 ```
 
 This is equivalent to:
