@@ -11,7 +11,7 @@ and will render as a downloadable Canvas Image instead of SVG.
 You can alternatively simply use the default options with:<br>
 `var osmd = new OpenSheetMusicDisplay(div);`.
 
-For the first argument and how to use the OSMD object, see the [Raw Javascript section](#Raw-Javascript).
+For the first argument and how to use the OSMD object, see the [Plain Javascript section](#Plain-Javascript).
 
 ## Importing OSMD
 
@@ -20,6 +20,7 @@ How to include OSMD in your software depends on which dynamic module loader you 
 These usage examples for OSMD are available in the _opensheetmusicdisplay_ repository:
 * [webpack](https://github.com/opensheetmusicdisplay/webpack-usage-example)
 * [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
+* [Plain Javascript/HTML](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example)
 <!--
 * [Browserify](https://github.com/opensheetmusicdisplay/browserify-usage-example):
 Removed for now. There's no code in that project.
@@ -29,7 +30,7 @@ We offer the npm package [opensheetmusicdisplay](https://www.npmjs.com/package/o
 
 You can also import OSMD more simply with plain html and javascript:
 
-### Raw Javascript
+### Plain Javascript
 First, you need the .js binary. Either download it from our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases)
 or [build it](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Build-Instructions) to use the latest develop branch version.
 
