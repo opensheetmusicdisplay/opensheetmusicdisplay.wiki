@@ -17,7 +17,7 @@ For the first argument and how to use the OSMD object, see the [Plain Javascript
 
 How to include OSMD in your software depends on which dynamic module loader you use.
 
-These usage examples for OSMD are available from [our Github organization](https://github.com/opensheetmusicdisplay):
+These usage examples for OSMD are available from [our Github organization page](https://github.com/opensheetmusicdisplay):
 * [webpack](https://github.com/opensheetmusicdisplay/webpack-usage-example)
 * [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
 * [Plain Javascript/HTML](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example)
