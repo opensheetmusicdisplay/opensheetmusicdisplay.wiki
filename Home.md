@@ -1,13 +1,13 @@
-Welcome to the Wiki for OpenSheetMusicDisplay (OSMD).
+Welcome to the Wiki and Documentation for OpenSheetMusicDisplay (OSMD).
 
-### Usage
-For instructions on how to use OSMD in your software, see [[Basic usage]].
+### Getting Started
+For instructions on how to use OSMD in your software, see [[Getting Started]].
 
 ### Demo
 Go [here](https://opensheetmusicdisplay.github.io/demo/) for the online demo of OSMD's current release version with sample MusicXML files.<br>
 To run a local demo and see our latest improvements in the develop branch, see [[Debugging]].
 
-### Dev Docs
+### Documentation
 * [[Build Instructions]] - how to build OSMD for your project
 * [[Debugging]] - How to debug OSMD using the demo in the browser
 * [[Directory Layout and Code Structure]] - how code and resources are organised in the repo.<br>
