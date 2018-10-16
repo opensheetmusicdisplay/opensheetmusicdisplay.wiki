@@ -11,7 +11,7 @@ These usage examples for OSMD are available from [our Github organization page](
 Removed for now. There's no code in that project.
 -->
 
-We offer the npm package [opensheetmusicdisplay](https://www.npmjs.com/package/opensheetmusicdisplay) containing our latest release build.
+We offer an [npm package](https://www.npmjs.com/package/opensheetmusicdisplay) containing the build.
 
 You can also import OSMD more simply with plain html and javascript:
 
@@ -44,6 +44,9 @@ osmd.load("http://www.example.org/my-score.xml");
 ```
 
 As the argument to `load`, one can specify the URL of a XML/MXL document, or pass the document itself (as a string, or as a Javascript `Document` object).
+
+Note that to load a file the server and/or browser need to have [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) enabled. For security reasons you can't load files from your local file system in most browsers by default.
+You can instead use a local server, see the [Plain Javascript example repo and README](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example) for more details.
 
 After setting the width of the music sheet container, just call the `render` method:
 ```javascript
