@@ -1,18 +1,3 @@
-## Constructor
-
-New in OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) argument besides the HTMLElement container.<br>
-
-For example: <br>
-`var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
-will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space,<br>
-not displaying the title header and instrument names,<br>
-and will render as a downloadable Canvas Image instead of SVG.
-
-You can alternatively simply use the default options with:<br>
-`var osmd = new OpenSheetMusicDisplay(div);`.
-
-For the first argument and how to use the OSMD object, see the [Plain Javascript section](#Plain-Javascript).
-
 ## Importing OSMD
 
 How to include OSMD in your software depends on which dynamic module loader you use.
@@ -65,6 +50,23 @@ After setting the width of the music sheet container, just call the `render` met
 container.style.width = "720px";
 osmd.render();
 ```
+
+## Constructor options
+
+New in OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) argument besides the HTMLElement container.<br>
+
+For example: <br>
+`var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
+will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space,<br>
+not displaying the title header and instrument names,<br>
+and will render as a downloadable Canvas Image instead of SVG.
+
+You can alternatively simply use the default options with:<br>
+`var osmd = new OpenSheetMusicDisplay(div);`.
+
+You can also set almost all options during runtime with `osmd.setOptions(optionsObject)`, except for the render backend.
+
+For the first argument and how to use the OSMD object, see the [Plain Javascript section](#Plain-Javascript).
 
 ### Automatic resize
 OSMD supports automatically adapting the music sheet to the full page, when the browser is resized.<br>
