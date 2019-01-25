@@ -66,6 +66,8 @@ will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/op
 not displaying the title header and instrument names,<br>
 and will render as a downloadable Canvas Image instead of SVG.
 
+For other options, check the IOSMDOptions interface in [OSMDOptions.ts](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
+
 You can alternatively simply use the default options with:<br>
 `var osmd = new OpenSheetMusicDisplay(div);`.
 
