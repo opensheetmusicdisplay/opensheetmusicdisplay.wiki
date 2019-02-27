@@ -13,8 +13,6 @@ Removed for now. There's no code in that project.
 
 We offer an [npm package](https://www.npmjs.com/package/opensheetmusicdisplay) containing the build.
 
-Note that when using TypeScript, you should not install `@types/vexflow` in addition to OSMD, as that will cause conflicts with the definitions in `OSMD/vexflow.d.ts`.
-
 You can also import OSMD more simply with plain html and javascript:
 
 ### Plain Javascript
