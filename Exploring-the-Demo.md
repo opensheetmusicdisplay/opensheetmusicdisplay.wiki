@@ -1,0 +1,55 @@
+A good way to try out and understand OSMD by experiment is exploring our demo.
+
+We have a [Public Demo](https://opensheetmusicdisplay.github.io/demo/) using the version of our last release, or you can run the local demo, see [[Debugging]] for instructions.
+
+Here's an example of exploring and changing a sheet in the demo:
+![image](https://user-images.githubusercontent.com/33069673/54915465-79458a80-4ef7-11e9-8e3a-aa2d7e462f6a.png)
+
+```js
+osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].sourceNote.noteheadColor = "#FF0000"
+osmd.graphic.measureList[0][0].staffEntries[1].graphicalVoiceEntries[0].notes[0].sourceNote.noteheadColor = "#0000FF"
+osmd.setOptions({drawSubtitle: false, defaultColorRest: "#AAAAAA"})
+osmd.render()
+osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].boundingBox.absolutePosition
+// PointF2D {x: 22.4995200625, y: 23.22}
+osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].boundingBox.relativePosition
+// PointF2D {x: 0, y: 0.5}
+osmd.graphic.measureList[0][0].staffEntries[0].boundingBox.relativePosition
+// PointF2D {x: 10.943856, y: 0}
+osmd.setOptions({drawTitle: false}) // requires re-render
+osmd.Version
+// 0.6.8-dev
+```
+Try some more [options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts)
+and don't forget to call `osmd.render()` after changes!<br>
+You can also try changing some of our engraving constants like System Spacing in EngravingRules.Rules, which right now is only available from Typescript.<br>
+_From OSMD 0.7, `osmd.setOptions({drawCredits: false})` will remove the complete header of the sheet (title, composer, lyricist), and you can access `osmd.EngravingRules`._
+
+You can also use the [Cursor](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/Cursor.ts) to select notes organically, as in the [webpack example project](https://github.com/opensheetmusicdisplay/webpack-usage-example):
+```js
+var cursor: Cursor = osmd.cursor;
+	cursor.show();
+	cursor.next();
+	const cursorVoiceEntry: VoiceEntry = cursor.Iterator.CurrentVoiceEntries[0];
+	const baseNote: Note = cursorVoiceEntry.Notes[0];
+	console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
+	console.log("base note of Voice Entry at second cursor position: " + baseNote.Pitch.ToString());
+```
+https://github.com/opensheetmusicdisplay/webpack-usage-example/blob/master/index.ts
+
+## Positioning Measures in OSMD/Vexflow
+Every graphical object has a member boundingBox, of the class PositionAndShape, which in turn has a relativePosition and absolutePosition.<br>
+The _**absolutePosition**_ is the absolute position in our positioning system.<br>
+However, it's not the pixel position in the SVG, because our positions remain constant e.g. independent of zooming.
+
+The _**relativePosition**_ is relative to the object's parent. For a GraphicalVoiceEntry, which contains all the notes of a voice at a point of time (e.g. 3 for a chord), it's relative to the [StaffEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/SourceStaffEntry.ts), whose position is relative to the measure's position.
+Many sheet music objects have a logical and graphical counterpart. The [Note](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/Note.ts) e.g. contains the pitch and length of a note, while the [GraphicalNote](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/GraphicalNote.ts) contains this Note and its [GraphicalVoiceEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/GraphicalVoiceEntry.ts), which in turn has a [VoiceEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/VoiceEntry.ts). Same for [SourceStaffEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/SourceStaffEntry.ts) and [GraphicalStaffEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/GraphicalStaffEntry.ts).
+
+Our y-position starts at the top line of the system. 1 is the distance between one line and the next (e.g. for treble clef: top line (F) to line below (D). In Vexflow, it's 10.
+(Note: The class of the boundingBox member is actually PositionAndShape. We are considering refactoring it to BoundingBox)
+
+## Exploring OSMD Further
+
+To further understand OSMD and its classes, have a look at the [[Directory Layout and Code Structure]], and of course at the [Code itself](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay).
+
+_Note: This page was inspired by [my comment on a user question in an Issue](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/501#issuecomment-474990158). Feel free to ask us for help on OSMD!_
