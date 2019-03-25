@@ -54,6 +54,6 @@ _(Note: The class of the boundingBox member is actually PositionAndShape. We are
 
 ## Exploring OSMD Further
 
-To further understand OSMD and its classes, have a look at the [[Directory Layout and Code Structure]], and of course at [the Code itself](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay).
+To further understand OSMD and its classes, have a look at the [[Directory Layout and Code Structure]], and of course [the Code itself](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay).
 
 _Note: This page was inspired by [my comment on a user question in an Issue](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/501#issuecomment-474990158). Feel free to ask us for help on OSMD!_
