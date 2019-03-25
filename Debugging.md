@@ -1,11 +1,17 @@
 This debugging guide assumes you have setup the project correctly, see [[Build Instructions]].
 
-To debug sample MusicXML files or your own:
+To run the local demo and test your MusicXML files:
 * run `npm start` in your cloned repository folder
 * open `http://localhost:8000/` in your Browser
 * To render your own MusicXML file, drag&drop it into the window.
 * It should look similar to our [public demo](https://opensheetmusicdisplay.github.io/demo/), except for a different interface and state of code.<br>
 The public demo is on the state of the last release, which can be useful to compare.
+
+Try [[Exploring the Demo]]!
+
+In the local and public demo, the osmd object is accessible in the console.
+You can call `osmd.version`, `osmd.setOptions()` (see [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started#constructor-options), or see useful info about the sheet and how OSMD processed it at `osmd.sheet`.
+After each change, you need to call osmd.render() to see the effects (or click the Re-render button in the local demo).
 
 When you make changes to the code and _npm start_ (the webpack-dev-server) is still running, it will recompile necessary sources and your Browser page will refresh.<br>
 If you change method or class signatures however, webpack-dev-server might encounter build errors, and you'll have to stop the server, `npm run build` and `npm start` again.
