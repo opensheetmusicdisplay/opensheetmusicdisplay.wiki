@@ -22,6 +22,7 @@ osmd.Version
 ```
 Try some more [options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts)
 and don't forget to call `osmd.render()` after changes!<br>
+
 You can also try changing some of our engraving constants (rules) like `osmd.EngravingRules.distanceBetweenVerticalSystemLines`, which right now is only available in the local Demo. There is also `osmd.EngravingRules.renderComposer`, which will soon be an OSMDOption.<br>
 **Caution: Change EngravingRules at your own risk**, we do not currently test a large amount of variations of these.<br>
 Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).<br>
@@ -45,6 +46,7 @@ The _**absolutePosition**_ is the absolute position in our positioning system.<b
 However, it's not the pixel position in the SVG, because our positions remain constant e.g. independent of zooming.
 
 The _**relativePosition**_ is relative to the object's parent. For a GraphicalVoiceEntry, which contains all the notes of a voice at a point of time (e.g. 3 for a chord), it's relative to the [StaffEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/SourceStaffEntry.ts), whose position is relative to the measure's position.
+
 Many sheet music objects have a logical and graphical counterpart. The [Note](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/Note.ts) e.g. contains the pitch and length of a note, while the [GraphicalNote](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/GraphicalNote.ts) contains this Note and its [GraphicalVoiceEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/GraphicalVoiceEntry.ts), which in turn has a [VoiceEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/VoiceEntry.ts). Same for [SourceStaffEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/SourceStaffEntry.ts) and [GraphicalStaffEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/GraphicalStaffEntry.ts).
 
 Our y-position starts at the top line of the system. 1 is the distance between one line and the next (e.g. for treble clef: top line (F) to line below (D). In Vexflow, it's 10.<br>
