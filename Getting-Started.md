@@ -1,3 +1,7 @@
+## Learning OSMD
+
+To get to know what OSMD can do, try [[Exploring the Demo]]!
+
 ## Importing OSMD
 
 How to include OSMD in your software depends on which dynamic module loader you use.
