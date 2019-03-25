@@ -22,7 +22,8 @@ osmd.Version
 ```
 Try some more [options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts)
 and don't forget to call `osmd.render()` after changes!<br>
-You can also try changing some of our engraving constants like System Spacing in EngravingRules.Rules, which right now is only available from Typescript.<br>
+You can also try changing some of our engraving constants (rules) like `osmd.EngravingRules.distanceBetweenVerticalSystemLines`, which right now is only available in the local Demo. There is also `osmd.EngravingRules.renderComposer`, which will soon be an OSMDOption.<br>
+But changing EngravingRules is at your own risk, we do not currently test a large amount of variations of these.<br>
 _From OSMD 0.7, `osmd.setOptions({drawCredits: false})` will remove the complete header of the sheet (title, composer, lyricist), and you can access `osmd.EngravingRules`._
 
 You can also use the [Cursor](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/Cursor.ts) to select notes organically, as in the [webpack example project](https://github.com/opensheetmusicdisplay/webpack-usage-example):
