@@ -58,7 +58,7 @@ While you're at it, you could install the TSLint extension for VSCode, because y
 Otherwise, run `npm run lint` to call eslint and tslint or just `npm run tslint`.
 
 Sometimes, breakpoints will not register in the Chrome instance, especially if you've recently changed code.<br>
-In that case:
+In that case, try one or more of these:
 * Reset the breakpoints (yes, F9+F9 somehow does something sometimes)
 * Restart your debugging session in VSCode
 * Reload the sample or do something in OSMD that leads to your breakpoint.
