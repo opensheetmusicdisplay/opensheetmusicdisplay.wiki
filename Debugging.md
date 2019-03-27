@@ -54,13 +54,13 @@ More convenient debugging can be done e.g. in Visual Studio Code (not Visual Stu
 
 You'll have to install the VSCode Debugger for Chrome Extension, see [guide here](https://code.visualstudio.com/blogs/2016/02/23/introducing-chrome-debugger-for-vs-code).
 
-While you're at it, you could install the TSLint extension for Chrome, because your code will have to pass TSLint if you want to commit it to our repository (e.g. in a Pull Request).
+While you're at it, you could install the TSLint extension for VSCode, because your code will have to pass TSLint if you want to commit it to our repository (e.g. in a Pull Request).
 Otherwise, run `npm run lint` to call eslint and tslint or just `npm run tslint`.
 
 Sometimes, breakpoints will not register in the Chrome instance, especially if you've recently changed code.<br>
 In that case:
-* Restart your debugging session in VSCode
 * Reset the breakpoints (yes, F9+F9 somehow does something sometimes)
+* Restart your debugging session in VSCode
 * Reload the sample or do something in OSMD that leads to your breakpoint.
 
 <!-- Not available anymore? In addition, if the tests are failing, one can debug the test code by using the tasks karma:debugWithFirefox and karma:debugWithChrome. Those will run all tests in the selected browser. -->
