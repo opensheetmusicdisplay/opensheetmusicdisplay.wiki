@@ -39,7 +39,7 @@ var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay("div-container");
 This is equivalent to:
 ```javascript
 var container = document.getElementById("div-container");
-var osmd = new OpenSheetMusicDisplay(container);
+var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay(container);
 ```
 
 A MusicXML document can be loaded with
