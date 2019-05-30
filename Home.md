@@ -19,7 +19,7 @@ Also contains descriptions of classes.
 * [[Testing]] - all about testing the functionality of OSMD
 
 
-These documents could help understanding how OSMD works internally:
+These pages could help understanding how OSMD works internally:
 * [[Exploring the Demo]] - an interactive approach to getting to know OSMD
 * [[How OSMD processes Sheet music]] - how OSMD transforms MusicXML documents to fully rendered sheet music
 * [[Music Sheet Object Model]] - for the differences between OSMD and VexFlow
