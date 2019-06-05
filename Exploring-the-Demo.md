@@ -20,13 +20,12 @@ osmd.setOptions({drawTitle: false}) // requires re-render
 osmd.Version
 // 0.6.8-dev
 ```
-Try some more [options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts)
-and don't forget to call `osmd.render()` after changes!<br>
+Try some more [options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) like `drawCredits: false` which will disable drawing the title, composer and lyricist.<br>
+And don't forget to call `osmd.render()` after changes!<br>
 
-You can also try changing some of our engraving constants (rules) like `osmd.EngravingRules.distanceBetweenVerticalSystemLines`, which right now is only available in the local Demo. There is also `osmd.EngravingRules.renderComposer`, which will soon be an OSMDOption.<br>
+You can also try changing some of our engraving constants ([EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)) like `osmd.EngravingRules.DistanceBetweenVerticalSystemLines`, or  `osmd.EngravingRules.MeasureNumberLabelOffset`, which sets the vertical distance of the measure number labels to the staff line.<br>
 **Caution: Change EngravingRules at your own risk**, we do not currently test a large amount of variations of these.<br>
-Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).<br>
-_From OSMD 0.7, `osmd.setOptions({drawCredits: false})` will remove the complete header of the sheet (title, composer, lyricist), and you can access `osmd.EngravingRules`._
+Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
 You can also use the [Cursor](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/Cursor.ts) to select notes organically, as in the [webpack example project](https://github.com/opensheetmusicdisplay/webpack-usage-example):
 ```js
