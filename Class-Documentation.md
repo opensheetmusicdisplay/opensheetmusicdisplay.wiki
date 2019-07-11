@@ -1,1 +1,1 @@
-go to [Class Documentation on Github.IO](https://opensheetmusicdisplay.github.io/classdoc/globals.html)
+see auto-generated [Class Documentation](https://opensheetmusicdisplay.github.io/classdoc/globals.html) on Github.IO
