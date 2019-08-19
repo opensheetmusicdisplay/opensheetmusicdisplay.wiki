@@ -45,7 +45,7 @@ while(!iterator.endReached){
 
 The good thing about this, it will always work, even if the time signature is something like `3/8` or `2/2`, because iterator timestamp is relative to `60bpm`. But what if the tempo of the sheet is higher?
 
-Well, until they actually accept my PR `#558`, I am going to assume function `bpm = getBPMAtMeasure(i)` that returns the tempo of the current measure `i`. You just multiply the time we just calculated by `60/bpm`. Because if the tempo is twice as high, we want timestamps to be twice as shorter and opposite too. It's all about relativity.
+Well, until PR `#558` is merged, I am going to assume function `bpm = getBPMAtMeasure(i)` that returns the tempo of the current measure `i`. You just multiply the time we just calculated by `60/bpm`. Because if the tempo is twice as high, we want timestamps to be twice as shorter and opposite too. It's all about relativity.
 
 Our new approach becomes:
 
