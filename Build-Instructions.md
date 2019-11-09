@@ -1,6 +1,7 @@
 ## 1. Get source code and install modules
 ```bash
 $ git clone https://github.com/opensheetmusicdisplay/opensheetmusicdisplay.git
+$ cd opensheetmusicdisplay
 $ npm install
 ```
 `npm install` will install npm node modules without which you can't run `npm build`.<br>
