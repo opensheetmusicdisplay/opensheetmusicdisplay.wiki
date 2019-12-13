@@ -10,10 +10,13 @@ These usage examples for OSMD are available from [our Github organization page](
 * [webpack](https://github.com/opensheetmusicdisplay/webpack-usage-example)
 * [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
 * [Plain Javascript/HTML](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example)
+
 <!--
 * [Browserify](https://github.com/opensheetmusicdisplay/browserify-usage-example):
 Removed for now. There's no code in that project.
 -->
+
+Also, there's an [Angular OSMD-Component (3rd party)](https://gitlab.com/tomasjmonteiro/angular-utils#readme)
 
 We offer an [npm package](https://www.npmjs.com/package/opensheetmusicdisplay) containing the build.
 
