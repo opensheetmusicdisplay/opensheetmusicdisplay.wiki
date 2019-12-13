@@ -16,7 +16,7 @@ These usage examples for OSMD are available from [our Github organization page](
 Removed for now. There's no code in that project.
 -->
 
-Also, there's an [Angular OSMD-Component (3rd party)](https://gitlab.com/tomasjmonteiro/angular-utils#readme)
+Also, there's a [React Component (WIP)](https://github.com/opensheetmusicdisplay/react-opensheetmusicdisplay) and an [Angular OSMD-Component (3rd party)](https://gitlab.com/tomasjmonteiro/angular-utils#readme)
 
 We offer an [npm package](https://www.npmjs.com/package/opensheetmusicdisplay) containing the build.
 
