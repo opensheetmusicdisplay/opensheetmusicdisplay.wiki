@@ -1,3 +1,44 @@
+### Visual Regression Tests (Unix/Mac only for now)
+Visual Regression Tests allow you to quickly generate png images of all samples, and automatically detect visual changes when you made changes to OSMD. You can simply get a visual diff of your current generated images to the 'blessed' ones from a known good state. Now we don't have to manually check lots of samples anymore.
+
+![image](https://user-images.githubusercontent.com/33069673/74853278-ffec2d00-533d-11ea-9fdc-faf8dbd6aa2a.png)
+
+Grey is what both images have in common (unchanged).
+Red is what the blessed image has and is missing in the current image.
+Black is what the current image has and didn't exist in the blessed image.
+
+The procedure is explained in visual_regression.sh: (Linux/Mac only for now)
+```sh
+# do OSMD visual regression tests: (Linux/Mac only for now)
+# local OSMD webserver has to be running
+npm start
+
+# set your OSMD to the previous state to compare to, e.g. by checking out develop in a new folder
+# this can take 1-2 minutes
+# we may soon put these blessed images in a git submodule for you to simply pull instead of having to generate them
+npm run generate:blessed
+
+# then apply your changes and do this:
+npm run generate:current
+
+# run visual regression tests, creating images in visual_regression/diff.
+# this can take 3+ minutes
+npm run test:visual
+```
+
+Now you'll get reports for visual differences in the console, and there will be diff and current/blessed images in the data/images/diff folder if there were changes above threshold.
+
+You can also run visual tests for single samples:
+```sh
+node test/Util/generateDiffImagesPuppeteerLocalhost.js ./test/data ./visual_regression/current mySampleFileNameRegExPrefix.*
+sh ./test/Util/visual_regression.sh ./visual_regression mySampleFileNamePrefix
+# note that javascript expects a RegEx, while the shell script accepts a prefix x that will match 'x*' in the shell. We may use RegExes for both later on.
+```
+
+ps: the code is adapted with few core changes from Vexflow, so thanks to them! The bigger challenge was generating pngs in the first place.
+
+See [#676](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/676), where this wiki entry is adapted from, for more details and related code/commits.
+
 ### Running our Test Suite (Karma)
 We have a test suite of about 150 tests using Karma, Mocha and Chai.
 You can find these in the test/ folder.
