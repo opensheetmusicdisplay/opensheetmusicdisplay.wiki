@@ -45,20 +45,28 @@ var container = document.getElementById("div-container");
 var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay(container);
 ```
 
-A MusicXML document can be loaded with
+A MusicXML document can be loaded with:
 ```javascript
-osmd.load("http://www.example.org/my-score.xml");
+var loadPromise = osmd.load("http://www.example.org/my-score.xml");
 ```
 
 As the argument to `load`, one can specify the URL of a XML/MXL document, or pass the document itself (as a string, or as a Javascript `Document` object).
 
+Notice that `load` returns a promise object that we want to capture in a variable.
+
 Note that to load a file the server and/or browser need to have [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) enabled. For security reasons you can't load files from your local file system in most browsers by default.
 You can instead use a local server, see the [Plain Javascript example repo and README](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example) for more details.
 
-After setting the width of the music sheet container, just call the `render` method:
+If you haven't set the container width via CSS or inline styling, do so before rendering:
 ```javascript
 container.style.width = "720px";
-osmd.render();
+```
+
+After the `load` promise resolves we can render the sheet music with the `render` method:
+```javascript
+loadPromise.then(function(){
+     osmd.render();
+});
 ```
 
 ## Constructor options
