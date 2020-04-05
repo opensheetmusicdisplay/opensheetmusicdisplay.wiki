@@ -40,6 +40,12 @@ ps: the code is adapted with few core changes from Vexflow, so thanks to them! T
 
 See [#676](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/676), where this wiki entry is adapted from, for more details and related code/commits.
 
+**Note**: if you run into difficulties with the npm task, it may be due to running with 'sh'. 
+You might need to run in bash directly (from project root):
+```
+chmod +x ./test/Util/visual_regression.sh
+./test/Util/visual_regression.sh ./visual_regression
+```
 ### Running our Test Suite (Karma)
 We have a test suite of about 150 tests using Karma, Mocha and Chai.
 You can find these in the test/ folder.
