@@ -43,7 +43,11 @@ More convenient debugging can be done e.g. in Visual Studio Code (not Visual Stu
             "timeout": 15000,
             "trace": true,
             "webRoot": "${workspaceRoot}/src",
-            "sourceMapPathOverrides": { "webpack://opensheetmusicdisplay/./src/*": "${workspaceRoot}/src/*", },
+            "sourceMapPathOverrides": 
+                { 
+                    "webpack://opensheetmusicdisplay/./src/*": "${workspaceRoot}/src/*", 
+                    "webpack://opensheetmusicdisplay/./demo/*": "${workspaceRoot}/demo/*" 
+                },
         }
     ]
  }
