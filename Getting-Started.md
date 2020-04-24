@@ -74,7 +74,13 @@ loadPromise.then(function(){
 New in OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) argument besides the HTMLElement container.<br>
 
 For example: <br>
-`var osmd = new OpenSheetMusicDisplay(div, {backend: "canvas", drawingParameters: "compact", drawPartNames: false});` <br>
+```
+var osmd = new OpenSheetMusicDisplay(div, {
+  backend: "canvas",
+  drawingParameters: "compact",
+  drawPartNames: false
+});
+```
 will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space,<br>
 not displaying the title header and instrument names,<br>
 and will render as a downloadable Canvas Image instead of SVG.
