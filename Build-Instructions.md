@@ -37,3 +37,11 @@ Minified build plus source map will have a much smaller total filesize than a no
 $ npm test
 ```
 This will run karma tests from the test/ folder. No test should fail.
+
+## Run the local server
+To run your build on a local server (using webpack-dev-server), run:
+```bash
+$ npm start
+```
+the server will be available on localhost:8000.
+For further details on running the server, see [[Debugging]].
