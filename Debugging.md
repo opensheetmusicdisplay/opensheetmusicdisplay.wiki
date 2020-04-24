@@ -5,6 +5,10 @@ To run the local demo and test your MusicXML files:
 * open `http://localhost:8000/` in your Browser
 * To render your own MusicXML file, drag&drop it into the window.
 * It should look similar to our [public demo](https://opensheetmusicdisplay.github.io/demo/), except for a different interface and state of code.<br>
+* There are url parameters you can add, like ?debugControls=0:<br>
+`localhost:8000?debugControls=0`<br>
+For further parameters, take a look at [index.js](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/demo/index.js) (search for `param`, e.g. `paramShowControls`)
+
 The public demo is on the state of the last release, which can be useful to compare.
 
 Try [[Exploring the Demo]]!
