@@ -76,14 +76,16 @@ New in OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object]
 For example: <br>
 ```
 var osmd = new OpenSheetMusicDisplay(div, {
+  autoResize: false,
   backend: "canvas",
   drawingParameters: "compact",
-  drawPartNames: false
+  pageFormat: "A4_P"
 });
 ```
 will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space,<br>
 not displaying the title header and instrument names,<br>
 and will render as a downloadable Canvas Image instead of SVG.
+(there's also `drawingParameters: "compacttight" now, which reduces margins etc.)
 
 For other options, check the IOSMDOptions interface in [OSMDOptions.ts](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
