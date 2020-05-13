@@ -60,12 +60,15 @@ If you add major functionality, it would be nice to also add tests for it.
 
 No test should fail. Except sometimes a timeout may be too short, we're looking to tune that.
 
-### Running a single Mocha/Karma test
+### Running a single Mocha/Karma test (or suite)
 
-To run only a single specific test, open the test file, and replace it.("test name") with it.only("test name").
+To run only a single specific test, open the test file, and replace `it.("myTest")` with `it.only("myTest")`.<br>
+Or use `describe.only` for a whole test suite.
+
 Then run npm test.
-Of course, this change should later be undone and never committed.
-You can also temporarily skip a test with it.skip("test name"), but that should ideally not be committed either.
+
+Of course, this change should later be undone and never committed.<br>
+You can also temporarily skip a test with `it.skip("test name")`, but that should ideally not be committed either.
 
 ### Adding XML files to the existing test set (not for .mxl).
 
