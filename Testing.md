@@ -65,3 +65,8 @@ No test should fail. Except sometimes a timeout may be too short, we're looking 
 1. Be sure that you have the right to publish the xml file (check for copyright).
 2. add the xml file to /test/data
 3. in /test/Common/FileIO/Xml_Test.ts add the filename to the xmlTestset: string[].
+
+### Running a single Mocha/Karma test
+
+To run only a single specific test, open the test file, and replace it.("test name") with it.only("test name").
+Of course, this should later be undone and never committed.
