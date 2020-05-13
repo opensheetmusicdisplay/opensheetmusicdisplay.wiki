@@ -33,6 +33,13 @@ OSMD can be loaded in the browser with a global statement like:
 
 This exposes the `OpenSheetMusicDisplay` object to the `window` scope.
 
+To import OSMD from a hosting server, you can use something like this:
+```html
+<script src="https://unpkg.com/opensheetmusicdisplay@0.7.6/build/opensheetmusicdisplay.min.js">
+```html
+This is useful for testing e.g. in a jsfiddle.
+But be aware that this .min.js is about 1.6MB in size, taking some load time and bandwidth for every use.
+
 
 To start displaying MusicXML documents, just pass the ID of a `div` element from your HTML to the constructor :
 ```javascript
