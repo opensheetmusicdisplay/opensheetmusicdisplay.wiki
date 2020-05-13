@@ -26,18 +26,18 @@ You can also import OSMD more simply with plain html and javascript:
 First, you need the .js binary. Either download it from our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases)
 or [build it](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Build-Instructions) to use the latest develop branch version.
 
-OSMD can be loaded in the browser with a global statement like:
+* OSMD can be loaded in the browser with a global statement like:
 ```html
 <script src="opensheetmusicdisplay.min.js"></script>
 ```
 
 This exposes the `OpenSheetMusicDisplay` object to the `window` scope.
 
-To import OSMD from a hosting server, you can use something like this:
+Alternatively, to import OSMD from a hosting server, you can use something like this:
 ```html
 <script src="https://unpkg.com/opensheetmusicdisplay@0.7.6/build/opensheetmusicdisplay.min.js">
-```html
-This is useful for testing e.g. in a jsfiddle.
+```
+This is useful for testing in a live sandbox environment, e.g. jsfiddle.
 But be aware that this .min.js is about 1.6MB in size, taking some load time and bandwidth for every use.
 
 
