@@ -69,4 +69,5 @@ No test should fail. Except sometimes a timeout may be too short, we're looking 
 ### Running a single Mocha/Karma test
 
 To run only a single specific test, open the test file, and replace it.("test name") with it.only("test name").
-Of course, this should later be undone and never committed.
+Then run npm test.
+Of course, this change should later be undone and never committed.
