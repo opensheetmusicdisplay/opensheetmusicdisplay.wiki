@@ -19,7 +19,7 @@ var allNotes = []
 this.osmd.cursor.reset()
 const iterator = this.osmd.cursor.Iterator;
 
-while(!iterator.endReached){
+while(!iterator.EndReached){
    const voices = iterator.CurrentVoiceEntries;
    for(var i = 0; i < voices.length; i++){
       const v = voices[i];
