@@ -17,20 +17,20 @@ Now let's write some code
 ```
 var allNotes = []
 this.osmd.cursor.reset()
-const iterator = this.osmd.cursor.iterator;
+const iterator = this.osmd.cursor.Iterator;
 
 while(!iterator.endReached){
-   const voices = iterator.currentVoiceEntries;
+   const voices = iterator.CurrentVoiceEntries;
    for(var i = 0; i < voices.length; i++){
       const v = voices[i];
-      const notes = v.notes;
+      const notes = v.Notes;
       for(var j = 0; j < notes.length; j++){
             const note = notes[j];
             // make sure our note is not silent
             if((note != null) && (note.halfTone != 0)){
                allNotes.push({
                   "note": note.halfTone+12, // see issue #224
-                  "time": iterator.currentTimeStamp.RealValue * 4
+                  "time": iterator.CurrentTimeStamp.RealValue * 4
                })
             }
        }
