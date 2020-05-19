@@ -7,7 +7,7 @@ For instructions on how to use OSMD in your software, see [[Getting Started]].
 There's an [Online Demo](https://opensheetmusicdisplay.github.io/demo/) of OSMD's current release version with sample MusicXML files.<br>
 In your Browser console, you can access the **osmd** object.
 
-See [[Exploring the Demo]] for some experiments that can help you code with OSMD.
+See [[Exploring the Demo]] for some experiments that can help you start coding with OSMD.
 
 To run a local demo and see our latest improvements in the develop branch, see [[Debugging]].
 
