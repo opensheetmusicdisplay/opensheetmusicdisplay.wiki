@@ -11,6 +11,11 @@ The procedure is explained in visual_regression.sh: (Linux/Mac only for now)
 ```sh
 # do OSMD visual regression tests: (Linux/Mac only for now)
 
+# one line testing command:
+npm run build && npm run generate:current && npm run test:visual
+
+# alternatively, run the steps one by one:
+
 # need to run an actual build every time if using browserless version, npm start doesn't update this.
 npm run build
 # npm run build:webpack # skip linting
