@@ -10,8 +10,10 @@ Black is what the current image has and didn't exist in the blessed image.
 The procedure is explained in visual_regression.sh: (Linux/Mac only for now)
 ```sh
 # do OSMD visual regression tests: (Linux/Mac only for now)
-# local OSMD webserver has to be running
-npm start
+
+# need to run an actual build every time if using browserless version, npm start doesn't update this.
+npm run build
+# npm run build:webpack # skip linting
 
 # set your OSMD to the previous state to compare to, e.g. by checking out develop in a new folder
 # this can take 1-2 minutes
