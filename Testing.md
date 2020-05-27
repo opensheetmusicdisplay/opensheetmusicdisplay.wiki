@@ -27,14 +27,13 @@ npm run generate:blessed
 npm run build
 npm run generate:current
 
-# run visual regression tests, creating images in visual_regression/diff,
-# compares images in the blessed and current folders
+# run visual regression tests
 npm run test:visual
 # this can take 3+ minutes
 # Linux/Mac only for now
 ```
 
-Now you'll get reports for visual differences in the console, and there will be diff and current/blessed images in the data/images/diff folder if there were changes above threshold.
+Now you'll get reports for visual differences in the console, and there will be diff and current/blessed images in the visual_regression/diff folder if there were changes above threshold.
 
 You can also run visual tests for single samples:
 ```sh
