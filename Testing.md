@@ -16,13 +16,11 @@ npm run build && npm run generate:current && npm run test:visual
 
 # alternatively, run the steps one by one:
 
+# set your OSMD to the previous state to compare to, e.g. by checking out develop in a new folder
+
 # need to run an actual build every time if using browserless version, npm start doesn't update this.
 npm run build
 # npm run build:webpack # skip linting
-
-# set your OSMD to the previous state to compare to, e.g. by checking out develop in a new folder
-# this can take 1-2 minutes
-# we may soon put these blessed images in a git submodule for you to simply pull instead of having to generate them
 npm run generate:blessed
 
 # then apply your changes (switch branch) and do this:
