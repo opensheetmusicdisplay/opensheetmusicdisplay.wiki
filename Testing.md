@@ -25,7 +25,8 @@ npm run build
 # we may soon put these blessed images in a git submodule for you to simply pull instead of having to generate them
 npm run generate:blessed
 
-# then apply your changes and do this:
+# then apply your changes (switch branch) and do this:
+npm run build
 npm run generate:current
 
 # run visual regression tests, creating images in visual_regression/diff.
