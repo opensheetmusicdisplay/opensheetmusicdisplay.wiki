@@ -9,8 +9,6 @@ Black is what the current image has and didn't exist in the blessed image.
 
 The procedure is explained in visual_regression.sh: (Linux/Mac only for now)
 ```sh
-# do OSMD visual regression tests: (Linux/Mac only for now)
-
 # one line testing command (assuming you already have blessed images (run npm generate:blessed)):
 npm run build && npm run generate:current && npm run test:visual
 
