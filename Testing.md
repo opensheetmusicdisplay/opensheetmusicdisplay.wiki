@@ -27,9 +27,10 @@ npm run generate:blessed
 npm run build
 npm run generate:current
 
-# run visual regression tests, creating images in visual_regression/diff.
-# this can take 3+ minutes
+# run visual regression tests, creating images in visual_regression/diff,
+# compares images in the blessed and current folders
 npm run test:visual
+# this can take 3+ minutes
 # Linux/Mac only for now
 ```
 
