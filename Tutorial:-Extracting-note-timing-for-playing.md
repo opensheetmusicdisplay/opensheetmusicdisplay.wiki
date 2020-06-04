@@ -20,7 +20,7 @@ this.osmd.cursor.reset()
 const iterator = this.osmd.cursor.Iterator;
 
 while(!iterator.EndReached){
-   const voices = iterator.CurrentVoiceEntries;
+   const voices = iterator.currentVoiceEntries;
    for(var i = 0; i < voices.length; i++){
       const v = voices[i];
       const notes = v.Notes;
@@ -30,7 +30,7 @@ while(!iterator.EndReached){
             if((note != null) && (note.halfTone != 0)){
                allNotes.push({
                   "note": note.halfTone+12, // see issue #224
-                  "time": iterator.CurrentTimeStamp.RealValue * 4
+                  "time": iterator.currentTimeStamp.RealValue * 4
                })
             }
        }
