@@ -20,7 +20,7 @@ this.osmd.cursor.reset()
 const iterator = this.osmd.cursor.Iterator;
 
 while(!iterator.EndReached){
-   const voices = iterator.currentVoiceEntries;
+   const voices = iterator.CurrentVoiceEntries;
    for(var i = 0; i < voices.length; i++){
       const v = voices[i];
       const notes = v.Notes;
@@ -56,11 +56,11 @@ this.osmd.cursor.reset()
 const iterator = this.osmd.cursor.iterator;
 
 while(!iterator.endReached){
-   const voices = iterator.currentVoiceEntries;
+   const voices = iterator.CurrentVoiceEntries;
    for(var i = 0; i < voices.length; i++){
       const v = voices[i];
       const notes = v.notes;
-      const bpm = getBPMAtMeasure(iterator.currentMeasureIndex);
+      const bpm = getBPMAtMeasure(iterator.CurrentMeasureIndex);
       for(var j = 0; j < notes.length; j++){
             const note = notes[j];
             // make sure our note is not silent
