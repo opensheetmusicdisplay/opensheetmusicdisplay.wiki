@@ -20,7 +20,15 @@ Also, there's a [React Component (WIP)](https://github.com/opensheetmusicdisplay
 
 We offer an [npm package](https://www.npmjs.com/package/opensheetmusicdisplay) containing the build.
 
-You can also import OSMD more simply with plain html and javascript:
+You can also import OSMD more simply with plain html and javascript, which will be described in the next section.
+
+Mobile app integration is also possible, though a bit trickier.
+You could use a WebView and load OSMD on a page, as in the plain javascript example.
+
+You can also use a node script to generate PNGs, see here:
+https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/432#issuecomment-594830926
+
+SVG export is available on an older branch (see comment above), but will probably be a bit harder to set up, because you'll have to merge the current develop into that branch and then adjust the generateImages script to output SVG.
 
 ### Plain Javascript
 First, you need the .js binary. Either download it from our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases)
