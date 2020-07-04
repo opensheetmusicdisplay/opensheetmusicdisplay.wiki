@@ -57,7 +57,7 @@ var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay("div-container", {
 });
 ```
 
-(for information about options, see the section [Constructor options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started/_edit#constructor-options) below)
+(for information about options, see the section [Constructor options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started#constructor-options) below)
 
 This is equivalent to:
 ```javascript
