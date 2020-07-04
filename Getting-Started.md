@@ -51,8 +51,13 @@ But be aware that this .min.js is about 1.6MB in size, taking some load time and
 
 To start displaying MusicXML documents, just pass the ID of a `div` element from your HTML to the constructor :
 ```javascript
-var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay("div-container");
+var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay("div-container", {
+  autoResize: true // just an example for an option, no option is necessary.
+  // put further options here
+});
 ```
+
+(for information about options, see the section [Constructor options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started/_edit#constructor-options) below)
 
 This is equivalent to:
 ```javascript
@@ -107,7 +112,8 @@ For other options, check the IOSMDOptions interface in [OSMDOptions.ts](https://
 You can alternatively simply use the default options with:<br>
 `var osmd = new OpenSheetMusicDisplay(div);`.
 
-You can also set almost all options during runtime with `osmd.setOptions(optionsObject)`, except for the render backend.
+You can also set almost all options during runtime with `osmd.setOptions(optionsObject)`, except for the render backend.<br>
+Though for many options, to take effect, you'll have to call `osmd.render()` again afterwards.
 
 For the first argument and how to use the OSMD object, see the [Plain Javascript section](#Plain-Javascript).
 
