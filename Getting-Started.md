@@ -43,7 +43,7 @@ This exposes the `OpenSheetMusicDisplay` object to the `window` scope.
 
 Alternatively, to import OSMD from a hosting server, you can use something like this:
 ```html
-<script src="https://unpkg.com/opensheetmusicdisplay@0.7.6/build/opensheetmusicdisplay.min.js">
+<script src="https://unpkg.com/opensheetmusicdisplay@0.8.3/build/opensheetmusicdisplay.min.js">
 ```
 This is useful for testing in a live sandbox environment, e.g. jsfiddle.
 But be aware that this .min.js is about 1.6MB in size, taking some load time and bandwidth for every use.
@@ -91,7 +91,7 @@ loadPromise.then(function(){
 
 ## Constructor options
 
-New in OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) argument besides the HTMLElement container.<br>
+Since OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) argument besides the HTMLElement container.<br>
 
 For example: <br>
 ```
