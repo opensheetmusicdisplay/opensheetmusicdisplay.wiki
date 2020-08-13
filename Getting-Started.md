@@ -74,7 +74,7 @@ As the argument to `load`, one can specify the URL of a XML/MXL document, or pas
 
 Notice that `load` returns a promise object that we want to capture in a variable.
 
-Note that to load a file the server and/or browser need to have [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) enabled. For security reasons you can't load files from your local file system in most browsers by default.
+Note that to load a file the server and/or browser need to have [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) enabled. For security reasons you can't load files from your local file system in most browsers by default (unless it's chosen by the user via file dialog).
 You can instead use a local server, see the [Plain Javascript example repo and README](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example) for more details.
 
 If you haven't set the container width via CSS or inline styling, do so before rendering:
