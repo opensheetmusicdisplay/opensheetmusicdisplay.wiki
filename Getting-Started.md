@@ -2,6 +2,30 @@
 
 To get to know what OSMD can do, try [[Exploring the Demo]]!
 
+## Quickstart (Plain Javascript/HTML)
+
+This is a simplification of our [Plain Javascript usage example](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example) index.html:
+```html
+<div id="osmdContainer"/>
+<script src="opensheetmusicdisplay.min.js"></script>
+<script>
+  var openSheetMusicDisplay = new opensheetmusicdisplay.OpenSheetMusicDisplay("osmdContainer");
+  openSheetMusicDisplay.setOptions({
+    drawTitle: true,
+    backend: "svg",
+  });
+  openSheetMusicDisplay
+    .load("http://downloads2.makemusic.com/musicxml/MozaVeilSample.xml")
+    .then(
+      function() {
+        openSheetMusicDisplay.render();
+      }
+    );
+</script>
+```
+
+For more details, see below, especially the [Plain Javascript section](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started/_edit#plain-javascript) and usage example.
+
 ## Importing OSMD
 
 How to include OSMD in your software depends on which dynamic module loader you use.
