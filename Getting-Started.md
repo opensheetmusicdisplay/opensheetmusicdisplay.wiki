@@ -24,7 +24,7 @@ This is a simplification of our [Plain Javascript usage example](https://github.
 </script>
 ```
 
-(Get the latest OSMD release [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases))
+(Get the latest OSMD release min.js [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases))
 
 For more details, see below, especially the [Plain Javascript section](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started/_edit#plain-javascript) and [usage example project](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example).
 
