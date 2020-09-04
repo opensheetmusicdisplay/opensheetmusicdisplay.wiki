@@ -52,7 +52,9 @@ But be aware that this .min.js is about 1.6MB in size, taking some load time and
 To start displaying MusicXML documents, just pass the ID of a `div` element from your HTML to the constructor :
 ```javascript
 var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay("div-container", {
-  autoResize: true // just an example for an option, no option is necessary.
+  autoResize: true, // just an example for an option, no option is necessary.
+  backend: "svg",
+  drawTitle: true,
   // put further options here
 });
 ```
