@@ -89,7 +89,7 @@ loadPromise.then(function(){
 });
 ```
 
-## Constructor options
+## OSMD Options
 
 Since OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) argument besides the HTMLElement container.<br>
 
@@ -98,8 +98,9 @@ For example: <br>
 var osmd = new OpenSheetMusicDisplay(div, {
   autoResize: false,
   backend: "canvas",
-  drawingParameters: "compact",
-  pageFormat: "A4_P"
+  drawingParameters: "compacttight", // more compact spacing, less padding
+  drawTitle: false, // included in "compacttight"
+  pageFormat: "A4_P",
 });
 ```
 will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space,<br>
@@ -116,6 +117,12 @@ You can also set almost all options during runtime with `osmd.setOptions(options
 Though for many options, to take effect, you'll have to call `osmd.render()` again afterwards.
 
 For the first argument and how to use the OSMD object, see the [Plain Javascript section](#Plain-Javascript).
+
+For more detailed but sometimes experimental options, you can try to modify some [EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/EngravingRules.ts):
+```js
+osmd.EngravingRules.StaffLineColor = "#AABBAA"; // grey instead of black
+```
+However, we can not support arbitrary modification of EngravingRules, because there are too many, and many of them are not supposed to be modified. For fully supported options, it's better to stick to OSMDOptions (though e.g. colors or StaffLineWidth should be safe to change).
 
 ### Automatic resize
 OSMD supports automatically adapting the music sheet to the full page, when the browser is resized.<br>
