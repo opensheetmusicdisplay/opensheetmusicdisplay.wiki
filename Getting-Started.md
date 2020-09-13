@@ -14,7 +14,6 @@ This is a simplification of our [Plain Javascript usage example](https://github.
     backend: "svg",
     drawTitle: true,
     // drawingParameters: 'compacttight' // don't display title, composer etc., smaller margins
-    
   });
   openSheetMusicDisplay
     .load("http://downloads2.makemusic.com/musicxml/MozaVeilSample.xml")
