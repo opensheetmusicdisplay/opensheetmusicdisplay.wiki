@@ -11,8 +11,10 @@ This is a simplification of our [Plain Javascript usage example](https://github.
 <script>
   var openSheetMusicDisplay = new opensheetmusicdisplay.OpenSheetMusicDisplay("osmdContainer");
   openSheetMusicDisplay.setOptions({
-    drawTitle: true,
     backend: "svg",
+    drawTitle: true,
+    // drawingParameters: 'compacttight' // don't display title, composer etc., smaller margins
+    
   });
   openSheetMusicDisplay
     .load("http://downloads2.makemusic.com/musicxml/MozaVeilSample.xml")
@@ -27,6 +29,8 @@ This is a simplification of our [Plain Javascript usage example](https://github.
 (Get the latest OSMD release min.js [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases))
 
 For more details, see below, especially the [Plain Javascript section](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started/_edit#plain-javascript) and [usage example project](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example).
+
+For further options, see [IOSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
 ## Importing OSMD
 
