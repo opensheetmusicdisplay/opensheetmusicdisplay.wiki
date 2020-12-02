@@ -33,9 +33,9 @@ var cursor: Cursor = osmd.cursor;
 cursor.show();
 cursor.next();
 const cursorVoiceEntry: VoiceEntry = cursor.Iterator.CurrentVoiceEntries[0];
-const baseNote: Note = cursorVoiceEntry.Notes[0];
+const lowestVoiceEntryNote: Note = cursorVoiceEntry.Notes[0];
 console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
-console.log("base note of Voice Entry at second cursor position: " + baseNote.Pitch.ToString());
+console.log("base note of Voice Entry at second cursor position: " + lowestVoiceEntryNote.Pitch.ToString());
 ```
 https://github.com/opensheetmusicdisplay/webpack-usage-example/blob/master/index.ts
 
@@ -45,9 +45,9 @@ var cursor = osmd.cursor;
 cursor.show();
 cursor.next();
 const cursorVoiceEntry = cursor.Iterator.CurrentVoiceEntries[0];
-const baseNote = cursorVoiceEntry.Notes[0];
+const lowestVoiceEntryNote = cursorVoiceEntry.Notes[0];
 console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
-console.log("base note of Voice Entry at second cursor position: " + baseNote.Pitch.ToString());
+console.log("base note of Voice Entry at second cursor position: " + lowestVoiceEntryNote .Pitch.ToString());
 ```
 
 ## Positioning Measures in OSMD/Vexflow
