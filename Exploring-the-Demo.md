@@ -27,17 +27,28 @@ You can also try changing some of our engraving constants ([EngravingRules](http
 **Caution: Change EngravingRules at your own risk**, we do not currently test a large amount of variations of these.<br>
 Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
-You can also use the [Cursor](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/Cursor.ts) to select notes organically, as in the [webpack example project](https://github.com/opensheetmusicdisplay/webpack-usage-example):
-```js
+You can also use the [Cursor](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/Cursor.ts) to select notes organically, as in the [webpack example project](https://github.com/opensheetmusicdisplay/webpack-usage-example) (Typescript):
+```typescript
 var cursor: Cursor = osmd.cursor;
-	cursor.show();
-	cursor.next();
-	const cursorVoiceEntry: VoiceEntry = cursor.Iterator.CurrentVoiceEntries[0];
-	const baseNote: Note = cursorVoiceEntry.Notes[0];
-	console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
-	console.log("base note of Voice Entry at second cursor position: " + baseNote.Pitch.ToString());
+cursor.show();
+cursor.next();
+const cursorVoiceEntry: VoiceEntry = cursor.Iterator.CurrentVoiceEntries[0];
+const baseNote: Note = cursorVoiceEntry.Notes[0];
+console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
+console.log("base note of Voice Entry at second cursor position: " + baseNote.Pitch.ToString());
 ```
 https://github.com/opensheetmusicdisplay/webpack-usage-example/blob/master/index.ts
+
+Or in Javascript:
+```js
+var cursor = osmd.cursor;
+cursor.show();
+cursor.next();
+const cursorVoiceEntry = cursor.Iterator.CurrentVoiceEntries[0];
+const baseNote = cursorVoiceEntry.Notes[0];
+console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
+console.log("base note of Voice Entry at second cursor position: " + baseNote.Pitch.ToString());
+```
 
 ## Positioning Measures in OSMD/Vexflow
 Every graphical object has a member boundingBox, of the class PositionAndShape, which in turn has a relativePosition and absolutePosition.<br>
