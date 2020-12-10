@@ -1,6 +1,7 @@
 This debugging guide assumes you have setup the project correctly, see [[Build Instructions]].
 
 To run the local demo and test your MusicXML files:
+* run `npm install` if you haven't already (usually only needs to be done once, or when the package.json was updated)
 * run `npm start` in your cloned repository folder
 * open `http://localhost:8000/` in your Browser
 * To render your own MusicXML file, drag&drop it into the window.
