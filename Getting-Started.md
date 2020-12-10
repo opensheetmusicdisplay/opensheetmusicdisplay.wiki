@@ -9,17 +9,17 @@ This is a simplification of our [Plain Javascript usage example](https://github.
 <div id="osmdContainer"/>
 <script src="opensheetmusicdisplay.min.js"></script>
 <script>
-  var openSheetMusicDisplay = new opensheetmusicdisplay.OpenSheetMusicDisplay("osmdContainer");
-  openSheetMusicDisplay.setOptions({
+  var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay("osmdContainer");
+  osmd.setOptions({
     backend: "svg",
     drawTitle: true,
     // drawingParameters: "compacttight" // don't display title, composer etc., smaller margins
   });
-  openSheetMusicDisplay
+  osmd
     .load("http://downloads2.makemusic.com/musicxml/MozaVeilSample.xml")
     .then(
       function() {
-        openSheetMusicDisplay.render();
+        osmd.render();
       }
     );
 </script>
