@@ -36,7 +36,7 @@ Now you'll get reports for visual differences in the console, and there will be 
 
 You can also run visual tests for single samples:
 ```sh
-node test/Util/generateDiffImagesPuppeteerLocalhost.js ./test/data ./visual_regression/current mySampleFileNameRegExPrefix.*
+node test/Util/generateImages_browserless.js ../../build ./test/data ./visual_regression/current 0 0 mySampleFileNameRegExPrefix.* # 0 0 width and height makes the page endless, not dividing it into multiple pages/files
 sh ./test/Util/visual_regression.sh ./visual_regression mySampleFileNamePrefix
 # note that javascript expects a RegEx, while the shell script accepts a prefix x that will match 'x*' in the shell. We may use RegExes for both later on.
 ```
