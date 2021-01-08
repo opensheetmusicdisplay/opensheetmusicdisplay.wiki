@@ -15,6 +15,7 @@ npm run build && npm run generate:current && npm run test:visual
 # alternatively, run the steps one by one:
 
 # set your OSMD to the previous state to compare to, e.g. by checking out develop in a new folder
+# run npm install if you haven't yet done so (only needs to be done once per package.json change)
 
 # need to run an actual build every time if using browserless version, npm start doesn't update this.
 npm run build
