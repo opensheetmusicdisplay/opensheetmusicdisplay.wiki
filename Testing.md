@@ -5,7 +5,7 @@ Visual Regression Tests allow you to quickly generate png images of all samples,
 
 Grey is what both images have in common (unchanged).
 Red is what the blessed image has and is missing in the current image.
-Black is what the current image has and didn't exist in the blessed image.
+Black (with a red border) is what the current image has and didn't exist in the blessed image.
 
 The procedure is explained in visual_regression.sh: (Linux/Mac only for now)
 ```sh
