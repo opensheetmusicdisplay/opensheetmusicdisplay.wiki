@@ -6,5 +6,7 @@ Then, feel free to open a new Issue or a Pull Request with your changes.
 
 We often first merge a Pull Request to a feature branch, and try to only merge polished and well tested code to develop.
 
+When the develop branch has significant updates, it is merged to master for release. master is then tagged with a version number and released, see [releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases). The new release is also [published on NPM](https://www.npmjs.com/package/opensheetmusicdisplay).
+
 Other than that, we don't impose rules or templates for Issues and Pull Requests,
 other than common sense polite and respectful behavior.
