@@ -2,7 +2,7 @@ A good way to try out and understand OSMD by experiment is exploring our demo.
 
 We have a [Public Demo](https://opensheetmusicdisplay.github.io/demo/) using the version of our last release, or you can run the local demo, see [[Debugging]] for instructions.
 
-You can either select a sheet from our samples in the top left, or load your own sheet simply by dragging and dropping it onto the page.
+You can either select a sheet from our samples in the top left, or load your own sheet (musicxml or mxl) simply by dragging and dropping it onto the page.
 
 Here's an example of exploring and manipulating a sheet in the demo:
 ![image](https://user-images.githubusercontent.com/33069673/54915465-79458a80-4ef7-11e9-8e3a-aa2d7e462f6a.png)
