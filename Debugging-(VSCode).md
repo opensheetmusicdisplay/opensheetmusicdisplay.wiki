@@ -71,8 +71,6 @@ In that case, try one or more of these:
 
 ## Linting
 
-When using VS
-
 Your code will have to pass linting (code style guidelines) if you want to commit it to our repository (e.g. in a Pull Request). Run **`npm run lint`** to call eslint. This will also automatically be executed with `npm run build`.
 
 If using VSCode, it's helpful to install the **ESLint extension**, to automatically check for linting issues while coding.
