@@ -15,7 +15,7 @@ The public demo is on the state of the last release, which can be useful to comp
 Try [[Exploring the Demo]]!
 
 In the local and public demo, the osmd object is accessible in the console.
-You can call e.g. `osmd.version` or `osmd.setOptions()` (see [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started#constructor-options)), or useful info about the sheet and how OSMD processed it by exploring `osmd.sheet`.
+You can call e.g. `osmd.version` or `osmd.setOptions()` (see [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started#constructor-options)), or explore `osmd.sheet` for useful info about the sheet and how OSMD processed it, like measures or meta info (title, etc).
 After each change, you need to call osmd.render() to see the effects in the score (or click the Re-render button in the local demo).
 
 When you make changes to the code and _npm start_ (the webpack-dev-server) is still running, it will recompile necessary sources and your Browser page will refresh.<br>
