@@ -76,7 +76,13 @@ When using VS
 Your code will have to pass linting (code style guidelines) if you want to commit it to our repository (e.g. in a Pull Request). Run `npm run lint` to call eslint. This will also automatically be executed with `npm run build`.
 
 If using VSCode, it's helpful to install the ESLint extension, to automatically check for linting issues while coding.
-To run ESLint over the whole folder, go to Preferences -> Settings -> Workspace -> search for `lint task` and check the checkbox to enable a task to lint the whole workspace. Then open the Command Palette (View -> Command Palette), enter `run tasks`, select `Run Task` -> `eslint` -> `lint whole folder`.
+By default, it will only check opened/saved files.
+
+To run ESLint over the whole folder:
+* Go to Preferences -> Settings -> Workspace -> search for `lint task`
+* Check the checkbox to enable a task to lint the whole workspace.
+* Open the Command Palette (View -> Command Palette)
+* Enter `run tasks`, select `Run Task` -> `eslint` -> `lint whole folder`.
 
 Note: tslint is becoming deprecated and Microsoft (creators of Typescript) are recommending to switch to eslint with typescript plugins and configurations.
 
