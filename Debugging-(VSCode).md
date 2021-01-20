@@ -78,7 +78,7 @@ Your code will have to pass linting (code style guidelines) if you want to commi
 If using VSCode, it's helpful to install the ESLint extension, to automatically check for linting issues while coding.
 By default, it will only check opened/saved files.
 
-To run ESLint over the whole folder:
+To run ESLint over the whole folder in VSCode (and see the issues in `Problems`):
 * Go to Preferences -> Settings -> Workspace -> search for `lint task`
 * Check the checkbox to enable a task to lint the whole workspace.
 * Open the Command Palette (View -> Command Palette)
