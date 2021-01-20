@@ -63,13 +63,21 @@ More convenient debugging can be done e.g. in Visual Studio Code (not Visual Stu
 
 You'll have to install the VSCode Debugger for Chrome Extension, see [guide here](https://code.visualstudio.com/blogs/2016/02/23/introducing-chrome-debugger-for-vs-code).
 
-While you're at it, you could install the TSLint extension for VSCode, because your code will have to pass TSLint if you want to commit it to our repository (e.g. in a Pull Request).
-Otherwise, run `npm run lint` to call eslint and tslint or just `npm run tslint`.
-
 Sometimes, breakpoints will not register in the Chrome instance, especially if you've recently changed code.<br>
 In that case, try one or more of these:
 * Reset the breakpoints (yes, F9+F9 somehow does something sometimes)
 * Restart your debugging session in VSCode
 * Reload the sample or do something in OSMD that leads to your breakpoint.
+
+## Linting
+
+When using VS
+
+Your code will have to pass linting (code style guidelines) if you want to commit it to our repository (e.g. in a Pull Request). Run `npm run lint` to call eslint. This will also automatically be executed with `npm run build`.
+
+If using VSCode, it's helpful to install the ESLint extension, to automatically check for linting issues while coding.
+To run ESLint over the whole folder, go to Preferences -> Settings -> Workspace -> search for `lint task` and check the checkbox to enable a task to lint the whole workspace. Then open the Command Palette (View -> Command Palette), enter `run tasks`, select `Run Task` -> `eslint` -> `lint whole folder`.
+
+Note: tslint is becoming deprecated and Microsoft (creators of Typescript) are recommending to switch to eslint with typescript plugins and configurations.
 
 <!-- Not available anymore? In addition, if the tests are failing, one can debug the test code by using the tasks karma:debugWithFirefox and karma:debugWithChrome. Those will run all tests in the selected browser. -->
