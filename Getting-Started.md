@@ -75,7 +75,7 @@ Alternatively, to import OSMD from a hosting server, you can use something like 
 <script src="https://unpkg.com/opensheetmusicdisplay@0.8.3/build/opensheetmusicdisplay.min.js">
 ```
 This is useful for testing in a live sandbox environment, e.g. jsfiddle.
-But be aware that this .min.js is about 1.6MB in size, taking some load time and bandwidth for every use.
+But be aware that this .min.js is about 1MB in size, taking some load time and bandwidth for every use.
 
 
 To start displaying MusicXML documents, just pass the ID of a `div` element from your HTML to the constructor :
