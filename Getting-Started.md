@@ -51,11 +51,13 @@ We offer an [npm package](https://www.npmjs.com/package/opensheetmusicdisplay) c
 
 You can also import OSMD more simply with plain html and javascript, which will be described in the next section.
 
+## Mobile and server-side
+
 **Mobile app integration** is also possible, though a bit trickier.
 You could use a WebView and load OSMD on a page, as in the plain javascript example.
 
-You can also use a node script to **generate PNGs and SVGs** browserless (e.g. server-side), see here:
-https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/432#issuecomment-594830926
+You can also use a node script to **generate PNGs and SVGs browserless** (e.g. server-side),<br>
+see [#670](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/670#issuecomment-760427003) and [generateImages_browserless.js](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/test/Util/generateImages_browserless.js).
 
 ### Plain Javascript
 First, you need the .js binary. Either download it from our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases)
