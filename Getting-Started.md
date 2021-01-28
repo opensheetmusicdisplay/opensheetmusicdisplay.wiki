@@ -49,9 +49,9 @@ Also, there's a [React Component (WIP)](https://github.com/opensheetmusicdisplay
 
 We offer an [npm package](https://www.npmjs.com/package/opensheetmusicdisplay) containing the build.
 
-You can also import OSMD more simply with plain html and javascript, which will be described in the next section.
+You can also import OSMD more simply with plain html and javascript, see the [Plain Javascript section](#plain-javascript).
 
-## Mobile and server-side
+### Mobile and server-side
 
 **Mobile app integration** is also possible, though a bit trickier.
 You could use a WebView and load OSMD on a page, as in the plain javascript example.
