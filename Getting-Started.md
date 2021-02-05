@@ -155,7 +155,7 @@ osmd.EngravingRules.StaffLineColor = "#AABBAA"; // grey instead of black
 However, we can not support arbitrary modification of EngravingRules, because there are too many, and many of them are not supposed to be modified. For fully supported options, it's better to stick to OSMDOptions (though e.g. colors or StaffLineWidth should be safe to change).
 
 ### Automatic resize
-OSMD supports automatically adapting the music sheet to the full page, when the browser is resized.<br>
+OSMD supports automatically adapting the music sheet to the full page (or container size), when the browser is resized.<br>
 This is enabled by default, but can be deactivated by an [IOSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OSMDOptions.ts) parameter:
 ```javascript
 var osmd = new OSMD(container, {autoResize: false});
