@@ -29,6 +29,8 @@ You can also try changing some of our engraving constants ([EngravingRules](http
 **Caution: Change EngravingRules at your own risk**, we do not currently test a large amount of variations of these.<br>
 Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
+## The Cursor
+
 You can also use the [Cursor](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/Cursor.ts) to select notes organically, as in the [webpack example project](https://github.com/opensheetmusicdisplay/webpack-usage-example) (Typescript):
 ```typescript
 var cursor: Cursor = osmd.cursor;
@@ -51,6 +53,16 @@ const lowestVoiceEntryNote = cursorVoiceEntry.Notes[0];
 console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
 console.log("base note of Voice Entry at second cursor position: " + lowestVoiceEntryNote .Pitch.ToString());
 ```
+
+## Part selection: Not rendering individual parts/instruments
+
+If your sheet has multiple parts (e.g. voice+piano, or SATB 4-part choir arrangement), you can choose to not render certain parts:
+
+`osmd.sheet.Instruments[2].Visible = false`
+see https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/981#issuecomment-790025087:
+<img src="https://user-images.githubusercontent.com/33069673/109879198-93f11400-7c75-11eb-886b-3ae89c643998.png" height="400">
+
+(note that `instruments[2]` means index 2, or the 3rd instrument from above)
 
 ## Positioning Measures in OSMD/Vexflow
 Every graphical object has a member boundingBox, of the class PositionAndShape, which in turn has a relativePosition and absolutePosition.<br>
