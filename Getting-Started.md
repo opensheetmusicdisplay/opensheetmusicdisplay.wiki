@@ -161,3 +161,8 @@ This is enabled by default, but can be deactivated by an [IOSMDOptions](https://
 var osmd = new OSMD(container, {autoResize: false});
 ```
 If enabled, OSMD attaches a handler to the `window.onresize` event, calling `osmd.render` whenever the size of the window changes.
+
+### Part/Instrument selection
+
+You can choose not to render certain parts contained in the XML (e.g. instead of voice+piano, just show voice), see here:
+https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Exploring-the-Demo#part-selection-not-rendering-individual-partsinstruments
