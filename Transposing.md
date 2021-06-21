@@ -12,7 +12,7 @@ osmd.TransposeCalculator = new TransposeCalculator();
 
 // osmd.load(your sheet)
 
-osmd.Sheet.Transpose = transposeValue;
+osmd.Sheet.Transpose = transposeValue; // e.g. -2 for 2 semitones downwards
 
 // if you've already rendered before:
 // osmd.updateGraphic();
