@@ -1,6 +1,6 @@
 OSMD can transpose a sheet by a given number of semitones. (e.g. `-2` = 2 Semitones downwards, e.g. from D to C)
 
-Transposing Instructions taken from [this comment](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/733#issuecomment-823530818):
+*Transposing Instructions taken from [this comment](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/733#issuecomment-823530818):*
 
 Our [index.js](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/demo/index.js) shows how to use the TransposeCalculator:
 ```js
