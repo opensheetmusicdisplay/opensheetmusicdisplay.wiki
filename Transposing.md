@@ -4,11 +4,9 @@ OSMD can transpose a sheet by a given number of semitones. (e.g. `-2` = 2 Semito
 
 Our [index.js](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/demo/index.js) shows how to use the TransposeCalculator:
 ```js
-import { TransposeCalculator } from 'opensheetmusicdisplay';
-
 // (create osmd object etc)
 
-osmd.TransposeCalculator = new TransposeCalculator();
+osmd.TransposeCalculator = new opensheetmusicdisplay.TransposeCalculator();
 
 // osmd.load(your sheet)
 
