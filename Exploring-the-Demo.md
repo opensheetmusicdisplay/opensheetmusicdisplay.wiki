@@ -24,6 +24,7 @@ osmd.Version
 ```
 Try some more [options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) like `drawCredits: false` which will disable drawing the title, composer and lyricist.<br>
 And don't forget to call `osmd.render()` after changes!<br>
+(If you want to change the color of notes without re-rendering, try `notes[0].getSVGGElement()` or `getSVGId()` and manipulate the SVG directly)
 
 You can also try changing some of our engraving constants ([EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)) like `osmd.EngravingRules.DistanceBetweenVerticalSystemLines`, or  `osmd.EngravingRules.MeasureNumberLabelOffset`, which sets the vertical distance of the measure number labels to the staff line.<br>
 **Caution: Change EngravingRules at your own risk**, we do not currently test a large amount of variations of these.<br>
