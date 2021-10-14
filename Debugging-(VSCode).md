@@ -28,46 +28,30 @@ For breakpoints, you can e.g. use the Chrome Developer Tools. If you only get a 
 You can also do `npm run test` to run our karma tests and see if you broke anything. No test should fail, except if the timeout is too short, see [[Testing]].
 
 ## Debugging in Visual Studio Code
-More convenient debugging can be done e.g. in Visual Studio Code (not Visual Studio!) and a Chrome instance, by putting this `launch.json` in your workspaceFolder/.vscode/:
+More convenient debugging can be done e.g. in Visual Studio Code (not Visual Studio!) and a Chrome or Edge instance, by putting this `launch.json` in your osmdFolder/.vscode/:
 <details>
-<summary>launch.json for Chrome debugging</summary>
+<summary>launch.json for Chrome/Edge debugging</summary>
 
 ```javascript
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
-        {
-            "name": "Start chrome debugging",
-            "type": "chrome",
-            "request": "launch",
-            "url": "http://localhost:8000",
-            "sourceMaps": true,
-            "timeout": 15000,
-            "trace": true,
-            "webRoot": "${workspaceRoot}/src",
-            "sourceMapPathOverrides": 
-                { 
-                    "webpack://opensheetmusicdisplay/./src/*": "${workspaceRoot}/src/*", 
-                    "webpack://opensheetmusicdisplay/./demo/*": "${workspaceRoot}/demo/*" 
-                },
-        }
+      {
+        "type": "pwa-chrome", // or "pwa-edge" for Edge
+        "request": "launch",
+        "name": "Launch Debugging in Chrome/Edge",
+        "url": "http://localhost:8000"
+      }
     ]
- }
+  }
 ```
 </details>
 
 <br>
 
-You'll have to install the VSCode Debugger for Chrome Extension, see [guide here](https://code.visualstudio.com/blogs/2016/02/23/introducing-chrome-debugger-for-vs-code).
+Update: You don't have to install the VSCode Debugger for Chrome extension anymore, which is now deprecated.
 
-Sometimes, breakpoints will not register in the Chrome instance, especially if you've recently changed code.<br>
-In that case, try one or more of these:
-* Reset the breakpoints (yes, F9+F9 somehow does something sometimes)
-* Restart your debugging session in VSCode
-* Reload the sample or do something in OSMD that leads to your breakpoint.
+If the debugging doesn't work, try restarting VSCode and Chrome/Edge, and updating your VSCode.
 
 ## Linting
 
