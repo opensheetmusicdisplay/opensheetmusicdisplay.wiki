@@ -34,12 +34,18 @@ More convenient debugging can be done e.g. in Visual Studio Code (not Visual Stu
 
 ```javascript
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "configurations": [
       {
-        "type": "pwa-chrome", // or "pwa-edge" for Edge
+        "type": "pwa-chrome",
         "request": "launch",
-        "name": "Launch Debugging in Chrome/Edge",
+        "name": "Launch Chrome Debugging",
+        "url": "http://localhost:8000"
+      },
+      {
+        "type": "pwa-msedge",
+        "request": "launch",
+        "name": "Launch Edge Debugging",
         "url": "http://localhost:8000"
       }
     ]
