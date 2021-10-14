@@ -61,6 +61,8 @@ Also, the launch.json has changed.
 
 If the debugging doesn't work, try restarting VSCode and Chrome/Edge, and updating your VSCode.
 
+For further debugging options, see [VSCode's debugging pages](https://code.visualstudio.com/docs/nodejs/browser-debugging#_launch-configuration).
+
 ## Linting
 
 Your code will have to pass linting (code style guidelines) if you want to commit it to our repository (e.g. in a Pull Request). Run **`npm run lint`** to call eslint. This will also automatically be executed with `npm run build`.
