@@ -1,4 +1,4 @@
-### Visual Regression Tests (Unix/Mac only for now)
+### Visual Regression Tests (Unix/Mac/WSL2 only for now)
 Visual Regression Tests allow you to quickly generate png images of all samples, and automatically detect visual changes when you made changes to OSMD. You can simply get a visual diff of your current generated images to the 'blessed' ones from a known good state. Now we don't have to manually check lots of samples anymore.
 
 ![image](https://user-images.githubusercontent.com/33069673/74853278-ffec2d00-533d-11ea-9fdc-faf8dbd6aa2a.png)
@@ -29,8 +29,10 @@ npm run generate:current
 # run visual regression tests
 npm run test:visual
 # this can take 3+ minutes
-# Linux/Mac only for now
+# Linux/Mac/WSL2 only for now
 ```
+
+*Note: the visual regression test script doesn't work on Windows, and not in WSL1, but it seems to work in WSL2. [I personally haven't upgraded from WSL1 to WSL2, because it broke rsync for me - sschmidTU]*
 
 Now you'll get reports for visual differences in the console, and there will be diff and current/blessed images in the visual_regression/diff folder if there were changes above threshold.
 
