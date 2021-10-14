@@ -29,7 +29,7 @@ You can also do `npm run test` to run our karma tests and see if you broke anyth
 Also, try [Visual Regression Testing](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Testing).
 
 ## Debugging in Visual Studio Code
-More convenient debugging can be done e.g. in Visual Studio Code (not Visual Studio!) and a Chrome or Edge instance, by putting this `launch.json` in your osmdFolder/.vscode/:
+More convenient debugging can be done e.g. in Visual Studio Code (not Visual Studio!) and a Chrome or Edge instance, by putting this `launch.json` in your `osmdFolder/.vscode/`:
 <details>
 <summary>launch.json for Chrome/Edge debugging</summary>
 
