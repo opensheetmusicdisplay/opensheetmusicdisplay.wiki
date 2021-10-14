@@ -30,10 +30,8 @@ Also, try [Visual Regression Testing](https://github.com/opensheetmusicdisplay/o
 
 ## Debugging in Visual Studio Code
 More convenient debugging can be done e.g. in Visual Studio Code (not Visual Studio!) and a Chrome or Edge instance, by putting this `launch.json` in your `osmdFolder/.vscode/`:
-<details>
-<summary>launch.json for Chrome/Edge debugging</summary>
 
-```javascript
+```js
 {
     "version": "0.2.1",
     "configurations": [
@@ -50,9 +48,8 @@ More convenient debugging can be done e.g. in Visual Studio Code (not Visual Stu
         "url": "http://localhost:8000"
       }
     ]
-  }
+}
 ```
-</details>
 
 <br>
 
