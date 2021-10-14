@@ -58,7 +58,8 @@ More convenient debugging can be done e.g. in Visual Studio Code (not Visual Stu
 Now you can simply press F5, or go Run and Debug -> Launch Debugging to start debugging.
 Set breakpoints in VSCode with F9. (at best after OSMD has finished loading initially)
 
-Update: You don't have to install the VSCode Debugger for Chrome extension anymore, which is now deprecated.
+Update: You don't have to install the VSCode Debugger for Chrome extension anymore, which is now deprecated.<br>
+Also, the launch.json has changed.
 
 If the debugging doesn't work, try restarting VSCode and Chrome/Edge, and updating your VSCode.
 
