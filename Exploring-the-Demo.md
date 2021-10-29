@@ -31,7 +31,7 @@ osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0]
 ```
 
 You can also try changing some of our engraving constants ([EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)) like `osmd.EngravingRules.DistanceBetweenVerticalSystemLines`, or  `osmd.EngravingRules.MeasureNumberLabelOffset`, which sets the vertical distance of the measure number labels to the staff line.<br>
-**Caution: Change EngravingRules at your own risk**, we do not currently test a large amount of variations of these.<br>
+**Caution: Change EngravingRules at your own risk**, we do not currently test a large amount of variations of these, and not all EngravingRules are meant to be changed (like `unit`).<br>
 Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
 ## The Cursor
