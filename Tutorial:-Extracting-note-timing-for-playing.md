@@ -4,7 +4,7 @@ When it comes to playing notes, the most important thing is timing. Your notes s
 In this tutorial, we will explore OSMD internal API for extracting notes and their times
 
 ## 2. API to use
-We will use the cursor's iterator which is an instance `MusicPartManagerIterator` to extract notes. While notes themselves does not contain the actual timing, the iterator does. So at each cursor position, we extract notes and assign the iterator's current time stamp as their timing value. Note that at each cursor position, we obtain voice lists, which them selves contain note information.
+We will use the cursor's iterator which is an instance `MusicPartManagerIterator` to extract notes. While notes themselves does not contain the actual timing, the iterator does. So at each cursor position, we extract notes and assign the iterator's current time stamp as their timing value. Note that at each cursor position, we obtain voice lists, which themselves contain note information.
 
 ## 3. OSMD timestamps to seconds
 So, let's assume a fixed tempo of `60 bpm` and a `4/4` time signature. This implies that in `60` seconds, we play `60` notes of 4th. OSMD stores note timestamps in such patterns. The first note's timestamp is zero, the second is 0.25, the 3rd is `0.5`, the 4th is `0.75` and the first note in the next measure is `1`, but we will include that. If we multiply these values by 4, we get `[0, 1, 2, 3]`. These are the times in seconds of notes in the first measure.
@@ -41,7 +41,7 @@ while(!iterator.EndReached){
 
 #### Results:
 
-![https://i.imgur.com/P9Z9sHE.png](https://i.imgur.com/P9Z9sHE.png)
+![image](https://user-images.githubusercontent.com/33069673/143027940-1e7287b2-82cb-4238-8e9d-22594bf15129.png)
 
 The good thing about this, it will always work, even if the time signature is something like `3/8` or `2/2`, because iterator timestamp is relative to `60bpm`. But what if the tempo of the sheet is higher?
 
@@ -75,3 +75,15 @@ while(!iterator.endReached){
     iterator.moveToNext()
 }
 ```
+
+This concludes the tutorial for note timings.
+
+Here are some more useful snippets using the `GraphicalNote` class, for example to get the SVG element and manipulate it without re-rendering (e.g. changing color or deleting it):
+`const currentTopNote = osmd.cursor.Iterator.currentVoiceEntries[0].notes[0];`
+To get a GraphicalNote from Note:
+```
+const gNote = osmd.rules.GNote(currentTopNote);
+gnote.getSVGGElement();
+```
+Get graphical notes directly from the cursor:
+`osmd.cursor.GNotesUnderCursor()[0].getSVGGElement()`
