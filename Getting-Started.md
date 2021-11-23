@@ -120,6 +120,12 @@ loadPromise.then(function(){
 });
 ```
 
+For transposing, look at how our demo uses the TransposeCalculator:
+https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/demo/index.js
+
+If you have trouble importing TransposeCalculator, try importing it from our plugin build:
+[transpose-osmd-plugin.min.js.zip](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/files/7588589/transpose-osmd-plugin.min.js.zip)
+
 ## OSMD Options
 
 Since OSMD 0.5.1, the constructor takes only one optional [IOSMDOptions object](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) argument besides the HTMLElement container.<br>
