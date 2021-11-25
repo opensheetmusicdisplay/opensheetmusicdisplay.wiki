@@ -74,6 +74,9 @@ for (let i=0; i<osmd.graphic.measureList.length; i++) {
 OSMD units are usually pixels divided by 10, that's what `DrawOverlayLine` uses.
 One OSMD unit is also the distance between two lines in a staffline (e.g. from the low E to the low G in the treble clef), at zoom 1.
 
+By the way, most of these draw methods like `DrawOverlayLine` return the SVG element they were drawing, so you can save it and remove it again later, to undo the drawing:
+`osmd.drawer.backend.removeNode(mySvgNode)`
+
 ## Part selection: Not rendering individual parts/instruments
 
 If your sheet has multiple parts (e.g. voice+piano, or SATB 4-part choir arrangement), you can choose to not render certain parts:
