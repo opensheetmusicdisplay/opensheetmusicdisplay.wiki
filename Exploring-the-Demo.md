@@ -76,6 +76,8 @@ MusicXML: [note_height_skyline_test_sample.zip](https://github.com/opensheetmusi
 OSMD units are usually pixels divided by 10, that's what `DrawOverlayLine` uses.
 One OSMD unit is also the distance between two lines in a staffline (e.g. from the low E to the low G in the treble clef), at zoom 1.
 
+---------
+
 For a more sophisticated version that respects other elements like articulations and fingerings, we need more sophisticated code:
 ```js
 for (let i=0; i<osmd.graphic.measureList.length; i++) {
