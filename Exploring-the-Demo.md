@@ -76,6 +76,26 @@ MusicXML: [note_height_skyline_test_sample.zip](https://github.com/opensheetmusi
 OSMD units are usually pixels divided by 10, that's what `DrawOverlayLine` uses.
 One OSMD unit is also the distance between two lines in a staffline (e.g. from the low E to the low G in the treble clef), at zoom 1.
 
+For a more sophisticated version that respects other elements like articulations and fingerings, we need more sophisticated code:
+```js
+for (let i=0; i<osmd.graphic.measureList.length; i++) {
+    const measure = osmd.graphic.measureList[i][0];
+    const se = measure.staffEntries[0];
+    const y = se.getHighestYAtEntry();
+    const x = se.PositionAndShape.AbsolutePosition.x;
+    console.log(`x: ${x}, y: ${y}`);
+    osmd.drawer.DrawOverlayLine({x: x - 0.5, y: y}, {x: x + 0.5, y: y}, osmd.graphic.MusicPages[0])
+}
+```
+
+Functions like `getHighestYAtEntry()` were only added after OSMD 1.3.0, so if you don't have them yet, you can re-implement them from [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/commit/3ff91c43706fda651db0a6ccddbb2894f67181d1).
+
+![image](https://user-images.githubusercontent.com/33069673/143501948-066f7cc0-7717-4f58-b789-a163d42801c1.png)
+
+For the same with the bottomline, just substitute `getHighestYAtEntry()` with `getLowestYAtEntry()`, and use the bottomline sample.
+[note_height_skyline_bottomline_samples.zip](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/files/7605312/note_height_skyline_bottomline_samples.zip)
+![image](https://user-images.githubusercontent.com/33069673/143502140-6c6713e6-d98f-49e5-9289-064ea7bedac4.png)
+
 By the way, most of these draw methods like `DrawOverlayLine` return the SVG element they were drawing, so you can save it and remove it again later, to undo the drawing:
 `osmd.drawer.backend.removeNode(mySvgNode)`
 
