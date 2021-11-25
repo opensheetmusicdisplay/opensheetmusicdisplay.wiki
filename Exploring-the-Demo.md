@@ -71,6 +71,8 @@ for (let i=0; i<osmd.graphic.measureList.length; i++) {
     osmd.drawer.DrawOverlayLine({x: bbox.x / 10, y: bbox.y / 10}, {x: bbox.x / 10 + 2, y: bbox.y / 10}, osmd.graphic.MusicPages[0])
 }
 ```
+MusicXML: [note_height_skyline_test_sample.zip](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/files/7604918/note_height_skyline_test_sample.zip)
+
 OSMD units are usually pixels divided by 10, that's what `DrawOverlayLine` uses.
 One OSMD unit is also the distance between two lines in a staffline (e.g. from the low E to the low G in the treble clef), at zoom 1.
 
