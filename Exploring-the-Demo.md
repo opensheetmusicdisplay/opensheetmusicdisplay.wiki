@@ -59,6 +59,21 @@ console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cu
 console.log("base note of Voice Entry at second cursor position: " + lowestVoiceEntryNote .Pitch.ToString());
 ```
 
+## Drawing overlay lines over the score and getting a note's position
+The following is only possible with the SVG backend in this form, for Canvas you'd need to use the `SkyBottomLineCalculator` to get the y values.
+![image](https://user-images.githubusercontent.com/33069673/143486759-afc7c29b-e8c8-486d-b7a7-aef7885d3a60.png)
+
+Try this code in the demo, just paste it into the browser console:
+```js
+for (let i=0; i<osmd.graphic.measureList.length; i++) {
+    const bbox = osmd.graphic.measureList[i][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].getSVGGElement().getBBox();
+    console.log(`pos: (${bbox.x}, ${bbox.y})`);
+    osmd.drawer.DrawOverlayLine({x: bbox.x / 10, y: bbox.y / 10}, {x: bbox.x / 10 + 2, y: bbox.y / 10}, osmd.graphic.MusicPages[0])
+}
+```
+OSMD units are usually pixels divided by 10, that's what `DrawOverlayLine` uses.
+One OSMD unit is also the distance between two lines in a staffline (e.g. from the low E to the low G in the treble clef), at zoom 1.
+
 ## Part selection: Not rendering individual parts/instruments
 
 If your sheet has multiple parts (e.g. voice+piano, or SATB 4-part choir arrangement), you can choose to not render certain parts:
