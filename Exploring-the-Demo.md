@@ -109,7 +109,7 @@ If your sheet has multiple parts (e.g. voice+piano, or SATB 4-part choir arrange
 see https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/981#issuecomment-790025087:
 <img src="https://user-images.githubusercontent.com/33069673/109879198-93f11400-7c75-11eb-886b-3ae89c643998.png" height="400">
 
-(note that `instruments[2]` means index 2, or the 3rd instrument from above)
+(note that `instruments[2]` means index 2, which is the 3rd instrument from above)
 
 ## Positioning Measures in OSMD/Vexflow
 Every graphical object has a member boundingBox, of the class PositionAndShape, which in turn has a relativePosition and absolutePosition.<br>
