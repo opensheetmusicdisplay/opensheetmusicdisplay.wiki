@@ -101,6 +101,26 @@ For the same with the bottomline, just substitute `getHighestYAtEntry()` with `g
 By the way, most of these draw methods like `DrawOverlayLine` return the SVG element they were drawing, so you can save it and remove it again later, to undo the drawing:
 `osmd.drawer.backend.removeNode(mySvgNode)`
 
+------
+
+As a bonus, here's a version that underlines the lowest position under every staff entry in every vertical measure:
+```js
+for (let i=0; i<osmd.graphic.measureList.length; i++) {
+	const measures = osmd.graphic.measureList[i];
+	for (let j=0; j<measures.length; j++) {
+		const measure = measures[j];
+		for (const se of measure.staffEntries) {
+			const y = se.getLowestYAtEntry();
+			const x = se.PositionAndShape.AbsolutePosition.x;
+			console.log(`x: ${x}, y: ${y}`);
+			osmd.drawer.DrawOverlayLine({x: x - 0.5, y: y}, {x: x + 0.5, y: y}, osmd.graphic.MusicPages[0])
+		}
+	}
+}
+```
+
+<img src="https://user-images.githubusercontent.com/33069673/143503019-dfda6a7b-51ae-488d-8422-d77a2a8bb7a5.png" height="300"/>
+
 ## Part selection: Not rendering individual parts/instruments
 
 If your sheet has multiple parts (e.g. voice+piano, or SATB 4-part choir arrangement), you can choose to not render certain parts:
