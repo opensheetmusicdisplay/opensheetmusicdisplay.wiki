@@ -21,8 +21,9 @@ osmd.render()
 osmd.setOptions({drawSubtitle: false, defaultColorRest: "#AAAAAA"})
 osmd.render() // don't forget to re-render after making changes!
 
-// also remove the title of the sheet:
+// also remove the title of the sheet, and only draw measure numbers at the start of a music system (line):
 osmd.setOptions({drawTitle: false}) // requires re-render
+osmd.EngravingRules.RenderMeasureNumbersOnlyAtSystemStart = true
 osmd.render()
 
 // some metrics:
@@ -41,7 +42,7 @@ And don't forget to call `osmd.render()` after changes!<br>
 osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].getSVGGElement().children[0].children[0].children[0].style.fill = "#FF0000"
 ```
 
-You can also try changing some of our engraving constants ([EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)) like `osmd.EngravingRules.DistanceBetweenVerticalSystemLines`, or  `osmd.EngravingRules.MeasureNumberLabelOffset`, which sets the vertical distance of the measure number labels to the staff line.<br>
+You can also try changing some of our engraving constants ([EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)) like `osmd.EngravingRules.DistanceBetweenVerticalSystemLines` or `osmd.EngravingRules.MeasureNumberLabelOffset`, which sets the vertical distance of the measure number labels to the staff line.<br>
 **Caution: Change EngravingRules at your own risk**, we can't test every variation of changes of these, and not all EngravingRules are meant to be changed (like `unit`).<br>
 Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
