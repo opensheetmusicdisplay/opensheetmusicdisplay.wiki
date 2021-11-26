@@ -88,7 +88,7 @@ for (let i=0; i<osmd.graphic.measureList.length; i++) {
 MusicXML: [note_height_skyline_test_sample.zip](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/files/7604918/note_height_skyline_test_sample.zip)
 
 OSMD units are usually pixels divided by 10, that's what `DrawOverlayLine` uses.
-One OSMD unit is also the distance between two lines in a staffline (e.g. from the low E to the low G in the treble clef), at zoom 1.
+One OSMD unit is also the distance between two lines in a staffline (e.g. from the low E to the low G in the treble clef), regardless of zoom level.
 
 ---------
 
@@ -154,7 +154,7 @@ The _**relativePosition**_ is relative to the object's parent. For a GraphicalVo
 
 Many sheet music objects have a logical and graphical counterpart. The [Note](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/Note.ts) e.g. contains the pitch and length of a note, while the [GraphicalNote](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/GraphicalNote.ts) contains this Note and its [GraphicalVoiceEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/GraphicalVoiceEntry.ts), which in turn has a [VoiceEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/VoiceEntry.ts). Same for [SourceStaffEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/VoiceData/SourceStaffEntry.ts) and [GraphicalStaffEntry](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/GraphicalStaffEntry.ts).
 
-Our y-position starts at the top line of the system. 1 is the distance between one line and the next (e.g. for treble clef: top line (F) to line below (D). In Vexflow, it's 10.<br>
+Our y-position starts at the top line of the system. 1 is the distance between one line and the next (e.g. for treble clef: top line (F) to line below (D), regardless of zoom level. In Vexflow or SVG, it's 10 pixels at 100% zoom, but will differ if you change osmd.zoom.<br>
 _(Note: The class of the boundingBox member is actually PositionAndShape. We are considering refactoring it to BoundingBox)_
 
 ## Exploring OSMD Further
