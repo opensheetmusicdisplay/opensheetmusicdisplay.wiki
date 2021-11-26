@@ -78,10 +78,10 @@ https://github.com/opensheetmusicdisplay/webpack-usage-example/blob/master/index
 
 Try this code in the demo, just paste it into the browser console:
 ```js
-for (let i=0; i<osmd.graphic.measureList.length; i++) {
-    const bbox = osmd.graphic.measureList[i][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].getSVGGElement().getBBox();
+for (let i=0; i<osmd.GraphicSheet.MeasureList.length; i++) {
+    const bbox = osmd.GraphicSheet.MeasureList[i][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].getSVGGElement().getBBox();
     console.log(`pos: (${bbox.x}, ${bbox.y})`);
-    osmd.drawer.DrawOverlayLine({x: bbox.x / 10, y: bbox.y / 10}, {x: bbox.x / 10 + 2, y: bbox.y / 10}, osmd.graphic.MusicPages[0])
+    osmd.Drawer.DrawOverlayLine({x: bbox.x / 10, y: bbox.y / 10}, {x: bbox.x / 10 + 2, y: bbox.y / 10}, osmd.GraphicSheet.MusicPages[0])
 }
 ```
 (This method is only possible with the SVG backend, unless you use the second method with Skybottomlines further below)
@@ -94,13 +94,13 @@ One OSMD unit is also the distance between two lines in a staffline (e.g. from t
 
 For a more sophisticated version that respects other elements like articulations and fingerings, we need more sophisticated code:
 ```js
-for (let i=0; i<osmd.graphic.measureList.length; i++) {
-    const measure = osmd.graphic.measureList[i][0];
+for (let i=0; i<osmd.GraphicSheet.MeasureList.length; i++) {
+    const measure = osmd.GraphicSheet.MeasureList[i][0];
     const se = measure.staffEntries[0];
     const y = se.getHighestYAtEntry(); // gets the highest absolute y value above the StaffEntry/Notes and other graphical elements, using OSMD's SkyBottomLineCalculator
     const x = se.PositionAndShape.AbsolutePosition.x;
     console.log(`x: ${x}, y: ${y}`);
-    osmd.drawer.DrawOverlayLine({x: x - 0.5, y: y}, {x: x + 0.5, y: y}, osmd.graphic.MusicPages[0])
+    osmd.Drawer.DrawOverlayLine({x: x - 0.5, y: y}, {x: x + 0.5, y: y}, osmd.GraphicSheet.MusicPages[0])
 }
 ```
 
@@ -113,7 +113,7 @@ For the same with the bottomline, just substitute `getHighestYAtEntry()` with `g
 ![image](https://user-images.githubusercontent.com/33069673/143502140-6c6713e6-d98f-49e5-9289-064ea7bedac4.png)
 
 By the way, most of these draw methods like `DrawOverlayLine` return the SVG element they were drawing, so you can save it and remove it again later, to undo the drawing:
-`osmd.drawer.backend.removeNode(mySvgNode)`
+`osmd.Drawer.backend.removeNode(mySvgNode)`
 
 ------
 
@@ -127,7 +127,7 @@ for (let i=0; i<osmd.graphic.measureList.length; i++) {
 			const y = se.getLowestYAtEntry();
 			const x = se.PositionAndShape.AbsolutePosition.x;
 			console.log(`x: ${x}, y: ${y}`);
-			osmd.drawer.DrawOverlayLine({x: x - 0.5, y: y}, {x: x + 0.5, y: y}, osmd.graphic.MusicPages[0])
+			osmd.Drawer.DrawOverlayLine({x: x - 0.5, y: y}, {x: x + 0.5, y: y}, osmd.graphic.MusicPages[0])
 		}
 	}
 }
