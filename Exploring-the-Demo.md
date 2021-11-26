@@ -74,7 +74,6 @@ console.log("base note of Voice Entry at second cursor position: " + baseNote.Pi
 https://github.com/opensheetmusicdisplay/webpack-usage-example/blob/master/index.ts
 
 ## Drawing overlay lines over the score and getting a note's position
-The following is only possible with the SVG backend in this form, for Canvas you'd need to use the `SkyBottomLineCalculator` to get the y values.
 ![image](https://user-images.githubusercontent.com/33069673/143486759-afc7c29b-e8c8-486d-b7a7-aef7885d3a60.png)
 
 Try this code in the demo, just paste it into the browser console:
@@ -85,6 +84,7 @@ for (let i=0; i<osmd.graphic.measureList.length; i++) {
     osmd.drawer.DrawOverlayLine({x: bbox.x / 10, y: bbox.y / 10}, {x: bbox.x / 10 + 2, y: bbox.y / 10}, osmd.graphic.MusicPages[0])
 }
 ```
+(This method is only possible with the SVG backend, unless you use the second method with Skybottomlines further below)
 MusicXML: [note_height_skyline_test_sample.zip](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/files/7604918/note_height_skyline_test_sample.zip)
 
 OSMD units are usually pixels divided by 10, that's what `DrawOverlayLine` uses.
@@ -97,7 +97,7 @@ For a more sophisticated version that respects other elements like articulations
 for (let i=0; i<osmd.graphic.measureList.length; i++) {
     const measure = osmd.graphic.measureList[i][0];
     const se = measure.staffEntries[0];
-    const y = se.getHighestYAtEntry();
+    const y = se.getHighestYAtEntry(); // gets the highest absolute y value above the StaffEntry/Notes and other graphical elements, using OSMD's SkyBottomLineCalculator
     const x = se.PositionAndShape.AbsolutePosition.x;
     console.log(`x: ${x}, y: ${y}`);
     osmd.drawer.DrawOverlayLine({x: x - 0.5, y: y}, {x: x + 0.5, y: y}, osmd.graphic.MusicPages[0])
