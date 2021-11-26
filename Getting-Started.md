@@ -57,7 +57,7 @@ You can also import OSMD more simply with plain html and javascript, see the [Pl
 You could use a WebView and load OSMD on a page, as in the plain javascript example.
 
 You can also use a node script to **generate PNGs and SVGs browserless** (e.g. server-side),<br>
-see [#670](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/670#issuecomment-760427003) and [generateImages_browserless.js](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/test/Util/generateImages_browserless.js).
+see [#670](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/670#issuecomment-760427003) and [generateImages_browserless.js](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/test/Util/generateImages_browserless.js), and its usage in [package.json (generate commands)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/package.json).
 
 ### Plain Javascript
 First, you need the .js binary. Either download it from our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases)
@@ -172,3 +172,5 @@ If enabled, OSMD attaches a handler to the `window.onresize` event, calling `osm
 
 You can choose not to render certain parts contained in the XML (e.g. instead of voice+piano, just show voice), see here:
 https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Exploring-the-Demo#part-selection-not-rendering-individual-partsinstruments
+
+In general, we recommend the [Exploring the Demo page](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Exploring-the-Demo) as a next step to try out some things interactively and get to know OSMD better.
