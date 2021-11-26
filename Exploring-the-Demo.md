@@ -8,21 +8,32 @@ Here's an example of exploring and manipulating a sheet in the demo:
 ![image](https://user-images.githubusercontent.com/33069673/54915465-79458a80-4ef7-11e9-8e3a-aa2d7e462f6a.png)
 
 ```js
-osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].sourceNote.noteheadColor = "#FF0000" // red rest note. for the piano note, try measureList[0][1].
+// Let's try something easy:
+osmd.Version
+// 1.3.0-dev
+
+// Let's make the rest note in the first measure red:
+osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].sourceNote.noteheadColor = "#FF0000" // for the piano note, try measureList[0][1].
 osmd.graphic.measureList[0][0].staffEntries[1].graphicalVoiceEntries[0].notes[0].sourceNote.noteheadColor = "#0000FF" // blue note on "Auf"
+osmd.render()
+
+// let's try removing the subtitle:
 osmd.setOptions({drawSubtitle: false, defaultColorRest: "#AAAAAA"})
 osmd.render() // don't forget to re-render after making changes!
+
+// also remove the title of the sheet:
+osmd.setOptions({drawTitle: false}) // requires re-render
+osmd.render()
+
+// some metrics:
 osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].boundingBox.absolutePosition
 // PointF2D {x: 22.4995200625, y: 23.22}
 osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].boundingBox.relativePosition
 // PointF2D {x: 0, y: 0.5}
 osmd.graphic.measureList[0][0].staffEntries[0].boundingBox.relativePosition
 // PointF2D {x: 10.943856, y: 0}
-osmd.setOptions({drawTitle: false}) // requires re-render
-osmd.Version
-// 0.6.8-dev
 ```
-Try some more [options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) like `drawCredits: false` which will disable drawing the title, composer and lyricist.<br>
+Try some more [options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) like `drawCredits: false` which will disable drawing the title, composer and lyricist, or `drawMeasureNumbersOnlyAtSystemStart`, which should be self-explaining.<br>
 And don't forget to call `osmd.render()` after changes!<br>
 
 (If you want to change the color of notes without re-rendering, try `notes[0].getSVGGElement()` or `getSVGId()` and manipulate the SVG directly:)
@@ -31,33 +42,35 @@ osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0]
 ```
 
 You can also try changing some of our engraving constants ([EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)) like `osmd.EngravingRules.DistanceBetweenVerticalSystemLines`, or  `osmd.EngravingRules.MeasureNumberLabelOffset`, which sets the vertical distance of the measure number labels to the staff line.<br>
-**Caution: Change EngravingRules at your own risk**, we do not currently test a large amount of variations of these, and not all EngravingRules are meant to be changed (like `unit`).<br>
+**Caution: Change EngravingRules at your own risk**, we can't test every variation of changes of these, and not all EngravingRules are meant to be changed (like `unit`).<br>
 Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
 ## The Cursor
 
-You can also use the [Cursor](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/Cursor.ts) to select notes organically, as in the [webpack example project](https://github.com/opensheetmusicdisplay/webpack-usage-example) (Typescript):
-```typescript
-var cursor: Cursor = osmd.cursor;
-cursor.show();
-cursor.next();
-const cursorVoiceEntry: VoiceEntry = cursor.Iterator.CurrentVoiceEntries[0];
-const lowestVoiceEntryNote: Note = cursorVoiceEntry.Notes[0];
-console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
-console.log("base note of Voice Entry at second cursor position: " + lowestVoiceEntryNote.Pitch.ToString());
-```
-https://github.com/opensheetmusicdisplay/webpack-usage-example/blob/master/index.ts
-
-Or in Javascript:
+You can also use the [Cursor](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/Cursor.ts) to select notes organically, as in the [webpack example project](https://github.com/opensheetmusicdisplay/webpack-usage-example):
 ```js
 var cursor = osmd.cursor;
 cursor.show();
 cursor.next();
 const cursorVoiceEntry = cursor.Iterator.CurrentVoiceEntries[0];
 const lowestVoiceEntryNote = cursorVoiceEntry.Notes[0];
-console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
-console.log("base note of Voice Entry at second cursor position: " + lowestVoiceEntryNote .Pitch.ToString());
+console.log("Stem direction of VoiceEntry under Cursor: " + cursorVoiceEntry.StemDirection);
+console.log("base note of Voice Entry at second cursor position: " + lowestVoiceEntryNote.Pitch.ToString());
 ```
+
+<img src="https://user-images.githubusercontent.com/33069673/143512135-e5b17bda-2d83-4119-a3ee-eebe06dc9a2f.png" height="250"/>
+
+Or in Typescript:
+```typescript
+let cursor: Cursor = osmd.cursor;
+cursor.show();
+cursor.next();
+const cursorVoiceEntry: VoiceEntry = cursor.Iterator.CurrentVoiceEntries[0];
+const baseNote: Note = cursorVoiceEntry.Notes[0];
+console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cursorVoiceEntry.StemDirection]);
+console.log("base note of Voice Entry at second cursor position: " + baseNote.Pitch.ToString());
+```
+https://github.com/opensheetmusicdisplay/webpack-usage-example/blob/master/index.ts
 
 ## Drawing overlay lines over the score and getting a note's position
 The following is only possible with the SVG backend in this form, for Canvas you'd need to use the `SkyBottomLineCalculator` to get the y values.
@@ -145,6 +158,7 @@ _(Note: The class of the boundingBox member is actually PositionAndShape. We are
 
 ## Exploring OSMD Further
 
-To further understand OSMD and its classes, have a look at the [[Directory Layout and Code Structure]], and of course [the Code itself](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay).
+To further understand OSMD and its classes, have a look at the [[Directory Layout and Code Structure]], and of course [the Code itself](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay).<br>
+Also, just have another look through the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) and [EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts), but also any public methods in often used classes like GraphicalNote, Note, Cursor, GraphicalMeasure, and so on. And of course, have a look at the other Wiki pages.
 
 _Note: This article was inspired by [my comment on a user question in an Issue](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/501#issuecomment-474990158). Feel free to ask us for help on OSMD!_
