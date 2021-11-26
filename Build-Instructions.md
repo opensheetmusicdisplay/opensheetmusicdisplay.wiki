@@ -15,7 +15,8 @@ If `npm install` returns an error code like `EINVAL`, you may have to run `npm c
 npm run build
 ```
 You will find a minified `opensheetmusicdisplay.min.js` in the `build/` folder.<br>
-You can now also run the local demo with `npm start`, see [[Debugging]] <br>
+You can now also run the local demo with `npm start`, see [[Debugging]]
+
 Note that npm will give some warnings (in yellow) about the size of the bundle, don't worry about it. There isn't much we can do there, as vexflow is the biggest part of OSMD's bundle.
 
 ## 2.2 Build for debugging
