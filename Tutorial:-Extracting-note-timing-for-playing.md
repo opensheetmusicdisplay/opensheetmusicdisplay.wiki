@@ -1,3 +1,5 @@
+Article guest-written by @praisethemoon
+
 ## 1. Introduction
 When it comes to playing notes, the most important thing is timing. Your notes should be timed in order to play them accurately and change tempo dynamically later on.
 
