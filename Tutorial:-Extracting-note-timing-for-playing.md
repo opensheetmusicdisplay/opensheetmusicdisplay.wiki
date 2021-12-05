@@ -27,7 +27,7 @@ while(!iterator.EndReached){
       for(var j = 0; j < notes.length; j++){
             const note = notes[j];
             // make sure our note is not silent
-            if((note != null) && (note.halfTone != 0)){
+            if(note != null && note.halfTone != 0 && !note.isRest()){
                allNotes.push({
                   "note": note.halfTone+12, // see issue #224
                   "time": iterator.currentTimeStamp.RealValue * 4
@@ -64,7 +64,7 @@ while(!iterator.endReached){
       for(var j = 0; j < notes.length; j++){
             const note = notes[j];
             // make sure our note is not silent
-            if((note != null) && (note.halfTone != 0)){
+            if(note != null && note.halfTone != 0 && !note.isRest()){
                allNotes.push({
                   "note": note.halfTone+12, // see issue #224
                   "time": iterator.currentTimeStamp.realValue * 4 * 60/bpm
