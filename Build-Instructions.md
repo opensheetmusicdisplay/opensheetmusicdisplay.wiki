@@ -1,7 +1,7 @@
 ## 1. Get npm: Download and install Nodejs (including npm)
 https://nodejs.org/en/download/
 
-This is a package manager for javascript modules that is necessary to install OSMD and its necessary submodules (npm modules).
+npm is a package manager for javascript modules that is necessary to install OSMD and its necessary submodules (npm modules).
 
 ## 2. Get source code and install modules
 ```bash
