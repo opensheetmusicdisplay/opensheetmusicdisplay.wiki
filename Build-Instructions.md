@@ -1,4 +1,7 @@
-## 1. Get source code and install modules
+## 1. Get npm: Download and install Nodejs (including npm)
+https://nodejs.org/en/download/
+
+## 2. Get source code and install modules
 ```bash
 $ git clone https://github.com/opensheetmusicdisplay/opensheetmusicdisplay.git
 $ cd opensheetmusicdisplay
@@ -13,7 +16,7 @@ https://nodejs.org/en/
 
 If `npm install` returns an error code like `EINVAL`, you may have to run `npm cache clean --force` or even delete your node_modules folder and run `npm i` again. It's painful, because the node_modules folder can be 300MB big, but it always works (unless the package.json is faulty). This is an issue with npm.
 
-## 2.1 Build for distribution
+## 3.1 Build for distribution
 ```bash
 npm run build
 ```
@@ -22,7 +25,7 @@ You can now also run the local demo with `npm start`, see [[Debugging]]
 
 Note that npm will give some warnings (in yellow) about the size of the bundle, don't worry about it. There isn't much we can do there, as vexflow is the biggest part of OSMD's bundle.
 
-## 2.2 Build for debugging
+## 3.2 Build for debugging
 ```bash
 $ npm run build:webpack-dev
 ```
@@ -30,7 +33,7 @@ You will find a non-minified `opensheetmusicdisplay.js` in the build/ folder.
 This means that the js is humanly readable and easy to debug, though also much bigger.
 A more efficient debugging solution is using the minified version plus source maps.
 
-## 2.3 Build with source map
+## 3.3 Build with source map
 ```bash
 $ npm run build:webpack-sourcemap
 ```
