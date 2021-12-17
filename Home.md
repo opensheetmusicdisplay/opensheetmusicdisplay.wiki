@@ -9,7 +9,7 @@ In your Browser console, you can access the **osmd** object.
 
 See [[Exploring the Demo]] for some experiments that can help you start coding with OSMD.
 
-To run a local demo and see our latest improvements in the develop branch, see [Debugging](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Debugging-(VSCode)).
+To run a local demo and see our latest improvements in the develop branch, see [Debugging](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Debugging).
 
 
 ### Documentation
