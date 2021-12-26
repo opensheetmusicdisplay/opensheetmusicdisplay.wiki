@@ -28,7 +28,7 @@ osmd.Sheet.SourceMeasures[0].VerticalMeasureList[0].staffEntries[1].graphicalVoi
 // 'Key: C, Note: 0, octave: 2'
 ```
 
-If you want to **transpose single instruments**, you can do something like this:
+If you want to **transpose single instruments**, you can do something like this (starting from OSMD 1.3.2):
 ```js
 osmd.Sheet.Instruments[0].Transpose = 2
 osmd.updateGraphic()
