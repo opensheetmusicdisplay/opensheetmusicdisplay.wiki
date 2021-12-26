@@ -28,6 +28,13 @@ osmd.Sheet.SourceMeasures[0].VerticalMeasureList[0].staffEntries[1].graphicalVoi
 // 'Key: C, Note: 0, octave: 2'
 ```
 
+If you want to **transpose single instruments**, you can do something like this:
+```js
+osmd.Sheet.Instruments[0].Transpose = 2
+osmd.updateGraphic()
+osmd.render()
+```
+
 Note that there is still an occasional problem when you transpose a second time after load and render to a new key like F# or B (+3 or -4 for Beethoven Geliebte),
 but that can be solved by cleanly loading a sample (again) and setting the Transpose before the first render. (see #1012)
 
