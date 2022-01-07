@@ -58,6 +58,8 @@ We have a test suite of about 150 tests using Karma, Mocha and Chai.
 You can find these in the test/ folder.
 * `npm test` executes all tests.
 
+If you get the error `No binary for ChromeHeadless browser on your platform.`, you need to install Chrome or Chromium, then set e.g. `export CHROME_BIN='/usr/bin/chromium'`.
+
 These tests check that all major parts of OSMD (still) do what they are supposed to do.<br>
 Ideally you should run these for every major code change before commiting.
 
