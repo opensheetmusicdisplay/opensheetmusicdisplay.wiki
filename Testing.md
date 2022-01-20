@@ -59,6 +59,7 @@ You can find these in the test/ folder.
 * `npm test` executes all tests.
 
 If you get the error `No binary for ChromeHeadless browser on your platform.`, you need to install Chrome or Chromium, then set e.g. `export CHROME_BIN='/usr/bin/chromium'`.
+<br>*Note that if you're using Windows and OSMD is not on the C partition, npm test will currently probably fail due to bugs in karma-webpack 5.0.0. - try to move OSMD to the C partition, or use a Linux VM to run the tests.*
 
 These tests check that all major parts of OSMD (still) do what they are supposed to do.<br>
 Ideally you should run these for every major code change before commiting.
