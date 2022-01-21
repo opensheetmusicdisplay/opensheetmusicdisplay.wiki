@@ -1,1 +1,1 @@
-see auto-generated [Class Documentation](https://opensheetmusicdisplay.github.io/classdoc/globals.html) on Github.IO
+see auto-generated [Class Documentation](https://opensheetmusicdisplay.github.io/classdoc/) on Github.IO
