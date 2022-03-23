@@ -1,5 +1,5 @@
 ### Visual Regression Tests (Unix/Mac/WSL2 only for now)
-Visual Regression Tests allow you to quickly generate png images of all samples, and automatically detect visual changes when you made changes to OSMD. You can simply get a visual diff of your current generated images to the 'blessed' ones from a known good state. Now we don't have to manually check lots of samples anymore.
+Visual Regression Tests allow you to quickly generate png images of all samples, and automatically detect visual changes when you made changes to OSMD. You can simply get a visual diff of your current generated images to the 'blessed' ones from a known good state. Now we don't have to manually detect changes in many samples anymore.
 
 ![image](https://user-images.githubusercontent.com/33069673/74853278-ffec2d00-533d-11ea-9fdc-faf8dbd6aa2a.png)
 
