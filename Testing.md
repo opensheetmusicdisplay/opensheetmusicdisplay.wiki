@@ -32,7 +32,7 @@ npm run test:visual
 # Linux/Mac/WSL2 only for now
 ```
 
-*Note: the visual regression test script doesn't work on Windows without WSL, and not in WSL1, but it seems to work in WSL2. [I personally haven't upgraded from WSL1 to WSL2, because it broke rsync for me - sschmidTU]*
+*Note: the visual regression test script doesn't work on Windows without WSL, and not in WSL1, but it seems to work in WSL2. [I personally haven't upgraded from WSL1 to WSL2, because it broke rsync for me, so I use a virtual machine (VirtualBox) with Linux for regression tests - sschmidTU]*
 
 Now you'll get reports for visual differences in the console, and there will be diff and current/blessed images in the visual_regression/diff folder if there were changes above threshold.
 
