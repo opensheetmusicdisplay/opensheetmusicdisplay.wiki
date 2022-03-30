@@ -9,6 +9,15 @@ $ git clone https://github.com/opensheetmusicdisplay/opensheetmusicdisplay.git
 $ cd opensheetmusicdisplay
 $ npm install
 ```
+
+<details><summary>If you get errors on npm install on linux, try this:</summary>
+
+```bash
+$ CXX=gcc-10 npm i
+```
+See [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/1158#issuecomment-1083432299) for more info on the gl error.
+</details>
+
 `npm install` will install npm node modules without which you can't run `npm build`.<br>
 `npm install` will automatically run `npm build` after installing modules.<br>
 If there is no change in npm dependencies (see package.json), you won't have to run `npm install` again.
