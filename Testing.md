@@ -25,6 +25,9 @@ npm run generate:blessed
 # then apply your changes (switch branch) and do this:
 npm run build
 npm run generate:current
+# you can also use faster skyline calculation methods, though in rare cases the results may differ slightly:
+# npm run generate:blessed:webgl # needs optional gl package installed
+# generate:current:batch
 
 # run visual regression tests
 npm run test:visual
