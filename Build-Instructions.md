@@ -19,6 +19,7 @@ See [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/1
 </details>
 If this doesn't work, try downgrading node to 14 (install nvm -> `nvm use 14`), or python to 3.8.
 
+
 `npm install` will install npm node modules without which you can't run `npm build`.<br>
 `npm install` will automatically run `npm build` after installing modules.<br>
 If there is no change in npm dependencies (see package.json), you won't have to run `npm install` again.
