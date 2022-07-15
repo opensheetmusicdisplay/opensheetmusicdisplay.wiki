@@ -2,6 +2,7 @@
 https://nodejs.org/en/download/
 
 npm is a package manager for javascript modules that is necessary to install OSMD and its necessary submodules (npm modules).
+<br>Node 14 is recommended.
 
 ## 2. Get source code and install modules
 ```bash
@@ -23,9 +24,6 @@ If this doesn't work, try downgrading node to 14 (install nvm -> `nvm use 14`), 
 `npm install` will install npm node modules without which you can't run `npm build`.<br>
 `npm install` will automatically run `npm build` after installing modules.<br>
 If there is no change in npm dependencies (see package.json), you won't have to run `npm install` again.
-
-Of course you need to install nodejs / npm to run this. Note that you should have Nodejs 10 at the very least, probably 14+ is recommended. Node v8 is known to fail the build.
-https://nodejs.org/en/
 
 If `npm install` returns an error code like `EINVAL`, you may have to run `npm cache clean --force` or even delete your node_modules folder and run `npm i` again. It's painful, because the node_modules folder can be 300MB big, but it always works (unless the package.json is faulty). This is an issue with npm.
 
