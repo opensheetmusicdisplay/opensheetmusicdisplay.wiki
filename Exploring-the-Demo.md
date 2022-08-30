@@ -41,7 +41,8 @@ And don't forget to call `osmd.render()` after changes!<br>
 
 If you want to change the color of notes without re-rendering, try `notes[0].getSVGGElement()` or `getSVGId()` and manipulate the SVG directly:
 ```js
-osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].getSVGGElement().children[0].children[0].children[0].style.fill = "#FF0000"
+const graphicalNote = osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0];
+graphicalNote.getSVGGElement().children[0].children[0].children[0].style.fill = "#FF0000";
 ```
 
 ## Other Options
