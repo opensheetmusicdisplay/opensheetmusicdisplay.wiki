@@ -16,7 +16,7 @@ $ npm install
 ```bash
 $ CXX=gcc-10 npm i
 ```
-See [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/1158#issuecomment-1083432299) for more info on the gl error.<br>
+See [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/1158#issuecomment-1083432299) for more info on the gl error (or [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/1158#issuecomment-1083404387) for the start of the discussion).<br>
 If this doesn't work, try downgrading node to 14 (install nvm -> `nvm use 14`), or python to 3.8.
 </details>
 
