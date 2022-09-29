@@ -17,6 +17,9 @@ osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0]
 osmd.graphic.measureList[0][0].staffEntries[1].graphicalVoiceEntries[0].notes[0].sourceNote.noteheadColor = "#0000FF" // blue note on "Auf"
 osmd.render()
 
+// An alternative method to get the notes, e.g. if you want to do this before render (before graphic is defined):
+//osmd.Sheet.SourceMeasures[0].VerticalSourceStaffEntryContainers[0].StaffEntries[0].VoiceEntries[0].Notes[0].noteheadColor
+
 // let's try removing the subtitle:
 osmd.setOptions({drawSubtitle: false, defaultColorRest: "#AAAAAA"})
 osmd.render() // don't forget to re-render after making changes!
