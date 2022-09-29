@@ -19,7 +19,10 @@ osmd.render()
 
 // An alternative method to get the notes, e.g. if you want to do this before render (before graphic is defined):
 //osmd.Sheet.SourceMeasures[0].VerticalSourceStaffEntryContainers[0].StaffEntries[0].VoiceEntries[0].Notes[0].noteheadColor
+```
+`osmd.Sheet` is the data model, and `osmd.graphic` (GraphicSheet) adds visual information. `osmd.Sheet` uses `Note`, `osmd.graphic` uses `GraphicalNote`, which refers to the `Note` via `graphicalNote.sourceNote`. See our [Music Sheet Object Model](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Music-Sheet-Object-Model).
 
+```js
 // let's try removing the subtitle:
 osmd.setOptions({drawSubtitle: false, defaultColorRest: "#AAAAAA"})
 osmd.render() // don't forget to re-render after making changes!
