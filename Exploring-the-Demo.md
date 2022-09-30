@@ -158,7 +158,7 @@ see https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/981#is
 (note that `instruments[2]` means index 2, which is the 3rd instrument from above)
 
 ## Positioning Measures in OSMD/Vexflow
-Every graphical object has a member boundingBox, of the class PositionAndShape, which in turn has a relativePosition and absolutePosition.<br>
+Every graphical object has a member PositionAndShape, of the class BoundingBox, which in turn has a relativePosition and absolutePosition.<br>
 The _**absolutePosition**_ is the absolute position in our positioning system.<br>
 However, it's not the pixel position in the SVG, because our positions remain constant e.g. independent of zooming.
 
