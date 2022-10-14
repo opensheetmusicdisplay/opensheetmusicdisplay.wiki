@@ -33,16 +33,16 @@ More convenient debugging can be done e.g. in Visual Studio Code (not Visual Stu
 
 ```js
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "configurations": [
       {
-        "type": "pwa-chrome",
+        "type": "chrome",
         "request": "launch",
         "name": "Launch Chrome Debugging",
         "url": "http://localhost:8000"
       },
       {
-        "type": "pwa-msedge",
+        "type": "msedge",
         "request": "launch",
         "name": "Launch Edge Debugging",
         "url": "http://localhost:8000"
