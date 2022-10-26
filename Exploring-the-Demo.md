@@ -99,7 +99,7 @@ for (let i=0; i<osmd.GraphicSheet.MeasureList.length; i++) {
 (This method is only possible with the SVG backend, unless you use the second method with Skybottomlines further below)
 MusicXML: [note_height_skyline_test_sample.zip](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/files/7604918/note_height_skyline_test_sample.zip)
 
-OSMD units are usually pixels divided by 10, that's what `DrawOverlayLine` uses, though that's only the case at the default zoom level (1). OSMD unit distances don't change with zoom, but the positions of SVG or canvas elements (in pixels) do.
+OSMD units are usually pixels divided by 10, that's what `DrawOverlayLine` uses, though that's only the case at the default zoom level (1). OSMD unit positions and distances don't change with zoom level, but the positions of SVG or canvas elements (in pixels) do.
 One OSMD unit is also the distance between two lines in a staffline (e.g. from the low E to the low G in the treble clef), regardless of zoom level.
 
 ---------
