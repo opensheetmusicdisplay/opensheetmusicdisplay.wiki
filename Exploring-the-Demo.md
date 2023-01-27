@@ -50,6 +50,12 @@ If you want to change the color of notes without re-rendering, try `notes[0].get
 const graphicalNote = osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0];
 graphicalNote.getSVGGElement().children[0].children[0].children[0].style.fill = "#FF0000";
 ```
+or e.g. for quarter notes:
+```js
+osmd.cursor.GNotesUnderCursor()[0].getSVGGElement().children[0].children[0].children[0].style.stroke = "#FF0000"; // stem
+osmd.cursor.GNotesUnderCursor()[0].getSVGGElement().children[0].children[1].children[0].style.fill = "#FF0000"; // notehead
+```
+
 If using cursor notes: You need the GraphicalNote here, not the Note from `osmd.cursor.NotesUnderCursor()`. So either use `osmd.cursor.GNotesUnderCursor()`, or get the GraphicalNote from Note via `osmd.EngravingRules.GNote(note)`.
 
 ## Other Options
