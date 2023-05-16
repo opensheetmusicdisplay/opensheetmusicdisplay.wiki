@@ -16,6 +16,6 @@ Some more information might be found in [issue #670](https://github.com/openshee
 ## PDF export
 PDF export is not directly supported in OSMD, though it is a feature in [our demo](https://opensheetmusicdisplay.github.io/demo/) (click the `Generate PDF` button).<br>
 The code for this is in the [demo index.js](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/427661341be7863d5b1d7df7ff370053d68f4920/demo/index.js#L842) (note this is a permalink to the version line of code at time of writing, there might be future updates).<br>
-The PDF libraries we use have [some issues](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues?q=pdf) like [transparency](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/1296), which is why we don't declare this an official feature with direct support.<br>
+The PDF libraries we use have [some issues](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues?q=pdf) like [transparency](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/1296), and it was so far always just intended for demonstration purposes, which is why we don't declare this an official feature with direct support.<br>
 We invite others to look for better PDF libraries, or to try to fix the current issues and submit a pull request.
 
