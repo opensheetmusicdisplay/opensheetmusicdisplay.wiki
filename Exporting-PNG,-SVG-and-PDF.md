@@ -1,0 +1,21 @@
+OSMD supports exporting PNG and SVG via javascript, also browserless and server-side.<br>
+PDF export is a feature of our demo that's not directly supported in OSMD, but can be tested for demonstration purposes.
+
+## PNG and SVG export
+
+For PNG and SVG, use the script in `test/Util/generateImages_browserless.mjs`:<br>
+usage:<br>
+`node test/Util/generateImages_browserless.mjs osmdBuildDir sampleDirectory imageDirectory svg|png [width|0] [height|0] [filterRegex|all|allSmall] [--debug|--osmdtesting] [debugSleepTime]`<br>
+  (use pageWidth and pageHeight 0 to not divide the rendering into pages (endless page))
+
+example:<br>
+`node test/Util/generateImages_browserless.mjs ../../build ./test/data/ ./export png`
+
+Some more information might be found in [issue #670](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/670), especially historically on the implementation.
+
+## PDF export
+PDF export is not directly supported in OSMD, though it is a feature in [our demo](https://opensheetmusicdisplay.github.io/demo/) (click the `Generate PDF` button).<br>
+The code for this is in the [demo index.js](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/427661341be7863d5b1d7df7ff370053d68f4920/demo/index.js#L842) (note this is a permalink to the version line of code at time of writing, there might be future updates).<br>
+The PDF libraries we use have [some issues](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues?q=pdf) like [transparency](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/1296), which is why we don't declare this an official feature with direct support.<br>
+We invite others to look for better PDF libraries, or to try to fix the current issues and submit a pull request.
+
