@@ -64,7 +64,7 @@ You can also try changing some of our engraving constants ([EngravingRules](http
 **Caution: Change EngravingRules at your own risk**, we can't test every variation of changes of these, and not all EngravingRules are meant to be changed (like `unit`).<br>
 Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
-## The Cursor
+# The Cursor
 
 You can also use the [Cursor](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/Cursor.ts) to select notes organically, as in the [webpack example project](https://github.com/opensheetmusicdisplay/webpack-usage-example):
 ```js
@@ -90,6 +90,21 @@ console.log("Stem direction of VoiceEntry under Cursor: " + StemDirectionType[cu
 console.log("base note of Voice Entry at second cursor position: " + baseNote.Pitch.ToString());
 ```
 https://github.com/opensheetmusicdisplay/webpack-usage-example/blob/master/index.ts
+
+## Highlight the current measure via a second cursor
+
+You can add any number of cursors, e.g. a second cursor with the measure type (highlights current measure):
+```js
+let cursorsOptions = [{type: 0, color: "#00ff00", alpha: 0.3, follow: true}, {type: 3, color: "#999999", alpha: 0.1, follow: false}];
+osmd.setOptions({cursorsOptions: cursorsOptions});
+osmd.enableOrDisableCursors(true);
+osmd.cursors[1].show();
+```
+<img width="390" alt="image" src="https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/assets/33069673/55dccfb1-f874-402d-b653-24d3504a8de4">
+
+Then if you want to highlight another measure, use cursor.next() or cursor.previous() until the cursor's current measure number is as desired (probably via `osmd.cursors[1].GNotesUnderCursor()[0].parentVoiceEntry.parentStaffEntry.parentMeasure`)
+
+---------------
 
 ## Drawing overlay lines over the score and getting a note's position
 ![image](https://user-images.githubusercontent.com/33069673/143486759-afc7c29b-e8c8-486d-b7a7-aef7885d3a60.png)
