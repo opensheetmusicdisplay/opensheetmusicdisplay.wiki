@@ -95,7 +95,7 @@ https://github.com/opensheetmusicdisplay/webpack-usage-example/blob/master/index
 
 You can add any number of cursors, e.g. a second cursor with the measure type (highlights current measure):
 ```js
-let cursorsOptions = [{type: 0, color: "#00ff00", alpha: 0.3, follow: true}, {type: 3, color: "#999999", alpha: 0.1, follow: false}];
+let cursorsOptions = [{type: 0, color: "#33e02f", alpha: 0.5, follow: true}, {type: 3, color: "#999999", alpha: 0.1, follow: false}];
 osmd.setOptions({cursorsOptions: cursorsOptions});
 osmd.enableOrDisableCursors(true);
 osmd.cursors[1].show();
