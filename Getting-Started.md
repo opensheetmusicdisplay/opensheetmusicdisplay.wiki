@@ -39,6 +39,7 @@ These usage examples for OSMD are available from [our Github organization page](
 * [webpack](https://github.com/opensheetmusicdisplay/webpack-usage-example)
 * [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
 * [Plain Javascript/HTML](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example)
+* [External: Vue example project](https://github.com/nicolas-cardona/vuejs2-opensheetmusicdisplay)
 
 <!--
 * [Browserify](https://github.com/opensheetmusicdisplay/browserify-usage-example):
