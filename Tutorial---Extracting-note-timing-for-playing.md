@@ -15,6 +15,7 @@ Now let's consider the following measure: `[1/4, 1/8, 1/8, 1/4, 1/4]`, OSMD time
 `[0, 0.25, 0.375, 0.5, 0.75] * 4 ] = [0, 1, 1.5, 2, 3]`
 
 Now let's write some code
+
 (Note that this assumes the BPM stays constant across the whole sheet)
 #### Code 1 - Inspect a sheet in the demo and paste the code
 ```
@@ -34,6 +35,7 @@ while(!iterator.EndReached){
                allNotes.push({
                   "note": note.halfTone+12, // see issue #224
                   "time": iterator.currentTimeStamp.RealValue * 4
+                  // note that `time` assumes that BPM is constant across the whole sheet
                })
             }
        }
@@ -71,6 +73,7 @@ while(!iterator.endReached){
                allNotes.push({
                   "note": note.halfTone+12, // see issue #224
                   "time": iterator.currentTimeStamp.realValue * 4 * 60/bpm
+                  // note that `time` assumes that BPM is constant across the whole sheet
                })
             }
        }
