@@ -51,7 +51,7 @@ while (!iterator.EndReached) {
 
 The good thing about this, it will always work, even if the time signature is something like `3/8` or `2/2`, because iterator timestamp is relative to `60bpm`. But what if the tempo of the sheet is higher?
 
-TempoInBPM gets the bpm for the current measure `i`. You just multiply the time we just calculated by `60/bpm`. Because if the tempo is twice as high, we want timestamps to be twice as short, and vice versa.
+TempoInBPM gets the bpm for the current measure. You just multiply the time we just calculated by `60/bpm`. Because if the tempo is twice as high, we want timestamps to be twice as short, and vice versa. (note again this assumes the bpm doesn't change across the whole sheet)
 
 Our new approach becomes:
 
