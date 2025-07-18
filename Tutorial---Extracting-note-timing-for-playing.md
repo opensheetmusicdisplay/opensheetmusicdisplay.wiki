@@ -19,29 +19,29 @@ Now let's write some code
 (Note that this assumes the BPM stays constant across the whole sheet)
 #### Code 1 - Inspect a sheet in the demo and paste the code
 ```
-var allNotes = []
-this.osmd.cursor.reset()
+var allNotes = [];
+this.osmd.cursor.reset();
 const iterator = this.osmd.cursor.Iterator;
 
-while(!iterator.EndReached){
+while (!iterator.EndReached) {
    const voices = iterator.CurrentVoiceEntries;
-   for(var i = 0; i < voices.length; i++){
+   for (let i = 0; i < voices.length; i++) {
       const v = voices[i];
       const notes = v.Notes;
-      for(var j = 0; j < notes.length; j++){
+      for (let j = 0; j < notes.length; j++) {
             const note = notes[j];
             // make sure our note is not silent
-            if(note != null && note.halfTone != 0 && !note.isRest()){
+            if (note != null && note.halfTone != 0 && !note.isRest()) {
                allNotes.push({
                     "note": note,
                     "halftone": note.halfTone+12, // see issue #224
                     "time": iterator.currentTimeStamp.realValue * 4
-                  // note that `time` assumes that BPM is constant across the whole sheet
-               })
+                    // note that `time` assumes that BPM is constant across the whole sheet
+               });
             }
        }
     }
-    iterator.moveToNext()
+    iterator.moveToNext();
 }
 ```
 
@@ -55,32 +55,32 @@ Well, until PR `#558` is merged, I am going to assume the function `bpm = getBPM
 
 Our new approach becomes:
 
-#### Code 2: Pseudo-code (because of the magic function)
+#### Code 2:
 ```
-var allNotes = []
-this.osmd.cursor.reset()
+var allNotes = [];
+this.osmd.cursor.reset();
 const iterator = this.osmd.cursor.iterator;
 
-while(!iterator.endReached){
+while (!iterator.endReached) {
    const voices = iterator.CurrentVoiceEntries;
-   for(var i = 0; i < voices.length; i++){
+   for (let i = 0; i < voices.length; i++) {
       const v = voices[i];
       const notes = v.notes;
-      const bpm = getBPMAtMeasure(iterator.CurrentMeasureIndex);
-      for(var j = 0; j < notes.length; j++){
+      const bpm = osmd.sheet.SourceMeasures[iterator.CurrentMeasureIndex].TempoInBPM;
+      for (let j = 0; j < notes.length; j++) {
             const note = notes[j];
             // make sure our note is not silent
-            if(note != null && note.halfTone != 0 && !note.isRest()){
+            if (note != null && note.halfTone != 0 && !note.isRest()) {
                allNotes.push({
                   "note": note,
                   "halftone": note.halfTone+12, // see issue #224
                   "time": iterator.currentTimeStamp.realValue * 4 * 60/bpm
                   // note that `time` assumes that BPM is constant across the whole sheet
-               })
+               });
             }
        }
     }
-    iterator.moveToNext()
+    iterator.moveToNext();
 }
 ```
 
