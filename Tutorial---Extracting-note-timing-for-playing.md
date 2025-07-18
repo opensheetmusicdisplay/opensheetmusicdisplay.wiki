@@ -36,7 +36,7 @@ while (!iterator.EndReached) {
                     "note": note,
                     "halftone": note.halfTone+12, // see issue #224
                     "time": iterator.currentTimeStamp.realValue * 4
-                    // note that `time` assumes that BPM is constant across the whole sheet
+                    // note that `time` assumes that BPM doesn't change across the whole sheet
                });
             }
        }
