@@ -33,8 +33,9 @@ while(!iterator.EndReached){
             // make sure our note is not silent
             if(note != null && note.halfTone != 0 && !note.isRest()){
                allNotes.push({
-                  "note": note.halfTone+12, // see issue #224
-                  "time": iterator.currentTimeStamp.RealValue * 4
+                    "note": note,
+                    "halftone": note.halfTone+12, // see issue #224
+                    "time": iterator.currentTimeStamp.realValue * 4
                   // note that `time` assumes that BPM is constant across the whole sheet
                })
             }
@@ -71,7 +72,8 @@ while(!iterator.endReached){
             // make sure our note is not silent
             if(note != null && note.halfTone != 0 && !note.isRest()){
                allNotes.push({
-                  "note": note.halfTone+12, // see issue #224
+                  "note": note,
+                  "halftone": note.halfTone+12, // see issue #224
                   "time": iterator.currentTimeStamp.realValue * 4 * 60/bpm
                   // note that `time` assumes that BPM is constant across the whole sheet
                })
