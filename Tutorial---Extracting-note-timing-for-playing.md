@@ -84,6 +84,79 @@ while (!iterator.endReached) {
 }
 ```
 
+Updated code for when BPM changes during the sheet (e.g. second metronome mark):
+```js
+let totalDuration = 0;
+const beatRealValue = 0.25;
+//const iterator = new opensheetmusicdisplay.MusicPartManagerIterator(osmd.Sheet);
+const iterator = osmd.cursor.Iterator.clone();
+while (!iterator.frontReached) {
+	iterator.moveToPrevious();
+}
+const maxSteps = 10e6; // safety maximum loop count to prevent infinite loops
+let loopSteps = 0;
+const allNotes = [];
+while (!iterator.EndReached) {
+	const measure = iterator.CurrentMeasure;
+	const tempoInBPM = measure.TempoInBPM;
+	const beatLengthInMs = 60000.0 / tempoInBPM;
+	for (const ve of iterator.CurrentVoiceEntries) {
+		for (const note of ve.Notes) {
+			allNotes.push({
+				note: note,
+				halftone: note.halfTone + 12,
+				time: note.Length.RealValue * 4 * 60 / iterator.CurrentBpm
+			});
+		}
+	}
+	totalDuration += measure.Duration.RealValue * beatLengthInMs / beatRealValue;
+	iterator.moveToNext();
+	loopSteps++;
+	if (loopSteps >= maxSteps) {
+		log.error("getSheetDuration: hit maximum loop limit");
+	}
+}
+console.log("total duration: " + totalDuration);
+console.dir(allNotes);
+```
+
+Or in Typescript:
+```ts
+    public getNoteDurations(): void {
+        let totalDuration: number = 0;
+        const beatRealValue: number = 0.25;
+        const iterator: MusicPartManagerIterator = new MusicPartManagerIterator(this.musicPartManager.MusicSheet);
+        const maxSteps: number = 10e6; // safety maximum loop count to prevent infinite loops
+        let loopSteps: number = 0;
+        const allNotes: any = [];
+        let measure: SourceMeasure;
+        let beatLengthInMs: number;
+        while (!iterator.EndReached) {
+            if (measure !== iterator.CurrentMeasure) {
+                measure = iterator.CurrentMeasure;
+                beatLengthInMs = 60000.0 / measure.TempoInBPM;
+                totalDuration += measure.Duration.RealValue * beatLengthInMs / beatRealValue;
+            }
+            for (const ve of iterator.CurrentVoiceEntries) {
+                for (const note of ve.Notes) {
+                    allNotes.push({
+                        note: note,
+                        halftone: note.halfTone+12,
+                        time: note.Length.RealValue * 4 * 60 / iterator.CurrentBpm
+                    });
+                }
+            }
+            iterator.moveToNext();
+            loopSteps++;
+            if (loopSteps >= maxSteps) {
+                log.error("getSheetDuration: hit maximum loop limit");
+            }
+        }
+        console.log("total duration: " + totalDuration);
+        console.dir(allNotes);
+    }
+```
+
 This concludes the tutorial for note timings.
 
 Here are some more useful snippets using the `GraphicalNote` class, for example to get the SVG element and manipulate it without re-rendering (e.g. changing color or deleting it):
