@@ -100,7 +100,7 @@ while (!iterator.EndReached) {
 	const measure = iterator.CurrentMeasure;
 	const tempoInBPM = measure.TempoInBPM;
 	const beatLengthInMs = 60000.0 / tempoInBPM;
-        const currentBpm = iterator.CurrentBpm ?? measure.TempoInBPM;
+	const currentBpm = iterator.CurrentBpm ?? measure.TempoInBPM;
 	for (const ve of iterator.CurrentVoiceEntries) {
 		for (const note of ve.Notes) {
 			allNotes.push({
