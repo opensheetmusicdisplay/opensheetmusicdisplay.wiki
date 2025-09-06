@@ -100,12 +100,13 @@ while (!iterator.EndReached) {
 	const measure = iterator.CurrentMeasure;
 	const tempoInBPM = measure.TempoInBPM;
 	const beatLengthInMs = 60000.0 / tempoInBPM;
+        const currentBpm = iterator.CurrentBpm ?? measure.TempoInBPM;
 	for (const ve of iterator.CurrentVoiceEntries) {
 		for (const note of ve.Notes) {
 			allNotes.push({
 				note: note,
 				halftone: note.halfTone + 12,
-				time: note.Length.RealValue * 4 * 60 / iterator.CurrentBpm
+				time: note.Length.RealValue * 4 * 60 / currentBpm
 			});
 		}
 	}
@@ -142,7 +143,7 @@ Or in Typescript:
                     allNotes.push({
                         note: note,
                         halftone: note.halfTone+12,
-                        time: note.Length.RealValue * 4 * 60 / iterator.CurrentBpm
+                        time: note.Length.RealValue * 4 * 60 / measure.TempoInBPM
                     });
                 }
             }
