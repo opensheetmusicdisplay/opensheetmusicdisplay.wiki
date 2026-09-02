@@ -12,24 +12,24 @@ These tests are also very fast now (typically <1 second), as byte-identical imag
 
 The procedure is explained in test/Util/visualRegression.mjs:
 ```sh
-# one line testing command (assuming you already have blessed images (run npm generate:blessed)):
-npm run test:visual:build
-
-# alternatively, run the steps one by one:
-
-# set your OSMD to the previous state to compare to, e.g. by checking out develop in a new folder
+# get blessed images:
+# set your OSMD to the previous state to compare to, e.g. by checking out develop
+git checkout develop
 # run npm install if you haven't yet done so (only needs to be done once per package.json change)
-
+npm install
 # need to run an actual build every time if using browserless version, npm start doesn't update this.
 npm run build
 # npm run build:webpack # skip linting
 npm run generate:blessed
 
 # then apply your changes (switch branch) and do this:
+# one line testing command (assuming you already have blessed images from develop from npm generate:blessed):
+npm run test:visual:build
+# this runs the 3 steps below: build, generate current, test:visual
+
+# alternatively to npm run test:visual:build, run the steps one by one:
 npm run build
 npm run generate:current
-
-# run visual regression tests
 npm run test:visual
 ```
 
