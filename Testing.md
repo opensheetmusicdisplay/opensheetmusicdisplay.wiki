@@ -1,5 +1,6 @@
-### Visual Regression Tests (Unix/Mac/WSL2 only for now)
-Visual Regression Tests allow you to quickly generate png images of all samples, and automatically detect visual changes when you made changes to OSMD. You can simply get a visual diff of your current generated images to the 'blessed' ones from a known good state. Now we don't have to manually detect changes in many samples anymore.
+### Visual Regression Tests (cross-platform and fast now)
+Visual Regression Tests allow you to quickly and automatically detect visual changes in OSMD output from code changes.<br>
+This works by generating pngs of our sample sheets and comparing between commits. You can simply get a visual diff of your current generated images to the 'blessed' ones from a known good state (commit). This skips manually checking OSMD renderings of all your samples.
 
 ![image](https://user-images.githubusercontent.com/33069673/74853278-ffec2d00-533d-11ea-9fdc-faf8dbd6aa2a.png)
 
@@ -7,7 +8,9 @@ Grey is what both images have in common (unchanged).
 Red is what the blessed image has and is missing in the current image.
 Black (with a red border) is what the current image has and didn't exist in the blessed image.
 
-The procedure is explained in visual_regression.sh: (Linux/Mac only for now)
+These tests are also very fast now (typically <1 second), as byte-identical images simply skip pixel by pixel verification.
+
+The procedure is explained in test/Util/visualRegression.mjs:
 ```sh
 # one line testing command (assuming you already have blessed images (run npm generate:blessed)):
 npm run test:visual:build
@@ -25,17 +28,10 @@ npm run generate:blessed
 # then apply your changes (switch branch) and do this:
 npm run build
 npm run generate:current
-# you can also use faster skyline calculation methods, though in rare cases the results may differ slightly:
-# npm run generate:blessed:webgl # needs optional gl package installed
-# generate:current:batch
 
 # run visual regression tests
 npm run test:visual
-# this can take 3+ minutes
-# Linux/Mac/WSL2 only for now
 ```
-
-*Note: the visual regression test script doesn't work on Windows without WSL, and not in WSL1, but it seems to work in WSL2. [I personally haven't upgraded from WSL1 to WSL2, because it broke rsync for me, so I use a virtual machine (VirtualBox) with Linux for regression tests - sschmidTU]*
 
 Now you'll get reports for visual differences in the console, and there will be diff and current/blessed images in the visual_regression/diff folder if there were changes above threshold.
 
@@ -50,12 +46,13 @@ ps: the code is adapted with few core changes from Vexflow, so thanks to them! T
 
 See [#676](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/676), where this wiki entry is adapted from, for more details and related code/commits.
 
-**Note**: if you run into difficulties with the npm task, it may be due to running with 'sh'. 
+*Note on old .sh script*: if you run into difficulties with the npm task, it may be due to running with 'sh'. 
 You might need to run in bash directly (from project root):
 ```
 chmod +x ./test/Util/visual_regression.sh
 ./test/Util/visual_regression.sh ./visual_regression
 ```
+
 ### Running our Test Suite (Karma)
 We have a test suite of about 150 tests using Karma, Mocha and Chai.
 You can find these in the test/ folder.
