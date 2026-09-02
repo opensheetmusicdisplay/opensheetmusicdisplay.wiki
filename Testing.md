@@ -22,7 +22,10 @@ npm run build
 # npm run build:webpack # skip linting
 npm run generate:blessed
 
-# then apply your changes (switch branch) and do this:
+# then apply your changes (switch branch):
+git checkout my-branch-with-code-changes
+# (replace my-branch-with-code-changes with your branch name)
+# run tests:
 # one line testing command (assuming you already have blessed images from develop from npm generate:blessed):
 npm run test:visual:build
 # this runs the 3 steps below: build, generate current, test:visual
