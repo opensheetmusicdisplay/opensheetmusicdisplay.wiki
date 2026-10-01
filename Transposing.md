@@ -44,7 +44,7 @@ osmd.render()
 
 The default `TransposeCalculator` chooses sharps or flats for each transposed note by the transposed key signature. Notes outside the key can then change their spelling: transposing from C major down a whole tone to Bb major turns the leading tones A# (to B) and D# (to E) into Ab and Db, because Bb major has flats.
 
-The `IntervalTransposeCalculator` (added in #1770, in the releases after OSMD 2.1.3) transposes by interval instead, like MuseScore's "Transpose chromatically" to a key or by an interval. Every note moves by the same number of letter names, which follows from the original and the transposed key signature (C major -> Bb major: one letter down). So A# becomes G#, D# becomes C#, and in F# major the leading tone is E# (the default calculator writes F with a natural sign). Chord symbols follow the same rule, e.g. Ebmaj7 -> Dbmaj7 and F#m7b5 -> Em7b5.
+The `IntervalTransposeCalculator` (added in #1770, released in OSMD 2.2.0+) transposes by interval instead, like MuseScore's "Transpose chromatically" to a key or by an interval. Every note moves by the same number of letter names, which follows from the original and the transposed key signature (C major -> Bb major: one letter down). So A# becomes G#, D# becomes C#, and in F# major the leading tone is E# (the default calculator writes F with a natural sign). Chord symbols follow the same rule, e.g. Ebmaj7 -> Dbmaj7 and F#m7b5 -> Em7b5.
 
 ```js
 osmd.TransposeCalculator = new opensheetmusicdisplay.IntervalTransposeCalculator();
