@@ -12,7 +12,8 @@ osmd.TransposeCalculator = new opensheetmusicdisplay.TransposeCalculator();
 
 osmd.Sheet.Transpose = transposeValue; // e.g. -2 for 2 semitones downwards
 
-// (if you've already rendered before:)
+// necessary after every change of Transpose after load(), also before the first render():
+//   otherwise, render() only transposes the key signatures, not the notes and chord symbols.
 osmd.updateGraphic();
 
 osmd.render();
@@ -34,9 +35,6 @@ osmd.Sheet.Instruments[0].Transpose = 2
 osmd.updateGraphic()
 osmd.render()
 ```
-
-Note that there is still an occasional problem when you transpose a second time after load and render to a new key like F# or B (+3 or -4 for Beethoven Geliebte),
-but that can be solved by cleanly loading a sample (again) and setting the Transpose before the first render. (see #1012)
 
 Also see #886, #769, #613, #886, #580, and #132, all obsolete (all issues about transposing!).
 
