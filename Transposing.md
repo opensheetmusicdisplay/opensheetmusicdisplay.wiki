@@ -44,7 +44,7 @@ osmd.render()
 
 The default `TransposeCalculator` chooses sharps or flats for each transposed note by the transposed key signature. Notes outside the key can then change their spelling: transposing from C major down a whole tone to Bb major turns the leading tones A# (to B) and D# (to E) into Ab and Db, because Bb major has flats.
 
-The `IntervalTransposeCalculator` (added in #1770, released in OSMD 2.2.0+) transposes by interval instead, like MuseScore's "Transpose chromatically" to a key or by an interval. Every note moves by the same number of letter names, which follows from the original and the transposed key signature (C major -> Bb major: one letter down). So A# becomes G#, D# becomes C#, and in F# major the leading tone is E# (the default calculator writes F with a natural sign). Chord symbols follow the same rule, e.g. Ebmaj7 -> Dbmaj7 and F#m7b5 -> Em7b5.
+The `IntervalTransposeCalculator` (added in #1770, released in OSMD 2.2.0+) transposes by interval instead, like MuseScore's "Transpose chromatically" to a key or by an interval. Every note moves by the same number of letter names, which follows from the original and the transposed key signature (C major -> Bb major: one letter down). So A# becomes G#, D# becomes C#, and in F# major the leading tone is E# (the default calculator of OSMD 2.2.0 writes F with a natural sign, later versions E# as well, see #1790). Chord symbols follow the same rule, e.g. Ebmaj7 -> Dbmaj7 and F#m7b5 -> Em7b5.
 
 ```js
 osmd.TransposeCalculator = new opensheetmusicdisplay.IntervalTransposeCalculator();
@@ -57,9 +57,25 @@ osmd.render();
 ```
 
 - The key signatures are the same as with the default calculator.
-- Spelling by interval can need double sharps or flats, e.g. Ab in C major becomes Bbb in Db major (+1), and remote chords can get roots like Fb or Cb, e.g. Ebmaj7 in D major becomes Fbmaj7 in Eb major.
+- Spelling by interval can need double sharps or flats, e.g. Ab in C major becomes Bbb in Db major (+1). See `AvoidDoubleAccidentals` below.
 - A note that would need more than a double sharp or flat, or that has a microtonal accidental, is transposed by the default calculator.
 - In the demo, check "Keep note spelling (transpose by interval)" next to the transpose input.
+
+### Chord symbols and double sharps/flats
+
+Two options of the `IntervalTransposeCalculator` (added in #1787, in OSMD versions after 2.2.0) avoid unusual spellings:
+
+- `SimpleChordSymbolSpelling` (default `true`): a chord symbol root or bass that the interval would spell with a double sharp or flat, or as Fb, Cb, E# or B#, is spelled like the default calculator does, as lead sheet readers expect. E.g. in D major transposed by +1 (Eb major), Ebmaj7, Ab7 and Bbm7/Db become Emaj7, A7 and Bm7/D, not Fbmaj7, Bbb7 and Cbm7/Ebb. The other chord symbols keep their interval spelling: Ab7 in D major transposed by +2 is Bb7 in E major, where the default calculator writes A#7. The notes aren't affected.
+- `AvoidDoubleAccidentals` (default `false`): a note that the interval would spell with a double sharp or flat is spelled like the default calculator does instead, e.g. Ab in C major transposed by +1 (Db major) becomes A, not Bbb, like MuseScore with "Use double sharps and flats" unchecked. Fb, Cb, E# and B# stay. If `SimpleChordSymbolSpelling` is off, chord symbols are spelled like the notes, so this option applies to them too.
+
+```js
+const calculator = new opensheetmusicdisplay.IntervalTransposeCalculator();
+calculator.SimpleChordSymbolSpelling = false; // chord symbols by interval, like the notes, e.g. Fbmaj7
+calculator.AvoidDoubleAccidentals = true; // A instead of Bbb, in notes and (with the line above) chord symbols
+osmd.TransposeCalculator = calculator;
+```
+
+After changing an option, call `osmd.updateGraphic()` and `osmd.render()` again, as after a change of `Transpose`.
 
 Also see #886, #769, #613, #580, and #132, all obsolete (all issues about transposing!).
 
