@@ -57,6 +57,8 @@ $ npm test
 ```
 This will run karma tests from the test/ folder. No test should fail.
 
+To see how your changes affect the rendering of all our test samples, run the visual regression tests, see [[Testing]].
+
 ## Run the local server
 To run your build on a local server (using webpack-dev-server), run:
 ```bash

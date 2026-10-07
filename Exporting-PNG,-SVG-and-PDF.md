@@ -11,6 +11,9 @@ usage:<br>
 example:<br>
 `node test/Util/generateImages_browserless.mjs ../../build ./test/data/ ./export png`
 
+The script renders with the build in `build/opensheetmusicdisplay.min.js`, so run `npm run build` after changing the code (it warns if the build is older than a file in src/).
+It also writes a `source_commit.txt` into the image directory, with the git branch and commit the images were generated from, see [[Testing]].
+
 Some more information might be found in [issue #670](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/670), especially historically on the implementation.
 
 ## PDF export

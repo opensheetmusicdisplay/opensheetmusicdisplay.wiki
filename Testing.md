@@ -8,8 +8,12 @@ Grey is what both images have in common (unchanged).
 Red is what the blessed image has and is missing in the current image.
 Black (with a red border) is what the current image has and didn't exist in the blessed image.
 
-These tests are also very fast now (typically <1 second), as byte-identical images simply skip pixel by pixel verification.
+These tests are also very fast now: generating the images of all samples takes about half a minute, and comparing them typically less than a second, as byte-identical images simply skip pixel by pixel verification.
 
+The images stay on your machine (the `visual_regression/` folder is ignored by git), and our continuous integration doesn't run these tests.
+So please run them before submitting a pull request that may change how sheets are rendered, and mention the result in the pull request (see [Results](#results)).
+
+#### Running the tests
 The procedure is explained in test/Util/visualRegression.mjs:
 ```sh
 # 1. get blessed images:
@@ -17,10 +21,10 @@ The procedure is explained in test/Util/visualRegression.mjs:
 git checkout develop
 # run npm install if you haven't yet done so (only needs to be done once per package.json change)
 npm install
-# need to run an actual build every time if using browserless version, npm start doesn't update this.
-npm run build
-# npm run build:webpack # skip linting
-npm run generate:blessed
+# the images are rendered with the build (build/opensheetmusicdisplay.min.js), so build every time before generating images.
+# npm start doesn't update the build.
+npm run build && npm run generate:blessed
+# (npm run build:webpack instead of npm run build skips linting)
 
 # 2. get current images and run tests:
 # apply your changes (switch branch):
@@ -31,38 +35,83 @@ npm run test:visual:build
 # this runs the 3 steps below: build, generate current, test:visual
 
 # alternatively to npm run test:visual:build, run the steps one by one:
-npm run build
-npm run generate:current
-npm run test:visual
+npm run build && npm run generate:current && npm run test:visual
 ```
+Chain the commands with `&&` (bash, cmd, PowerShell 7+) rather than `;`, so that a failed build (e.g. a lint error) stops before the images are generated with the previous build.<br>
+If the build is older than a file in src/, e.g. after switching branches or editing a file without building, the image generation warns you that the images may not show the checked out commit.
 
-Now you'll get reports for visual differences in the console, and there will be diff and current/blessed images in the visual_regression/diff folder if there were changes above threshold.
+#### Results
+The console output ends with the changed samples, and the states that were compared:
+```
+You have 1 changed sample(s):
+  test_chord_whole_rest_overlap.musicxml_1: 1930 px (0.3385%) region x111-1246 y188-281
 
-You can also run visual tests for single samples:
+Compared:
+  blessed: develop 52b16c29, generated 2026-10-07 14:03:12
+    fix(Lyrics): Start a lyric with line breaks on the line of its verse, with its further lines below, ...
+
+  current: my-branch-with-code-changes 1a2b3c4d + uncommitted changes in 2 file(s), generated 2026-10-07 14:10:40
+    fix(Rests): Move a whole rest away from the chord of another voice
+```
+For each changed image, you see how many pixels differ, their share of the image, and the region that changed.
+
+The visual_regression/diff folder then contains:
+* `diffs.txt`: what to look at: the compared states, the changed samples (biggest change first), and warnings, e.g. for an image that exists only in blessed or only in current.
+  Paste it into your pull request description, together with images of the important changes.
+* `results.txt`: every compared image with its number of differing pixels (0 = identical).
+* `warnings.txt`: the images that exist only in blessed or only in current, or that couldn't be compared.
+* for each changed image: the diff `<name>.png` (red highlights, as above), and `<name>_Blessed.png` and `<name>_Current.png`.
+  Flip between these two in an image viewer to see what moved.
+
+#### Which state is in which folder? (source_commit.txt)
+The image generation writes a `source_commit.txt` into the image folder, e.g. into visual_regression/blessed:
+```
+branch: develop
+commit: 52b16c293ca87542b480d72984cca38c6f96ad92
+subject: fix(Lyrics): Start a lyric with line breaks on the line of its verse, with its further lines below, ...
+uncommitted changes: none
+built: 2026-10-07 13:58:40
+generated: 2026-10-07 14:03:12
+arguments: ../../build ./test/data ./visual_regression/blessed png 0 0 all --osmdtesting
+```
+With uncommitted changes, it lists the changed files. If the build was older than a file in src/, it adds a `warning:` line, which the test results show as well.<br>
+So you can tell what a folder shows, even after generating images on several branches in a row, or switching the folders around.
+
+To make your current images the new blessed ones, e.g. to compare your next change against them, delete `visual_regression/blessed` and rename `visual_regression/current` to `blessed`.
+Rename the whole folder rather than copying only the PNGs, so that its source_commit.txt moves along.
+
+#### Single samples
+You can also run visual tests for single samples, or a few:
 ```sh
-node test/Util/generateImages_browserless.js ../../build ./test/data ./visual_regression/current 0 0 mySampleFileNameRegExPrefix.* # 0 0 width and height makes the page endless, not dividing it into multiple pages/files
-sh ./test/Util/visual_regression.sh ./visual_regression mySampleFileNamePrefix
-# note that javascript expects a RegEx, while the shell script accepts a prefix x that will match 'x*' in the shell. We may use RegExes for both later on.
+# render the samples whose file name matches a regular expression, with the test options of the npm scripts (--osmdtesting):
+node test/Util/generateImages_browserless.mjs ../../build ./test/data ./visual_regression/current png 0 0 "^Beethoven" --osmdtesting
+# (0 0 width and height makes the page endless, not dividing it into multiple pages/files)
+# compare only the images whose file name starts with a prefix:
+node test/Util/visualRegression.mjs ./visual_regression Beethoven
 ```
 
-ps: the code is adapted with few core changes from Vexflow, so thanks to them! The bigger challenge was generating pngs in the first place.
+#### Tips
+* Generate the blessed and the current images on the same machine: the fonts differ between Windows, macOS and Linux (and the installed fonts between machines), so text renders differently.
+* Generate with `--osmdtesting`, like the npm scripts: it applies the test options some samples need, e.g. a transposition or a range of measures to draw.
+* Every sample in test/data is rendered, so a new sample is included automatically (its images exist only in current, which is listed as a warning).
+* `node test/Util/visualRegression.mjs <folder>` compares `<folder>/blessed` with `<folder>/current`, e.g. for images generated in two git worktrees.
+  Optional environment variables: `CHANNEL_THRESHOLD` (the difference in a color channel that counts as a change, default 0 = any), `NPROC` (images decoded at once, default 8), `MAX_DIFF_IMAGES` (limits the image files written to the diff folder).
+* Automated workflows and AI agents: please use these scripts as well, rather than writing your own image comparison.
+  Then the results are comparable across pull requests, and known pitfalls are already handled, e.g. the per-sample test options, stale builds, and long paths and missing font fallbacks on Windows.
+
+The old bash script, test/Util/visual_regression.sh (`npm run test:visual:old`, needs ImageMagick, run it with bash rather than sh), is obsolete.
+It was adapted with few core changes from Vexflow, so thanks to them! The bigger challenge was generating pngs in the first place.
 
 See [#676](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/676), where this wiki entry is adapted from, for more details and related code/commits.
 
-*Note on old .sh script*: if you run into difficulties with the npm task, it may be due to running with 'sh'. 
-You might need to run in bash directly (from project root):
-```
-chmod +x ./test/Util/visual_regression.sh
-./test/Util/visual_regression.sh ./visual_regression
-```
-
 ### Running our Test Suite (Karma)
-We have a test suite of about 150 tests using Karma, Mocha and Chai.
+We have a test suite of over 400 tests using Karma, Mocha and Chai.
 You can find these in the test/ folder.
 * `npm test` executes all tests.
 
-If you get the error `No binary for ChromeHeadless browser on your platform.`, you need to install Chrome or Chromium, then set e.g. `export CHROME_BIN='/usr/bin/chromium'`.
-<br>*Note that if you're using Windows and OSMD is not on the C partition, npm test will currently probably fail due to bugs in karma-webpack 5.0.0. - try to move OSMD to the C partition, or use a Linux VM to run the tests.*
+`npm test` runs the tests in headless Firefox (see karma.conf.js), `npm run test:watch` in Chrome.
+If you get the error `No binary for FirefoxHeadless browser on your platform.`, you need to install Firefox, or set its path, e.g. `export FIREFOX_BIN='/usr/bin/firefox'`.
+(For Chrome or Chromium, used by `npm run test:watch`, set `CHROME_BIN` instead, e.g. `export CHROME_BIN='/usr/bin/chromium'`.)
 
 These tests check that all major parts of OSMD (still) do what they are supposed to do.<br>
 Ideally you should run these for every major code change before commiting.
@@ -88,3 +137,5 @@ You can also temporarily skip a test with `it.skip("test name")`, but that shoul
 1. Be sure that you have the right to publish the xml file (check for copyright).
 2. add the xml file to /test/data
 3. in /test/Common/FileIO/Xml_Test.ts add the filename to the xmlTestset: string[].
+
+All files in /test/data are also rendered by the visual regression tests, so a new sample is covered there automatically.
