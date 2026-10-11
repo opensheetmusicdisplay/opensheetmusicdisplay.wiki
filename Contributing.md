@@ -4,7 +4,7 @@ If you're considering to contribute, please first look at our [Issues](https://g
 
 Then, feel free to open a new Issue or a Pull Request with your changes.
 
-If your changes may affect how sheets are rendered, please run the [[visual regression tests|Testing]] against develop, and mention the result in your Pull Request, e.g. by pasting `visual_regression/diff/diffs.txt` (the compared commits and the changed samples), with images of the important changes. This helps us a lot to review it. Please also run the Karma tests (`npm test`), see [[Testing]].
+If your changes may affect how sheets are rendered, please run the [[visual regression tests|Testing]] against develop, and mention the result in your Pull Request, e.g. by pasting `visual_regression/diff/diffs.txt` (the compared commits and the changed samples), with images of the important changes, e.g. the crops from `visual_regression/diff/crops`. This helps us a lot to review it. Please also run the Karma tests (`npm test`), see [[Testing]].
 
 We often first merge a Pull Request to a feature branch, and try to only merge polished and well tested code to develop.
 

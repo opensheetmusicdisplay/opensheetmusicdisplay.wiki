@@ -57,11 +57,29 @@ For each changed image, you see how many pixels differ, their share of the image
 
 The visual_regression/diff folder then contains:
 * `diffs.txt`: what to look at: the compared states, the changed samples (biggest change first), and warnings, e.g. for an image that exists only in blessed or only in current.
-  Paste it into your pull request description, together with images of the important changes.
+  Paste it into your pull request description, together with crops of the important changes (see [Crops of the changed regions](#crops-of-the-changed-regions)).
 * `results.txt`: every compared image with its number of differing pixels (0 = identical).
 * `warnings.txt`: the images that exist only in blessed or only in current, or that couldn't be compared.
 * for each changed image: the diff `<name>.png` (red highlights, as above), and `<name>_Blessed.png` and `<name>_Current.png`.
   Flip between these two in an image viewer to see what moved.
+* `crops/`: crops of the changed regions, see below.
+
+#### Crops of the changed regions
+On a large score, a change is hard to find on the whole page.
+So `npm run test:visual` also crops each changed region of a changed image (up to 6 per image) into visual_regression/diff/crops:
+* `<name>_crop<n>.png`: the blessed and the current crop next to each other (or one above the other if they're wide), small ones enlarged 2x, with the changed area outlined in red, and labeled with the compared states from source_commit.txt.
+  Attach these to your pull request for the important changes.
+
+![a crop of a changed region: blessed and current next to each other](images/visual-regression-crop.png)
+
+* `<name>_crop<n>_Blessed.png` and `<name>_crop<n>_Current.png`: the same crop of each image alone, unscaled, below the same caption, in images of the same size.
+  Flip between them in an image viewer: everything stays in place except what changed, so your eye spots the change at once.
+
+![flipping between the blessed and the current crop](images/visual-regression-crop-flip.gif)
+
+Changed rows less than 60 px apart form one region.
+When the layout moves, e.g. a system gets taller, everything below the change differs, so a region taller than 400 px is cropped to its start.<br>
+`npm run test:visual:nocrops` compares without writing the crops, e.g. for a quicker check whether anything changed (the crops of 36 changed images took about 5 seconds).
 
 #### Which state is in which folder? (source_commit.txt)
 The image generation writes a `source_commit.txt` into the image folder, e.g. into visual_regression/blessed:
@@ -95,7 +113,8 @@ node test/Util/visualRegression.mjs ./visual_regression Beethoven
 * Generate with `--osmdtesting`, like the npm scripts: it applies the test options some samples need, e.g. a transposition or a range of measures to draw.
 * Every sample in test/data is rendered, so a new sample is included automatically (its images exist only in current, which is listed as a warning).
 * `node test/Util/visualRegression.mjs <folder>` compares `<folder>/blessed` with `<folder>/current`, e.g. for images generated in two git worktrees.
-  Optional environment variables: `CHANNEL_THRESHOLD` (the difference in a color channel that counts as a change, default 0 = any), `NPROC` (images decoded at once, default 8), `MAX_DIFF_IMAGES` (limits the image files written to the diff folder).
+  Optional environment variables: `CHANNEL_THRESHOLD` (the difference in a color channel that counts as a change, default 0 = any), `NPROC` (images decoded at once, default 8), `MAX_DIFF_IMAGES` (limits the image files written to the diff folder), `MAX_REGIONS` (crops per changed image, default 6).
+  Add `--nocrops` to compare without writing the crops.
 * Automated workflows and AI agents: please use these scripts as well, rather than writing your own image comparison.
   Then the results are comparable across pull requests, and known pitfalls are already handled, e.g. the per-sample test options, stale builds, and long paths and missing font fallbacks on Windows.
 
