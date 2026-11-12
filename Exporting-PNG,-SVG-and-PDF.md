@@ -13,6 +13,11 @@ example:<br>
 
 The script renders with the build in `build/opensheetmusicdisplay.min.js`, so run `npm run build` after changing the code (it warns if the build is older than a file in src/).
 It also writes a `source_commit.txt` into the image directory, with the git branch and commit the images were generated from, see [[Testing]].
+The package.json has commands for it, e.g. `npm run generatePNG` and `npm run generateSVG` (all samples in test/data into ./export).
+Very tall pages (over the canvas limit of 32767 px) are saved in further PNG images, e.g. `ActorPreludeSample.xml_1_tile2.png` (OSMD 2.3.0+).
+
+In the browser, the SVG backend's output is the `<svg>` element(s) in your container, e.g. `osmd.container.querySelector("svg").outerHTML`, one per page with a page format like A4.
+If you use incremental rendering (`renderNext()`), call `osmd.renderRemaining()` first, so that the export contains every system.
 
 Some more information might be found in [issue #670](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/670), especially historically on the implementation.
 

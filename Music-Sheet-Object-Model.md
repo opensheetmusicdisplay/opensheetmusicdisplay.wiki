@@ -34,7 +34,7 @@ There is also a VexFlowStaffEntry, which contains VexFlow-specific graphical inf
 
 Also worth mentioning is that the y=0 position in OSMD starts at the top staff line and increases by 1 per staffline downwards. So, the bottom staffline (an E in treble clef) is at y=4. This is because the screen space usually extends from top left to bottom right.
 
-In Vexflow, it's the opposite: y position increases upwards on the screen, so the top staffline has a higher y value than the staffline. Also, by default stafflines are 10 pixels apart, which is 1 unit in OSMD's coordinate system.
+In Vexflow, it's the opposite: y position increases upwards on the screen, so the top staffline has a higher y value than the bottom staffline. Also, by default stafflines are 10 pixels apart, which is 1 unit in OSMD's coordinate system.
 
 More to follow.
 <!-- TODO -->
