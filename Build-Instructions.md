@@ -2,7 +2,9 @@
 https://nodejs.org/en/download/
 
 npm is a package manager for javascript modules that is necessary to install OSMD and its necessary submodules (npm modules).
-<br>Node 14 is recommended.
+<br>Node 24 (the current LTS, also used by our CI) is recommended, see `.nvmrc` (with nvm: `nvm use`).
+The minimum is Node 22.22.2 or 24.15: the linting in `npm run build` (eslint-plugin-jsdoc) needs it, and `npm start` (webpack-dev-server) Node 22.15.
+Node 20 reached its end of life in April 2026.
 
 ## 2. Get source code and install modules
 ```bash
@@ -11,18 +13,16 @@ $ cd opensheetmusicdisplay
 $ npm install
 ```
 
-<details><summary>If you get errors on npm install on Mac or linux, try this:</summary>
+<details><summary>If you get errors on npm install about canvas:</summary>
 
-```bash
-$ CXX=gcc-10 npm i
-```
-See [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/1158#issuecomment-1083432299) for more info on the gl error (or [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/1158#issuecomment-1083404387) for the start of the discussion).<br>
-If this doesn't work, try downgrading node to 14 (install nvm -> `nvm use 14`), or python to 3.8.
+The image generation (`generateImages_browserless.mjs`, used by the [[visual regression tests|Testing]]) uses [node-canvas](https://github.com/Automattic/node-canvas), which downloads a prebuilt binary for common platforms and Node versions.
+If there is none for yours, npm builds it from source, which needs the libraries listed in [node-canvas' compiling instructions](https://github.com/Automattic/node-canvas#compiling).
+Using the recommended Node version (see above) usually avoids that.
 </details>
 
 
-`npm install` will install npm node modules without which you can't run `npm build`.<br>
-`npm install` will automatically run `npm build` after installing modules.<br>
+`npm install` will install npm node modules without which you can't run `npm run build`.<br>
+`npm install` will automatically run `npm run build` after installing modules (and set up the git hook that lints before a commit).<br>
 If there is no change in npm dependencies (see package.json), you won't have to run `npm install` again.
 
 If `npm install` returns an error code like `EINVAL`, you may have to run `npm cache clean --force` or even delete your node_modules folder and run `npm i` again. It's painful, because the node_modules folder can be 300MB big, but it always works (unless the package.json is faulty). This is an issue with npm.
@@ -31,7 +31,8 @@ If `npm install` returns an error code like `EINVAL`, you may have to run `npm c
 ```bash
 npm run build
 ```
-You will find a minified `opensheetmusicdisplay.min.js` in the `build/` folder.<br>
+You will find a minified `opensheetmusicdisplay.min.js` in the `build/` folder, and the TypeScript type definitions in `build/dist/src/`.<br>
+`npm run build` lints first (see [Linting](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Debugging#linting)); `npm run build:webpack` builds without linting.<br>
 You can now also run the local demo with `npm start`, see [[Debugging]]
 
 Note that npm will give some warnings (in yellow) about the size of the bundle, don't worry about it. There isn't much we can do there, as vexflow is the biggest part of OSMD's bundle.
@@ -55,12 +56,12 @@ Minified build plus source map will have a much smaller total filesize than a no
 ```bash
 $ npm test
 ```
-This will run karma tests from the test/ folder. No test should fail.
+This type-checks the code (tsc) and runs the tests from the test/ folder with Vitest, in headless Firefox (Firefox needs to be installed). No test should fail. See [[Testing]].
 
 To see how your changes affect the rendering of all our test samples, run the visual regression tests, see [[Testing]].
 
 ## Run the local server
-To run your build on a local server (using webpack-dev-server), run:
+To run the local demo with your code on a local server (webpack-dev-server, which compiles the code from src/ itself, independent of the build), run:
 ```bash
 $ npm start
 ```

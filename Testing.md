@@ -123,38 +123,41 @@ It was adapted with few core changes from Vexflow, so thanks to them! The bigger
 
 See [#676](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/676), where this wiki entry is adapted from, for more details and related code/commits.
 
-### Running our Test Suite (Karma)
-We have a test suite of over 400 tests using Karma, Mocha and Chai.
-You can find these in the test/ folder.
-* `npm test` executes all tests.
+### Running our Test Suite (Vitest)
+We have a test suite of over 850 tests in about 150 files, run with [Vitest](https://vitest.dev/) in a real browser (Vitest's browser mode, through Playwright), with Chai assertions (`expect(...).to.equal(...)`).
+You can find these in the test/ folder (`*_Test.ts`).
+* `npm test` type-checks the code (`tsc --noEmit`) and then runs all tests in headless Firefox, which takes less than half a minute.
+* `npm run test:watch` runs them in a visible browser window, and again when you change a file.
 
-`npm test` runs the tests in headless Firefox (see karma.conf.js), `npm run test:watch` in Chrome.
-If you get the error `No binary for FirefoxHeadless browser on your platform.`, you need to install Firefox, or set its path, e.g. `export FIREFOX_BIN='/usr/bin/firefox'`.
-(For Chrome or Chromium, used by `npm run test:watch`, set `CHROME_BIN` instead, e.g. `export CHROME_BIN='/usr/bin/chromium'`.)
+The tests use your installed Firefox, so Firefox needs to be installed (on Linux, the `firefox` on your PATH is used).
+To run them in Chrome too, set `TEST_BROWSERS`, e.g. `TEST_BROWSERS=firefox,chrome npm test` (bash) or `$env:TEST_BROWSERS="firefox,chrome"; npm test` (PowerShell); this uses your installed Google Chrome.
+On a machine with little free memory, `TEST_LOW_MEMORY=1` makes the browsers collect garbage more often.
 
 These tests check that all major parts of OSMD (still) do what they are supposed to do.<br>
-Ideally you should run these for every major code change before commiting.
+Ideally you should run these for every major code change before committing.
 
-Our continuous integration frameworks also run these for every commit (and PR) to the repository.
+Our continuous integration ([GitHub Actions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/actions), `.github/workflows/ci.yml`) runs `npm install` (which builds and lints) and `npm test` for every push and pull request.
+It runs the tests with `CI=true`, which shortens the names in src and VexFlow like the minified build does, so a test that relies on a class or function name fails there.
+Run `CI=true npm test` to reproduce that locally.
 
 If you add major functionality, it would be nice to also add tests for it.
 
-No test should fail. Except sometimes a timeout may be too short, we're looking to tune that.
+No test should fail, and no test should be skipped.
 
-### Running a single Mocha/Karma test (or suite)
+### Running a single test file, test or suite
 
-To run only a single specific test, open the test file, and replace `it.("myTest")` with `it.only("myTest")`.<br>
-Or use `describe.only` for a whole test suite.
+To run only some test files, add a part of their path: `npm test -- Cursor` runs the test files whose path contains `Cursor`, `npx vitest run test/MusicalScore/Graphical/GetNearestVoiceEntry_Test.ts` only that file (without the type check).
+To run only the tests whose name contains a text, use `-t`: `npx vitest run -t "TAB chord"`.
 
-Then run npm test.
-
-Of course, this change should later be undone and never committed.<br>
-You can also temporarily skip a test with `it.skip("test name")`, but that should ideally not be committed either.
+Or, open the test file, and replace `it("myTest", ...)` with `it.only("myTest", ...)`, or use `describe.only` for a whole test suite.
+This change should later be undone and never committed.<br>
+You can also temporarily skip a test with `it.skip("test name")`, but that should not be committed either.
 
 ### Adding XML files to the existing test set (not for .mxl).
 
 1. Be sure that you have the right to publish the xml file (check for copyright).
 2. add the xml file to /test/data
-3. in /test/Common/FileIO/Xml_Test.ts add the filename to the xmlTestset: string[].
+3. Optionally, in /test/Common/FileIO/Xml_Test.ts add the filename to the xmlTestset: string[], a test that checks that the file loads.
+   A test of your own that loads the file (e.g. to check what you fixed) is better, and covers that as well.
 
 All files in /test/data are also rendered by the visual regression tests, so a new sample is covered there automatically.
