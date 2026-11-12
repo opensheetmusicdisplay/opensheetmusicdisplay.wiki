@@ -20,8 +20,8 @@ Now let's write some code
 #### Code 1 - Inspect a sheet in the demo and paste the code
 ```
 var allNotes = [];
-this.osmd.cursor.reset();
-const iterator = this.osmd.cursor.Iterator;
+osmd.cursor.reset();
+const iterator = osmd.cursor.Iterator;
 
 while (!iterator.EndReached) {
    const voices = iterator.CurrentVoiceEntries;
@@ -58,14 +58,14 @@ Our new approach becomes:
 #### Code 2:
 ```
 var allNotes = [];
-this.osmd.cursor.reset();
-const iterator = this.osmd.cursor.iterator;
+osmd.cursor.reset();
+const iterator = osmd.cursor.Iterator;
 
-while (!iterator.endReached) {
+while (!iterator.EndReached) {
    const voices = iterator.CurrentVoiceEntries;
    for (let i = 0; i < voices.length; i++) {
       const v = voices[i];
-      const notes = v.notes;
+      const notes = v.Notes;
       const bpm = osmd.sheet.SourceMeasures[iterator.CurrentMeasureIndex].TempoInBPM;
       for (let j = 0; j < notes.length; j++) {
             const note = notes[j];
@@ -84,88 +84,83 @@ while (!iterator.endReached) {
 }
 ```
 
-Updated code for when BPM changes during the sheet (e.g. second metronome mark):
+#### Code 3 - tempo changes and repeats
+When the tempo changes during the sheet (e.g. a second metronome mark), the time between two cursor positions depends on the tempo in between. So we add up the time from one position to the next, with the tempo of the previous position.
+`CurrentEnrolledTimestamp` counts the repeats too (a repeated measure gets a later timestamp each time), so the times follow the playback order. `CurrentBpm` is the tempo at the current position.
+
 ```js
-let totalDuration = 0;
-const beatRealValue = 0.25;
-//const iterator = new opensheetmusicdisplay.MusicPartManagerIterator(osmd.Sheet);
-const iterator = osmd.cursor.Iterator.clone();
-while (!iterator.frontReached) {
-	iterator.moveToPrevious();
-}
-const maxSteps = 10e6; // safety maximum loop count to prevent infinite loops
-let loopSteps = 0;
+const iterator = new opensheetmusicdisplay.MusicPartManagerIterator(osmd.Sheet); // starts at the beginning
 const allNotes = [];
+let time = 0; // in seconds, of the current position
+let lastTimestamp = 0; // in whole notes, of the previous position
+let bpm = undefined; // of the previous position
 while (!iterator.EndReached) {
-	const measure = iterator.CurrentMeasure;
-	const tempoInBPM = measure.TempoInBPM;
-	const beatLengthInMs = 60000.0 / tempoInBPM;
-	const currentBpm = iterator.CurrentBpm ?? measure.TempoInBPM;
-	for (const ve of iterator.CurrentVoiceEntries) {
-		for (const note of ve.Notes) {
-			allNotes.push({
-				note: note,
-				halftone: note.halfTone + 12,
-				time: note.Length.RealValue * 4 * 60 / currentBpm
-			});
-		}
-	}
-	totalDuration += measure.Duration.RealValue * beatLengthInMs / beatRealValue;
-	iterator.moveToNext();
-	loopSteps++;
-	if (loopSteps >= maxSteps) {
-		log.error("getSheetDuration: hit maximum loop limit");
-	}
+    const timestamp = iterator.CurrentEnrolledTimestamp.RealValue;
+    if (bpm !== undefined) {
+        time += (timestamp - lastTimestamp) * 4 * 60 / bpm; // a quarter note (0.25) lasts 60 / bpm seconds
+    }
+    lastTimestamp = timestamp;
+    bpm = iterator.CurrentBpm || iterator.CurrentMeasure.TempoInBPM;
+    for (const voiceEntry of iterator.CurrentVoiceEntries) {
+        for (const note of voiceEntry.Notes) {
+            if (!note.isRest()) {
+                allNotes.push({
+                    note: note,
+                    halftone: note.halfTone + 12, // see issue #224
+                    time: time, // start, in seconds
+                    duration: note.Length.RealValue * 4 * 60 / bpm, // in seconds
+                });
+            }
+        }
+    }
+    iterator.moveToNext();
 }
+const totalDuration = Math.max(0, ...allNotes.map(n => n.time + n.duration)); // in seconds
 console.log("total duration: " + totalDuration);
 console.dir(allNotes);
 ```
 
+E.g. for 4 quarter notes at 60 bpm, then a repeated measure of 4 quarter notes at 120 bpm, then 2 quarter notes at 60 bpm, the times are 0, 1, 2, 3, then 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, then 8 and 9 seconds.
+(A previous version of this code wrote each note's duration into `time`, not its start.)
+
 Or in Typescript:
 ```ts
-    public getNoteDurations(): void {
-        let totalDuration: number = 0;
-        const beatRealValue: number = 0.25;
-        const iterator: MusicPartManagerIterator = new MusicPartManagerIterator(this.musicPartManager.MusicSheet);
-        const maxSteps: number = 10e6; // safety maximum loop count to prevent infinite loops
-        let loopSteps: number = 0;
-        const allNotes: any = [];
-        let measure: SourceMeasure;
-        let beatLengthInMs: number;
-        while (!iterator.EndReached) {
-            if (measure !== iterator.CurrentMeasure) {
-                measure = iterator.CurrentMeasure;
-                beatLengthInMs = 60000.0 / measure.TempoInBPM;
-                totalDuration += measure.Duration.RealValue * beatLengthInMs / beatRealValue;
-            }
-            for (const ve of iterator.CurrentVoiceEntries) {
-                for (const note of ve.Notes) {
-                    allNotes.push({
-                        note: note,
-                        halftone: note.halfTone+12,
-                        time: note.Length.RealValue * 4 * 60 / measure.TempoInBPM
-                    });
+import { MusicPartManagerIterator, Note, OpenSheetMusicDisplay } from "opensheetmusicdisplay";
+
+function getNoteTimes(osmd: OpenSheetMusicDisplay): { note: Note, time: number, duration: number }[] {
+    const iterator: MusicPartManagerIterator = new MusicPartManagerIterator(osmd.Sheet);
+    const allNotes: { note: Note, time: number, duration: number }[] = [];
+    let time: number = 0;
+    let lastTimestamp: number = 0;
+    let bpm: number | undefined;
+    while (!iterator.EndReached) {
+        const timestamp: number = iterator.CurrentEnrolledTimestamp.RealValue;
+        if (bpm !== undefined) {
+            time += (timestamp - lastTimestamp) * 4 * 60 / bpm;
+        }
+        lastTimestamp = timestamp;
+        bpm = iterator.CurrentBpm || iterator.CurrentMeasure.TempoInBPM;
+        for (const voiceEntry of iterator.CurrentVoiceEntries) {
+            for (const note of voiceEntry.Notes) {
+                if (!note.isRest()) {
+                    allNotes.push({ note: note, time: time, duration: note.Length.RealValue * 4 * 60 / bpm });
                 }
             }
-            iterator.moveToNext();
-            loopSteps++;
-            if (loopSteps >= maxSteps) {
-                log.error("getSheetDuration: hit maximum loop limit");
-            }
         }
-        console.log("total duration: " + totalDuration);
-        console.dir(allNotes);
+        iterator.moveToNext();
     }
+    return allNotes;
+}
 ```
 
 This concludes the tutorial for note timings.
 
 Here are some more useful snippets using the `GraphicalNote` class, for example to get the SVG element and manipulate it without re-rendering (e.g. changing color or deleting it):
-`const currentTopNote = osmd.cursor.Iterator.currentVoiceEntries[0].notes[0];`
+`const currentTopNote = osmd.cursor.Iterator.CurrentVoiceEntries[0].Notes[0];`
 To get a GraphicalNote from Note:
 ```
-const gNote = osmd.rules.GNote(currentTopNote);
-gnote.getSVGGElement();
+const gNote = osmd.EngravingRules.GNote(currentTopNote);
+gNote.getSVGGElement();
 ```
 Get graphical notes directly from the cursor:
 `osmd.cursor.GNotesUnderCursor()[0].getSVGGElement()`
