@@ -2,7 +2,7 @@ A good way to try out and understand OSMD by experiment is exploring our demo.
 
 We have a [Public Demo](https://opensheetmusicdisplay.github.io/demo/) using the version of our last release, or you can run the local demo, see [[Debugging]] for instructions.
 
-You can either select a sheet from our samples in the top left, or load your own sheet (musicxml or mxl) simply by dragging and dropping it onto the page.
+You can either select a sheet from our samples in the top left, or load your own sheet (musicxml or mxl) simply by dragging and dropping it onto the page, or with the "Open file..." button.
 
 Here's an example of exploring and manipulating a sheet in the demo:
 ![image](https://user-images.githubusercontent.com/33069673/54915465-79458a80-4ef7-11e9-8e3a-aa2d7e462f6a.png)
@@ -58,6 +58,39 @@ osmd.cursor.GNotesUnderCursor()[0].getSVGGElement().children[0].children[1].chil
 ```
 
 If using cursor notes: You need the GraphicalNote here, not the Note from `osmd.cursor.NotesUnderCursor()`. So either use `osmd.cursor.GNotesUnderCursor()`, or get the GraphicalNote from Note via `osmd.EngravingRules.GNote(note)`.
+
+`graphicalNote.setColor("#FF0000")` colors a note in the SVG this way too, by default with its stem, beams and so on (see ColoringOptions), and `graphicalNote.setVisible(false)` hides it (see VisibilityOptions; `isVisible()` tells whether it's visible, OSMD 2.3.0+).
+A new `render()` draws the notes in their colors and visibility from the score again.
+
+## Styling with CSS
+
+The SVG elements have classes naming what they show, so you can style them with CSS, without re-rendering:
+VexFlow's classes like `vf-stavenote`, `vf-stave` (a measure's staff lines), `vf-stavebarline`, `vf-beam`, `vf-tuplet`, `vf-ornament`, and OSMD's classes for texts and lines like `osmd-title`, `osmd-subtitle`, `osmd-composer`, `osmd-lyrics`, `osmd-chord-symbol`, `osmd-measure-number`, `osmd-slur`, `osmd-wedge` (most of these since OSMD 2.3.0, see the [changelog](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/CHANGELOG.md)).
+```css
+.osmd-lyrics text { fill: blue; }
+.vf-stave path { stroke: #AAAAAA; } /* grey staff lines */
+.osmd-title text { font-style: italic; }
+```
+`graphicalMeasure.getSVGGElement()` (2.3.0+) gives the SVG group of one staff's measure, e.g. to reach its staff lines or clef.
+
+## Reacting to clicks: the note at a position
+
+To find the note a user clicked on, convert the click position into OSMD units, and ask the GraphicSheet for the nearest note:
+```js
+osmd.container.addEventListener("click", (event) => {
+    const sheet = osmd.GraphicSheet;
+    const svgPoint = sheet.domToSvg(new opensheetmusicdisplay.PointF2D(event.clientX, event.clientY));
+    const osmdPoint = sheet.svgToOsmd(svgPoint); // OSMD units, see below: independent of the zoom
+    const graphicalNote = sheet.GetNearestNote(osmdPoint, undefined);
+    if (graphicalNote) {
+        console.log(graphicalNote.sourceNote.Pitch?.ToString(), graphicalNote.parentVoiceEntry.parentStaffEntry.parentMeasure.MeasureNumber);
+        graphicalNote.setColor("#FF0000");
+    }
+});
+```
+This works for the endless page (the default page format), and with any zoom.
+There are also `GetNearestVoiceEntry()`, `GetNearestStaffEntry()`, `GetNearestObject()` and `GetClickableLabel()` (e.g. a lyric or the title).
+With a page format like A4, each page is its own SVG with its own coordinates: `domToSvg()` converts with the first page's SVG, and since OSMD 2.2.0, the methods above take the page to search (`osmd.GraphicSheet.MusicPages[i]`) as their last parameter.
 
 ## Other Options
 
@@ -178,6 +211,17 @@ see https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/981#is
 <img src="https://user-images.githubusercontent.com/33069673/109879198-93f11400-7c75-11eb-886b-3ae89c643998.png" height="400">
 
 (note that `instruments[2]` means index 2, which is the 3rd instrument from above)
+
+## Hiding voices and showing hidden notes
+
+Since OSMD 2.3.0, you can also hide single voices, e.g. the alto of a choir part:
+```js
+osmd.Sheet.Instruments[0].Voices[1].Visible = false;
+osmd.render(); // no updateGraphic() needed
+```
+By default, the other voices are then laid out as if the hidden voice weren't there (stems by pitch, spacing by their own notes), and its lyrics are drawn under the visible notes that start at the same time (e.g. a hymn's lyrics, given with the soprano, under the alto). With `osmd.EngravingRules.HiddenVoicesKeepLayout = true` (then call `osmd.updateGraphic()` before `render()`), the layout of the full score stays, e.g. for an exercise where a voice is filled in.
+
+Notes hidden in the MusicXML (`print-object="no"`) can be drawn, in light gray, with the option `drawHiddenNotes: true` (and `hiddenNotesColor`, OSMD 2.3.0+), e.g. to see what a voice hidden for playback plays. Set it before `load()`, or call `osmd.updateGraphic()` after changing it.
 
 ## Positioning Measures in OSMD/Vexflow
 Every graphical object has a member PositionAndShape, of the class BoundingBox, which in turn has a relativePosition and absolutePosition.<br>
