@@ -6,7 +6,7 @@ To get to know what OSMD can do, try [[Exploring the Demo]]!
 
 This is a simplification of our [Plain Javascript usage example](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example) index.html:
 ```html
-<div id="osmdContainer"/>
+<div id="osmdContainer"></div>
 <script src="opensheetmusicdisplay.min.js"></script>
 <script>
   var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay("osmdContainer");
@@ -16,7 +16,7 @@ This is a simplification of our [Plain Javascript usage example](https://github.
     // drawingParameters: "compacttight" // don't display title, composer etc., smaller margins
   });
   osmd
-    .load("http://downloads2.makemusic.com/musicxml/MozaVeilSample.xml")
+    .load("https://opensheetmusicdisplay.github.io/demo/MuzioClementi_SonatinaOpus36No1_Part1.xml")
     .then(
       function() {
         osmd.render();
@@ -25,9 +25,12 @@ This is a simplification of our [Plain Javascript usage example](https://github.
 </script>
 ```
 
-(Get the latest OSMD release min.js [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases))
+(Get the latest OSMD release min.js [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases), or use `https://unpkg.com/opensheetmusicdisplay@2.3.0/build/opensheetmusicdisplay.min.js` as the script's `src` for a quick try.)
 
-For more details, see below, especially the [Plain Javascript section](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started/_edit#plain-javascript) and [usage example project](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example).
+The sample is loaded from our demo on GitHub Pages, which allows other sites to load it (CORS, see [Plain Javascript](#plain-javascript)).
+To load a file from another server, that server has to allow it too.
+
+For more details, see below, especially the [Plain Javascript section](#plain-javascript) and [usage example project](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example).
 
 For further options, see [IOSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
@@ -37,7 +40,7 @@ How to include OSMD in your software depends on which dynamic module loader you 
 
 These usage examples for OSMD are available from [our Github organization page](https://github.com/opensheetmusicdisplay):
 * [webpack](https://github.com/opensheetmusicdisplay/webpack-usage-example)
-* [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example)
+* [SystemJS](https://github.com/opensheetmusicdisplay/systemjs-usage-example) (from 2018, not updated since)
 * [Plain Javascript/HTML](https://github.com/opensheetmusicdisplay/RawJavascript-usage-example)
 * [External: Vue example project](https://github.com/nicolas-cardona/vuejs2-opensheetmusicdisplay) ([see this issue](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/554#issuecomment-1856337405))
 
@@ -48,9 +51,26 @@ Removed for now. There's no code in that project.
 
 Also, there's a [React Component (WIP)](https://github.com/opensheetmusicdisplay/react-opensheetmusicdisplay) and an [Angular OSMD-Component (3rd party)](https://gitlab.com/tomasjmonteiro/angular-utils#readme)
 
-We offer an [npm package](https://www.npmjs.com/package/opensheetmusicdisplay) containing the build.
+We offer an [npm package](https://www.npmjs.com/package/opensheetmusicdisplay) containing the build and its TypeScript type definitions.
 
 You can also import OSMD more simply with plain html and javascript, see the [Plain Javascript section](#plain-javascript).
+
+### npm and TypeScript
+```bash
+npm install opensheetmusicdisplay
+```
+```typescript
+import { OpenSheetMusicDisplay } from "opensheetmusicdisplay";
+
+const osmd: OpenSheetMusicDisplay = new OpenSheetMusicDisplay(document.getElementById("osmdContainer"), {
+  backend: "svg",
+  drawTitle: true,
+});
+await osmd.load(urlOrXmlString);
+osmd.render();
+```
+All public classes are exported from the package's entry point, e.g. `Cursor`, `GraphicalNote`, `TransposeCalculator`, `IntervalTransposeCalculator` and `BrailleConverter`.
+The [webpack usage example](https://github.com/opensheetmusicdisplay/webpack-usage-example) is a complete project like this.
 
 ### Mobile and server-side
 
@@ -58,7 +78,7 @@ You can also import OSMD more simply with plain html and javascript, see the [Pl
 You could use a WebView and load OSMD on a page, as in the plain javascript example.
 
 You can also use a node script to **generate PNGs and SVGs browserless** (e.g. server-side),<br>
-see [#670](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/670#issuecomment-760427003) and [generateImages_browserless.js](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/test/Util/generateImages_browserless.js), and its usage in [package.json (generate commands)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/package.json).
+see [[Exporting PNG, SVG and PDF]], [generateImages_browserless.mjs](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/test/Util/generateImages_browserless.mjs), and its usage in [package.json (generate commands)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/package.json).
 
 ### Plain Javascript
 First, you need the .js binary. Either download it from our [Github Releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases)
@@ -69,14 +89,15 @@ or [build it](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wik
 <script src="opensheetmusicdisplay.min.js"></script>
 ```
 
-This exposes the `OpenSheetMusicDisplay` object to the `window` scope.
+This exposes the `opensheetmusicdisplay` object (with `opensheetmusicdisplay.OpenSheetMusicDisplay` and the other classes) to the `window` scope.
 
 Alternatively, to import OSMD from a hosting server, you can use something like this:
 ```html
-<script src="https://unpkg.com/opensheetmusicdisplay@0.8.3/build/opensheetmusicdisplay.min.js">
+<script src="https://unpkg.com/opensheetmusicdisplay@2.3.0/build/opensheetmusicdisplay.min.js"></script>
 ```
+(replace 2.3.0 with the [latest release](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases))<br>
 This is useful for testing in a live sandbox environment, e.g. jsfiddle.
-But be aware that this .min.js is about 1MB in size, taking some load time and bandwidth for every use.
+But be aware that this .min.js is about 1.5 MB in size (about 370 KB gzipped), taking some load time and bandwidth for every use.
 
 
 To start displaying MusicXML documents, just pass the ID of a `div` element from your HTML to the constructor :
@@ -89,7 +110,7 @@ var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay("div-container", {
 });
 ```
 
-(for information about options, see the section [Constructor options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started#constructor-options) below)
+(for information about options, see the section [OSMD Options](#osmd-options) below)
 
 This is equivalent to:
 ```javascript
@@ -121,11 +142,26 @@ loadPromise.then(function(){
 });
 ```
 
-For transposing, look at how our demo uses the TransposeCalculator:
-https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/demo/index.js
+For transposing, see [[Transposing]]. The `TransposeCalculator` and `IntervalTransposeCalculator` are part of the build (`opensheetmusicdisplay.TransposeCalculator`), no plugin file is needed.
 
-If you have trouble importing TransposeCalculator, try importing it from our plugin build:
-[transpose-osmd-plugin.min.js.zip](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/files/7588589/transpose-osmd-plugin.min.js.zip)
+### Large scores: incremental rendering
+`render()` lays out and draws the whole score before anything is shown. For a long score, `renderNext()` (OSMD 2.0.0+) draws it batch by batch, about 8 measures, ending on a whole system, so the first systems appear quickly:
+```javascript
+osmd.load(url).then(function() {
+  // draws the first batch now, and the next ones when the user scrolls near the end of what is drawn:
+  osmd.enableIncrementalRenderingOnScroll(); // or e.g. { measures: 16, scrollElement: myScrollingDiv }
+});
+
+// or drive it yourself:
+const result = osmd.renderNext({ measures: 8 }); // or { systems: 2 }. result.done, result.renderedMeasures, result.totalMeasures
+// before exporting or printing, draw the rest at once:
+osmd.renderRemaining();
+```
+It works for the endless page (the default `pageFormat`) and for `renderSingleHorizontalStaffline`.
+Like `render()`, a session lays the score out at the container's width when it starts.
+With `autoResize` (on by default), a window resize calls `render()`, which draws the whole score.
+To stay incremental after a resize, set `autoResize: false` and start a new session yourself: `osmd.resetIncrementalRendering()`, then `renderNext()` or `enableIncrementalRenderingOnScroll()`.
+See the JSDoc of `renderNext()` in [OpenSheetMusicDisplay.ts](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OpenSheetMusicDisplay.ts), and the incremental rendering checkbox in the local demo.
 
 ## OSMD Options
 
@@ -143,7 +179,7 @@ var osmd = new OpenSheetMusicDisplay(div, {
 ```
 will set up OSMD in [compact mode (see setForCompactMode)](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/DrawingParameters.ts) so it uses less space,<br>
 not displaying the title header and instrument names.<br>
-(there's also `drawingParameters: "compacttight" now, which reduces margins etc.)
+(`drawingParameters: "compact"` does the same with the default margins, `"compacttight"` also reduces margins etc.)
 
 For other options, check the IOSMDOptions interface in [OSMDOptions.ts](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
@@ -153,7 +189,7 @@ You can alternatively simply use the default options with:<br>
 You can also set almost all options during runtime with `osmd.setOptions(optionsObject)`, except for the render backend.<br>
 Though for many options, to take effect, you'll have to call `osmd.render()` again afterwards.
 
-For the first argument and how to use the OSMD object, see the [Plain Javascript section](#Plain-Javascript).
+For the first argument and how to use the OSMD object, see the [Plain Javascript section](#plain-javascript).
 
 For more detailed but sometimes experimental options, you can try to modify some [EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/MusicalScore/Graphical/EngravingRules.ts):
 ```js
@@ -165,9 +201,9 @@ However, we can not support arbitrary modification of EngravingRules, because th
 OSMD supports automatically adapting the music sheet to the full page (or container size), when the browser is resized.<br>
 This is enabled by default, but can be deactivated by an [IOSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OSMDOptions.ts) parameter:
 ```javascript
-var osmd = new OSMD(container, {autoResize: false});
+var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay(container, {autoResize: false});
 ```
-If enabled, OSMD attaches a handler to the `window.onresize` event, calling `osmd.render` whenever the size of the window changes.
+If enabled, OSMD listens to the window's `resize` event, calling `osmd.render()` when the size of the window changes.
 
 ### Part/Instrument selection
 
