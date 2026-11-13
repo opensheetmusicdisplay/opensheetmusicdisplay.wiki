@@ -159,8 +159,9 @@ osmd.renderRemaining();
 ```
 It works for the endless page (the default `pageFormat`) and for `renderSingleHorizontalStaffline`.
 Like `render()`, a session lays the score out at the container's width when it starts.
-With `autoResize` (on by default), a window resize calls `render()`, which draws the whole score.
+With `autoResize` (on by default), a change of the container's width calls `render()`, which draws the whole score.
 To stay incremental after a resize, set `autoResize: false` and start a new session yourself: `osmd.resetIncrementalRendering()`, then `renderNext()` or `enableIncrementalRenderingOnScroll()`.
+In a container without a width (e.g. a hidden one), no session starts: `renderNext()` logs a warning and returns `done: true` with 0 measures (versions after 2.3.1).
 See the JSDoc of `renderNext()` in [OpenSheetMusicDisplay.ts](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OpenSheetMusicDisplay.ts), and the incremental rendering checkbox in the local demo.
 
 ## OSMD Options
@@ -198,12 +199,54 @@ osmd.EngravingRules.StaffLineColor = "#AABBAA"; // grey instead of black
 However, we can not support arbitrary modification of EngravingRules, because there are too many, and many of them are not supposed to be modified. For fully supported options, it's better to stick to OSMDOptions (though e.g. colors or StaffLineWidth should be safe to change).
 
 ### Automatic resize
-OSMD supports automatically adapting the music sheet to the full page (or container size), when the browser is resized.<br>
+OSMD renders the music sheet again when the width of its container changes, so that it always fits the container.<br>
 This is enabled by default, but can be deactivated by an [IOSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OSMDOptions.ts) parameter:
 ```javascript
 var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay(container, {autoResize: false});
 ```
-If enabled, OSMD listens to the window's `resize` event, calling `osmd.render()` when the size of the window changes.
+With `autoResize: false`, the score is only rendered when you call `osmd.render()`, e.g. from your own resize handling.
+
+What "the width changes" means depends on the version:
+* Up to OSMD 2.3.1, OSMD listens to the window's `resize` event and calls `osmd.render()` after each resize. A container that changes its width without a window resize (a sidebar that opens, a split pane, a tab that is shown) is not rendered again: call `osmd.render()` yourself then.
+* In versions after 2.3.1, OSMD observes the container itself (with a [ResizeObserver](https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver); in a browser without it, the window's `resize` event as before). It renders again 200 ms after the container's width last changed, whatever the cause: the window, a sidebar, a split pane, a flexbox. A change of the height alone does nothing.
+
+Good to know (versions after 2.3.1):
+* **Hidden containers:** a `render()` while the container has no width (`display: none`, a tab that isn't shown, an element that isn't in the document) is skipped with a console warning, instead of laying out one measure per system. With `autoResize`, the score is rendered once the container gets a width; without it, call `render()` again when it's visible.
+* **Flexbox:** a flex item doesn't get narrower than its content by default, and the rendered SVG has a fixed width, so a container that is a flex item grows but doesn't shrink (see [issue 331](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/331)). Give the container `flex: 1 1 0; min-width: 0;` (or another width that doesn't depend on its content).
+* **The page's scrollbar:** where scrollbars take space, a score taller than the window makes the scrollbar appear after the first render, which narrows the container. This doesn't render again, so the first rendering is wider than the container by the scrollbar. To avoid that, reserve the scrollbar's space with the CSS `scrollbar-gutter: stable` (or `overflow-y: scroll`) on the scrolling element, e.g. `html`.
+* **Your own elements in the container** (an overlay, a loading indicator) stay: `render()` only removes the pages OSMD drew itself. (Up to 2.3.1, every render after the first one removed all children of the container.)
+* **Elements you changed in the score:** a render replaces the SVG elements, also an automatic one. If you color notes or add listeners to them, do it in the `onRender` option, which is called after each `render()` and each `renderNext()` batch:
+```javascript
+var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay(container, {
+  onRender: function (info) { // info.incremental: a renderNext() batch; info.done: all measures are drawn
+    highlightMyNotes();
+  }
+});
+```
+
+### Removing an instance: destroy(), dispose() and clear()
+For apps that create and remove OSMD instances while the page stays open, e.g. a React or Vue component:
+* `osmd.destroy()` (versions after 2.3.1) ends the use of an instance and leaves its container as OSMD found it: it releases the score, aborts a `load()` that is still in progress, removes OSMD's observers and listeners, and removes the instance's pages and cursors from the container. Other elements in the container stay. Afterwards `load()` is rejected and `render()` throws: create a new instance to show a score again, in the same container or another one.
+* `osmd.dispose()` only removes OSMD's observers and listeners. The drawing stays in the container, and the instance can still load and render. Use it to keep a rendered score as a static image.
+* `osmd.clear()` empties the drawing and releases the score's memory; the instance stays ready for the next `load()`.
+
+A new instance for a container replaces the drawing that an earlier instance left there (versions after 2.3.1; before, the container showed both scores). Use one container per instance: two instances can't draw into the same container at once.
+
+Call `destroy()` in your component's cleanup, e.g. in React:
+```javascript
+useEffect(() => {
+  const osmd = new OpenSheetMusicDisplay(containerRef.current);
+  osmd.load(url).then(() => osmd.render()).catch((error) => {
+    if (error.name !== "AbortError") { // not an error: the load was aborted by destroy()
+      console.error(error);
+    }
+  });
+  return () => osmd.destroy();
+}, [url]);
+```
+(In Vue: `onUnmounted(() => osmd.destroy())`. Up to 2.3.1: `osmd.clear(); osmd.dispose(); container.innerHTML = "";`.)
+
+**Loading several scores in a row:** since versions after 2.3.1, the last `load()` call sets the score, also when an earlier file arrives later. A `load()` that hasn't finished when you call `load()` again, `clear()`, `dispose()` or `destroy()` is aborted: its promise is rejected with an error whose `name` is `"AbortError"`, which your `catch` can ignore, as in the example above.
 
 ### Part/Instrument selection
 
