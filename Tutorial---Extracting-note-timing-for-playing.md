@@ -35,7 +35,7 @@ while (!iterator.EndReached) {
                allNotes.push({
                     "note": note,
                     "halftone": note.halfTone+12, // see issue #224
-                    "time": iterator.currentTimeStamp.realValue * 4
+                    "time": iterator.CurrentSourceTimestamp.RealValue * 4
                     // note that `time` assumes that BPM doesn't change across the whole sheet
                });
             }
@@ -66,7 +66,7 @@ while (!iterator.EndReached) {
    for (let i = 0; i < voices.length; i++) {
       const v = voices[i];
       const notes = v.Notes;
-      const bpm = osmd.sheet.SourceMeasures[iterator.CurrentMeasureIndex].TempoInBPM;
+      const bpm = osmd.Sheet.SourceMeasures[iterator.CurrentMeasureIndex].TempoInBPM;
       for (let j = 0; j < notes.length; j++) {
             const note = notes[j];
             // make sure our note is not silent
@@ -74,7 +74,7 @@ while (!iterator.EndReached) {
                allNotes.push({
                   "note": note,
                   "halftone": note.halfTone+12, // see issue #224
-                  "time": iterator.currentTimeStamp.realValue * 4 * 60/bpm
+                  "time": iterator.CurrentSourceTimestamp.RealValue * 4 * 60/bpm
                   // note that `time` assumes that BPM is constant across the whole sheet
                });
             }

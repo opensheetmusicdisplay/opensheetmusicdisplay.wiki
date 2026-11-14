@@ -187,8 +187,15 @@ For other options, check the IOSMDOptions interface in [OSMDOptions.ts](https://
 You can alternatively simply use the default options with:<br>
 `var osmd = new OpenSheetMusicDisplay(div);`.
 
-You can also set almost all options during runtime with `osmd.setOptions(optionsObject)`, except for the render backend.<br>
-Though for many options, to take effect, you'll have to call `osmd.render()` again afterwards.
+You can also set the options during runtime with `osmd.setOptions(optionsObject)`, also the render backend.<br>
+To take effect, most of them need a call of `osmd.render()` afterwards.
+
+To change the size of the score, set the zoom (not an option, 1 is the default size) and render again:
+```js
+osmd.Zoom = 1.5; // 150%: larger notes, fewer measures per system
+osmd.render();
+```
+For measures per system, margins, staff distances, text sizes and hiding the clef, key or time signature, see [[Common Settings]].
 
 For the first argument and how to use the OSMD object, see the [Plain Javascript section](#plain-javascript).
 

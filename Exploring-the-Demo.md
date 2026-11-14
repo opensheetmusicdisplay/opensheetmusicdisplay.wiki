@@ -13,14 +13,15 @@ osmd.Version
 // 1.3.0-dev
 
 // Let's make the rest note in the first measure red:
-osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].sourceNote.noteheadColor = "#FF0000" // for the piano note, try measureList[0][1].
-osmd.graphic.measureList[0][0].staffEntries[1].graphicalVoiceEntries[0].notes[0].sourceNote.noteheadColor = "#0000FF" // blue note on "Auf"
+osmd.GraphicSheet.MeasureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].sourceNote.NoteheadColor = "#FF0000" // for the piano note, try MeasureList[0][1].
+osmd.GraphicSheet.MeasureList[0][0].staffEntries[1].graphicalVoiceEntries[0].notes[0].sourceNote.NoteheadColor = "#0000FF" // blue note on "Auf"
 osmd.render()
 
-// An alternative method to get the notes, e.g. if you want to do this before render (before graphic is defined):
-//osmd.Sheet.SourceMeasures[0].VerticalSourceStaffEntryContainers[0].StaffEntries[0].VoiceEntries[0].Notes[0].noteheadColor
+// An alternative method to get the notes, e.g. if you want to do this before render (before the GraphicSheet is defined):
+//osmd.Sheet.SourceMeasures[0].VerticalSourceStaffEntryContainers[0].StaffEntries[0].VoiceEntries[0].Notes[0].NoteheadColor
 ```
-`osmd.Sheet` is the data model, and `osmd.graphic` (GraphicSheet) adds visual information. `osmd.Sheet` uses `Note`, `osmd.graphic` uses `GraphicalNote`, which refers to the `Note` via `graphicalNote.sourceNote`. See our [Music Sheet Object Model](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Music-Sheet-Object-Model).
+`osmd.Sheet` is the data model, and `osmd.GraphicSheet` adds visual information. `osmd.Sheet` uses `Note`, `osmd.GraphicSheet` uses `GraphicalNote`, which refers to the `Note` via `graphicalNote.sourceNote`. See our [Music Sheet Object Model](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Music-Sheet-Object-Model).<br>
+(Use the capitalized getters like `GraphicSheet`, `MeasureList`, `NoteheadColor`, `PositionAndShape` and `RealValue`: the lowercase fields behind them, e.g. `osmd.graphic`, `measureList`, `noteheadColor`, `boundingBox` and `realValue`, are private or protected. They work in the browser console, but not in TypeScript, and may change.)
 
 ```js
 // let's try removing the subtitle:
@@ -33,11 +34,11 @@ osmd.EngravingRules.RenderMeasureNumbersOnlyAtSystemStart = true
 osmd.render()
 
 // some metrics:
-osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].boundingBox.absolutePosition
+osmd.GraphicSheet.MeasureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].PositionAndShape.AbsolutePosition
 // PointF2D {x: 22.4995200625, y: 23.22}
-osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].boundingBox.relativePosition
+osmd.GraphicSheet.MeasureList[0][0].staffEntries[0].graphicalVoiceEntries[0].PositionAndShape.RelativePosition
 // PointF2D {x: 0, y: 0.5}
-osmd.graphic.measureList[0][0].staffEntries[0].boundingBox.relativePosition
+osmd.GraphicSheet.MeasureList[0][0].staffEntries[0].PositionAndShape.RelativePosition
 // PointF2D {x: 10.943856, y: 0}
 ```
 Try some more [options](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts) like `drawCredits: false` which will disable drawing the title, composer and lyricist, or `drawMeasureNumbersOnlyAtSystemStart`, which should be self-explaining.<br>
@@ -47,8 +48,8 @@ And don't forget to call `osmd.render()` after changes!<br>
 
 If you want to change the color of notes without re-rendering, try `notes[0].getSVGGElement()` or `getSVGId()` and manipulate the SVG directly:
 ```js
-const graphicalNote = osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0];
-// in Typescript: const graphicalNote: VexFlowGraphicalNote = osmd.graphic.measureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0] as VexFlowGraphicalNote;
+const graphicalNote = osmd.GraphicSheet.MeasureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0];
+// in Typescript: const graphicalNote: VexFlowGraphicalNote = osmd.GraphicSheet.MeasureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0] as VexFlowGraphicalNote;
 graphicalNote.getSVGGElement().children[0].children[0].children[0].style.fill = "#FF0000";
 ```
 or e.g. for quarter notes:
@@ -94,7 +95,7 @@ With a page format like A4, each page is its own SVG with its own coordinates: `
 
 ## Other Options
 
-You can also try changing some of our engraving constants ([EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)) like `osmd.EngravingRules.DistanceBetweenVerticalSystemLines` or `osmd.EngravingRules.MeasureNumberLabelOffset`, which sets the vertical distance of the measure number labels to the staff line.<br>
+You can also try changing some of our engraving constants ([EngravingRules](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)) like `osmd.EngravingRules.DistanceBetweenVerticalSystemLines` or `osmd.EngravingRules.MeasureNumberLabelHeight`, the text size of the measure numbers. (`MeasureNumberLabelOffset` is not a distance, despite its name: it is the interval of the measure numbers, 2 = at every second measure, also set by the option `measureNumberInterval`.) For the settings that are asked for most, see [[Common Settings]].<br>
 **Caution: Change EngravingRules at your own risk**, we can't test every variation of changes of these, and not all EngravingRules are meant to be changed (like `unit`).<br>
 Our supported set of options are the [OSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
@@ -180,21 +181,21 @@ For the same with the bottomline, just substitute `getHighestYAtEntry()` with `g
 ![image](https://user-images.githubusercontent.com/33069673/143502140-6c6713e6-d98f-49e5-9289-064ea7bedac4.png)
 
 By the way, most of these draw methods like `DrawOverlayLine` return the SVG element they were drawing, so you can save it and remove it again later, to undo the drawing:
-`osmd.Drawer.backend.removeNode(mySvgNode)`
+`osmd.Drawer.Backends[0].removeNode(mySvgNode)` (`Backends[0]` is the first page's backend; `removeNode` exists for the SVG backend)
 
 ------
 
 As a bonus, here's a version that underlines the lowest position under every staff entry in every vertical measure:
 ```js
-for (let i=0; i<osmd.graphic.measureList.length; i++) {
-	const measures = osmd.graphic.measureList[i];
+for (let i=0; i<osmd.GraphicSheet.MeasureList.length; i++) {
+	const measures = osmd.GraphicSheet.MeasureList[i];
 	for (let j=0; j<measures.length; j++) {
 		const measure = measures[j];
 		for (const se of measure.staffEntries) {
 			const y = se.getLowestYAtEntry();
 			const x = se.PositionAndShape.AbsolutePosition.x;
 			console.log(`x: ${x}, y: ${y}`);
-			osmd.Drawer.DrawOverlayLine({x: x - 0.5, y: y}, {x: x + 0.5, y: y}, osmd.graphic.MusicPages[0])
+			osmd.Drawer.DrawOverlayLine({x: x - 0.5, y: y}, {x: x + 0.5, y: y}, osmd.GraphicSheet.MusicPages[0])
 		}
 	}
 }
@@ -206,7 +207,7 @@ for (let i=0; i<osmd.graphic.measureList.length; i++) {
 
 If your sheet has multiple parts (e.g. voice+piano, or SATB 4-part choir arrangement), you can choose to not render certain parts:
 
-`osmd.sheet.Instruments[2].Visible = false`
+`osmd.Sheet.Instruments[2].Visible = false`
 see https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/981#issuecomment-790025087:
 <img src="https://user-images.githubusercontent.com/33069673/109879198-93f11400-7c75-11eb-886b-3ae89c643998.png" height="400">
 

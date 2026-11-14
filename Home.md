@@ -25,6 +25,7 @@ Also contains descriptions of classes.
 * [[Contributing]] - how to contribute, e.g. with a pull request
 
 How to use some features:
+* [[Common Settings]] - zoom, measures per system, margins, staff distances, text sizes, hiding clefs, key and time signatures
 * [[Transposing]] - by semitones, per instrument, or by interval keeping the note spelling
 * [[Exporting PNG, SVG and PDF]] - also browserless, e.g. server-side
 * [Large scores: incremental rendering](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Getting-Started#large-scores-incremental-rendering) - draw a score system by system

@@ -15,9 +15,11 @@ $ npm install
 
 <details><summary>If you get errors on npm install about canvas:</summary>
 
-The image generation (`generateImages_browserless.mjs`, used by the [[visual regression tests|Testing]]) uses [node-canvas](https://github.com/Automattic/node-canvas), which downloads a prebuilt binary for common platforms and Node versions.
+This only concerns OSMD up to 2.3.0: there, the image generation (`generateImages_browserless.mjs`, used by the [[visual regression tests|Testing]]) uses [node-canvas](https://github.com/Automattic/node-canvas), which downloads a prebuilt binary for common platforms and Node versions.
 If there is none for yours, npm builds it from source, which needs the libraries listed in [node-canvas' compiling instructions](https://github.com/Automattic/node-canvas#compiling).
 Using the recommended Node version (see above) usually avoids that.
+
+Since 2.3.1, the image generation uses jsdom with [@napi-rs/canvas](https://github.com/Brooooooklyn/canvas) (Skia) instead, which comes as a prebuilt binary for your platform (an optional dependency of the package) and is never compiled on install. If the image generation can't load it, check that npm didn't skip optional dependencies (e.g. `--omit=optional`).
 </details>
 
 
