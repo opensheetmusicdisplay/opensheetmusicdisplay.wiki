@@ -2,7 +2,7 @@ The settings that are asked for most, each one checked to change the rendering (
 
 There are two kinds of settings:
 * **Options** ([IOSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OSMDOptions.ts)): given to the constructor or to `osmd.setOptions({...})`. These are the supported settings.
-* **EngravingRules** ([EngravingRules.ts](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)): `osmd.EngravingRules.SomeRule = value`. More detailed, but not all of them are meant to be changed, and some have no effect (their comment says so).
+* **EngravingRules** ([EngravingRules.ts](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/MusicalScore/Graphical/EngravingRules.ts)): `osmd.EngravingRules.SomeRule = value`. More detailed, but not all of them are meant to be changed. Up to OSMD 2.3.1, 64 of them had no effect at all; they are removed after 2.3.1 (list: [PR 2015](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/pull/2015)). Where a rule has no effect yet, its comment says so.
 
 After changing a setting, call `osmd.render()`. You can try all of them in the browser console of the [demo](https://opensheetmusicdisplay.github.io/demo/), where `osmd` is the instance.
 
