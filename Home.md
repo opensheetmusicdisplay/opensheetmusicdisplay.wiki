@@ -12,8 +12,8 @@ See [[Exploring the Demo]] for some experiments that can help you start coding w
 To run a local demo and see our latest improvements in the develop branch, see [Debugging](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/wiki/Debugging).
 
 ### What's new
-See the [changelog](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/CHANGELOG.md) the [releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases), and our [blog](https://opensheetmusicdisplay.org/blog/) with the highlights of each release.
-Upgrading from OSMD 2.x: see [[Upgrading]] for the changes your app may need for 3.0.0.
+See the [changelog](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/CHANGELOG.md) the [releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases), and our [blog](https://opensheetmusicdisplay.org/blog/) with the highlights of each release.<br>
+Upgrading to OSMD 3.x from 2.x: see [[Upgrading]] for the changes your app may need for 3.0.0 (should be simple).
 
 
 ### Documentation
