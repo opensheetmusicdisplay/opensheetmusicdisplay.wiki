@@ -10,7 +10,7 @@ Here's an example of exploring and manipulating a sheet in the demo:
 ```js
 // Let's try something easy:
 osmd.Version
-// 1.3.0-dev
+// 3.0.0
 
 // Let's make the rest note in the first measure red:
 osmd.GraphicSheet.MeasureList[0][0].staffEntries[0].graphicalVoiceEntries[0].notes[0].sourceNote.NoteheadColor = "#FF0000" // for the piano note, try MeasureList[0][1].

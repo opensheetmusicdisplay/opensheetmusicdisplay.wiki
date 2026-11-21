@@ -13,6 +13,7 @@ To run a local demo and see our latest improvements in the develop branch, see [
 
 ### What's new
 See the [changelog](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/CHANGELOG.md) the [releases](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases), and our [blog](https://opensheetmusicdisplay.org/blog/) with the highlights of each release.
+Upgrading from OSMD 2.x: see [[Upgrading]] for the changes your app may need for 3.0.0.
 
 
 ### Documentation

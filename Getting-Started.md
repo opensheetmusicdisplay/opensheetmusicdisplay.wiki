@@ -25,7 +25,7 @@ This is a simplification of our [Plain Javascript usage example](https://github.
 </script>
 ```
 
-(Get the latest OSMD release min.js [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases), or use `https://unpkg.com/opensheetmusicdisplay@2.3.0/build/opensheetmusicdisplay.min.js` as the script's `src` for a quick try.)
+(Get the latest OSMD release min.js [here](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases), or use `https://unpkg.com/opensheetmusicdisplay@3.0.0/build/opensheetmusicdisplay.min.js` as the script's `src` for a quick try.)
 
 The sample is loaded from our demo on GitHub Pages, which allows other sites to load it (CORS, see [Plain Javascript](#plain-javascript)).
 To load a file from another server, that server has to allow it too.
@@ -35,6 +35,8 @@ For more details, see below, especially the [Plain Javascript section](#plain-ja
 For further options, see [IOSMDOptions](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/master/src/OpenSheetMusicDisplay/OSMDOptions.ts).
 
 ## Importing OSMD
+
+Upgrading from OSMD 2.x to 3.0.0: see [[Upgrading]].
 
 How to include OSMD in your software depends on which dynamic module loader you use.
 
@@ -93,9 +95,9 @@ This exposes the `opensheetmusicdisplay` object (with `opensheetmusicdisplay.Ope
 
 Alternatively, to import OSMD from a hosting server, you can use something like this:
 ```html
-<script src="https://unpkg.com/opensheetmusicdisplay@2.3.0/build/opensheetmusicdisplay.min.js"></script>
+<script src="https://unpkg.com/opensheetmusicdisplay@3.0.0/build/opensheetmusicdisplay.min.js"></script>
 ```
-(replace 2.3.0 with the [latest release](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases))<br>
+(replace 3.0.0 with the [latest release](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/releases))<br>
 This is useful for testing in a live sandbox environment, e.g. jsfiddle.
 But be aware that this .min.js is about 1.5 MB in size (about 370 KB gzipped), taking some load time and bandwidth for every use.
 
@@ -161,7 +163,7 @@ It works for the endless page (the default `pageFormat`) and for `renderSingleHo
 Like `render()`, a session lays the score out at the container's width when it starts.
 With `autoResize` (on by default), a change of the container's width calls `render()`, which draws the whole score.
 To stay incremental after a resize, set `autoResize: false` and start a new session yourself: `osmd.resetIncrementalRendering()`, then `renderNext()` or `enableIncrementalRenderingOnScroll()`.
-In a container without a width (e.g. a hidden one), no session starts: `renderNext()` logs a warning and returns `done: true` with 0 measures (versions after 2.3.1).
+In a container without a width (e.g. a hidden one), no session starts: `renderNext()` logs a warning and returns `done: true` with 0 measures (OSMD 3.0.0+).
 See the JSDoc of `renderNext()` in [OpenSheetMusicDisplay.ts](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/blob/develop/src/OpenSheetMusicDisplay/OpenSheetMusicDisplay.ts), and the incremental rendering checkbox in the local demo.
 
 ## OSMD Options
@@ -215,9 +217,9 @@ With `autoResize: false`, the score is only rendered when you call `osmd.render(
 
 What "the width changes" means depends on the version:
 * Up to OSMD 2.3.1, OSMD listens to the window's `resize` event and calls `osmd.render()` after each resize. A container that changes its width without a window resize (a sidebar that opens, a split pane, a tab that is shown) is not rendered again: call `osmd.render()` yourself then.
-* In versions after 2.3.1, OSMD observes the container itself (with a [ResizeObserver](https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver); in a browser without it, the window's `resize` event as before). It renders again 200 ms after the container's width last changed, whatever the cause: the window, a sidebar, a split pane, a flexbox. A change of the height alone does nothing.
+* Since OSMD 3.0.0, OSMD observes the container itself (with a [ResizeObserver](https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver); in a browser without it, the window's `resize` event as before). It renders again 200 ms after the container's width last changed, whatever the cause: the window, a sidebar, a split pane, a flexbox. A change of the height alone does nothing.
 
-Good to know (versions after 2.3.1):
+Good to know (OSMD 3.0.0+):
 * **Hidden containers:** a `render()` while the container has no width (`display: none`, a tab that isn't shown, an element that isn't in the document) is skipped with a console warning, instead of laying out one measure per system. With `autoResize`, the score is rendered once the container gets a width; without it, call `render()` again when it's visible.
 * **Flexbox:** a flex item doesn't get narrower than its content by default, and the rendered SVG has a fixed width, so a container that is a flex item grows but doesn't shrink (see [issue 331](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay/issues/331)). Give the container `flex: 1 1 0; min-width: 0;` (or another width that doesn't depend on its content).
 * **The page's scrollbar:** where scrollbars take space, a score taller than the window makes the scrollbar appear after the first render, which narrows the container. This doesn't render again, so the first rendering is wider than the container by the scrollbar. To avoid that, reserve the scrollbar's space with the CSS `scrollbar-gutter: stable` (or `overflow-y: scroll`) on the scrolling element, e.g. `html`.
@@ -233,11 +235,11 @@ var osmd = new opensheetmusicdisplay.OpenSheetMusicDisplay(container, {
 
 ### Removing an instance: destroy(), dispose() and clear()
 For apps that create and remove OSMD instances while the page stays open, e.g. a React or Vue component:
-* `osmd.destroy()` (versions after 2.3.1) ends the use of an instance and leaves its container as OSMD found it: it releases the score, aborts a `load()` that is still in progress, removes OSMD's observers and listeners, and removes the instance's pages and cursors from the container. Other elements in the container stay. Afterwards `load()` is rejected and `render()` throws: create a new instance to show a score again, in the same container or another one.
+* `osmd.destroy()` (OSMD 3.0.0+) ends the use of an instance and leaves its container as OSMD found it: it releases the score, aborts a `load()` that is still in progress, removes OSMD's observers and listeners, and removes the instance's pages and cursors from the container. Other elements in the container stay. Afterwards `load()` is rejected and `render()` throws: create a new instance to show a score again, in the same container or another one.
 * `osmd.dispose()` only removes OSMD's observers and listeners. The drawing stays in the container, and the instance can still load and render. Use it to keep a rendered score as a static image.
 * `osmd.clear()` empties the drawing and releases the score's memory; the instance stays ready for the next `load()`.
 
-A new instance for a container replaces the drawing that an earlier instance left there (versions after 2.3.1; before, the container showed both scores). Use one container per instance: two instances can't draw into the same container at once.
+A new instance for a container replaces the drawing that an earlier instance left there (OSMD 3.0.0+; before, the container showed both scores). Use one container per instance: two instances can't draw into the same container at once.
 
 Call `destroy()` in your component's cleanup, e.g. in React:
 ```javascript
@@ -253,7 +255,7 @@ useEffect(() => {
 ```
 (In Vue: `onUnmounted(() => osmd.destroy())`. Up to 2.3.1: `osmd.clear(); osmd.dispose(); container.innerHTML = "";`.)
 
-**Loading several scores in a row:** since versions after 2.3.1, the last `load()` call sets the score, also when an earlier file arrives later. A `load()` that hasn't finished when you call `load()` again, `clear()`, `dispose()` or `destroy()` is aborted: its promise is rejected with an error whose `name` is `"AbortError"`, which your `catch` can ignore, as in the example above.
+**Loading several scores in a row:** since OSMD 3.0.0, the last `load()` call sets the score, also when an earlier file arrives later. A `load()` that hasn't finished when you call `load()` again, `clear()`, `dispose()` or `destroy()` is aborted: its promise is rejected with an error whose `name` is `"AbortError"`, which your `catch` can ignore, as in the example above.
 
 ### Part/Instrument selection
 
